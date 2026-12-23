@@ -1,0 +1,6 @@
+pandas
+yfinance
+statsmodels
+matplotlib
+openpyxl
+jupyter
