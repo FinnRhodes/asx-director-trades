@@ -1,0 +1,1574 @@
+event_id,ticker,company,side,event_date,last_trade,n_trades,n_directors,total_value,in_asx200,mixed_signal
+1074,PH2,Pure Hydrogen Corporation Ltd,buy,2023-01-16,2023-01-16,2,1,119000.0,False,False
+29,ADN,Andromeda Metals Ltd,buy,2023-01-16,2023-01-16,1,1,110722.0,False,False
+803,KWR,Kingwest Resources Ltd,buy,2023-01-17,2023-01-17,2,2,74980.0,False,False
+1392,TEK,Thorney Technologies Ltd,buy,2023-01-17,2023-01-17,1,1,58941.0,False,False
+844,LTR,Liontown Resources Ltd,buy,2023-01-20,2023-01-20,2,1,1489888.0,True,False
+1122,PV1,Provaris Energy,buy,2023-02-06,2023-02-06,1,1,27200.0,False,False
+560,FEG,Far East Gold,buy,2023-02-06,2023-02-06,1,1,51355.0,False,False
+1363,SYR,Syrah Resources,sell,2023-02-06,2023-02-06,1,1,145137.0,False,False
+371,CHN,Chalice Mining,buy,2023-02-07,2023-02-07,1,1,49452.0,False,False
+547,EVR,EV Resources,sell,2023-02-07,2023-02-07,1,1,105893.0,False,False
+61,AL3,AML3D,sell,2023-02-07,2023-02-07,1,1,126500.0,False,False
+589,FXG,FELIX Gold,buy,2023-02-07,2023-02-07,1,1,25677.0,False,False
+1497,WAM,WAM Capital,buy,2023-02-08,2023-02-08,1,1,39145.0,False,False
+1037,ODE,Odessa Minerals,buy,2023-02-09,2023-02-09,1,1,44000.0,False,False
+21,ABX,ABX Group,buy,2023-02-09,2023-02-09,1,1,37560.0,False,False
+390,CNB,Carnaby Resources,sell,2023-02-10,2023-02-10,1,1,1150000.0,False,False
+41,AGL,AGL Energy,buy,2023-02-13,2023-02-15,7,7,546148.0,True,False
+247,BLD,Boral,buy,2023-02-13,2023-02-13,1,1,35650.0,False,False
+886,MGT,Magnetite Mines,buy,2023-02-13,2023-02-14,2,2,132455.0,False,False
+1075,PH2,Pure Hydrogen,buy,2023-02-14,2023-02-14,1,1,39264.0,False,False
+291,BTR,Brightstar Resources,buy,2023-02-15,2023-02-15,1,1,29681.0,False,False
+1187,RGN,Region Group,buy,2023-02-16,2023-02-16,1,1,25600.0,True,False
+1357,SVW,Seven Group,buy,2023-02-16,2023-02-16,1,1,156975.0,False,False
+1324,SRV,Servcorp,buy,2023-02-17,2023-02-17,1,1,256121.0,False,False
+1393,TEK,Thorney Technologies,buy,2023-02-17,2023-02-20,2,1,295547.0,False,False
+99,AMP,AMP,buy,2023-02-20,2023-02-22,2,2,109619.0,True,False
+1521,WHC,Whitehaven Coal,buy,2023-02-20,2023-02-20,1,1,1002368.0,True,False
+231,BGL,Bellevue Gold Ltd,sell,2023-02-20,2023-02-20,1,1,17850000.0,True,False
+660,GWA,GWA Group,buy,2023-02-20,2023-02-20,1,1,54315.0,False,False
+333,CBA,Commonwealth Bank,buy,2023-02-20,2023-02-27,2,2,132210.0,True,False
+391,CNU,Chorus,buy,2023-02-21,2023-02-21,1,1,119973.0,True,False
+470,DEG,De Grey Mining Ltd,sell,2023-02-22,2023-02-22,1,1,600362.0,False,False
+501,DXS,Dexus,buy,2023-02-22,2023-02-22,1,1,50051.0,True,False
+1366,TAH,Tabcorp,buy,2023-02-22,2023-02-22,1,1,253340.0,True,False
+42,AGL,AGL Energy,buy,2023-02-22,2023-02-22,1,1,69193.0,True,False
+864,MAQ,Macquarie Telecom,buy,2023-02-27,2023-02-27,1,1,62920.0,True,False
+280,BSL,Bluescope Steel,buy,2023-02-27,2023-02-27,1,1,293131.0,True,False
+118,APA,APA Group,buy,2023-02-27,2023-02-28,2,1,59864.0,True,False
+1121,PTM,Platinum Asset Management,buy,2023-02-27,2023-02-27,1,1,52080.0,False,False
+190,BAP,Bapcor,buy,2023-02-27,2023-03-03,3,3,164674.0,False,False
+457,DDR,Dicker Data,buy,2023-02-28,2023-02-28,4,3,376900.0,True,False
+55,AKE,Allkem,buy,2023-02-28,2023-03-06,2,2,217872.0,False,False
+1318,SOM,Somnomed,buy,2023-02-28,2023-02-28,1,1,32566.0,False,False
+674,HLS,Healius,buy,2023-02-28,2023-02-28,1,1,103162.0,False,False
+890,MIL,Millennium Services,buy,2023-02-28,2023-02-28,1,1,23754.0,False,False
+334,CBA,Commonwealth Bank,buy,2023-02-28,2023-02-28,1,1,14170.0,True,False
+1441,TRJ,Trajan Group,buy,2023-02-28,2023-02-28,1,1,89016.0,False,False
+583,FRI,Finbar Group,buy,2023-02-28,2023-02-28,1,1,32000.0,False,False
+585,FRM,Farm Pride Foods,buy,2023-02-28,2023-02-28,1,1,103136.0,False,False
+1335,STO,Santos,buy,2023-02-28,2023-02-28,1,1,99802.0,True,False
+1358,SWF,Selfwealth,buy,2023-02-28,2023-02-28,1,1,38536.0,False,False
+968,NET,Netlinkz,buy,2023-03-01,2023-03-01,1,1,40000.0,False,False
+19,ABC,Adbri,buy,2023-03-01,2023-03-01,1,1,34936.0,False,False
+445,CYG,Coventry Group,buy,2023-03-01,2023-03-03,2,1,276490.0,False,False
+178,AYA,ARTRYA,buy,2023-03-01,2023-03-01,1,1,31095.0,False,False
+223,BEX,Bikeexchange,buy,2023-03-01,2023-03-01,1,1,28550.0,False,False
+219,BET,Betmakers Technology,buy,2023-03-01,2023-03-03,2,1,598108.0,False,False
+663,HAS,Hastings Technology Metals,buy,2023-03-01,2023-03-01,1,1,265958.0,False,False
+1285,SHJ,Shine Justice,buy,2023-03-02,2023-03-02,1,1,22350.0,False,False
+1235,SCG,Scentre Group,buy,2023-03-02,2023-03-02,1,1,146750.0,True,False
+58,AKG,Academies Australasia,buy,2023-03-02,2023-03-02,1,1,24688.0,False,False
+1181,RED,RED 5,buy,2023-03-02,2023-03-03,2,2,105054.0,False,False
+131,APM,APM Human Services,buy,2023-03-03,2023-03-03,1,1,1985224.0,False,False
+1394,TEK,Thorney Technologies,buy,2023-03-03,2023-03-03,1,1,225750.0,False,False
+1563,XRG,Xreality Group,buy,2023-03-03,2023-03-03,1,1,22089.0,False,False
+202,BBN,Baby Bunting,buy,2023-03-03,2023-03-03,1,1,60600.0,False,False
+693,HVN,Harvey Norman,buy,2023-03-06,2023-03-09,4,1,12681637.0,True,False
+399,COH,Cochlear,buy,2023-03-06,2023-03-06,1,1,19877.0,True,False
+159,ASX,ASX,buy,2023-03-06,2023-03-06,1,1,67343.0,True,False
+1214,RRL,Regis Resources,buy,2023-03-06,2023-03-06,1,1,29962.0,True,False
+600,GEM,G8 Education,buy,2023-03-06,2023-03-06,1,1,30500.0,False,False
+191,BAP,Bapcor,buy,2023-03-07,2023-03-07,1,1,66300.0,False,False
+1522,WHC,Whitehaven Coal,buy,2023-03-08,2023-03-08,1,1,85600.0,True,False
+272,BRG,Breville Group,buy,2023-03-10,2023-03-10,1,1,577785.0,True,False
+458,DDR,Dicker Data,buy,2023-03-14,2023-03-14,1,1,58336.0,True,False
+694,HVN,Harvey Norman,buy,2023-03-14,2023-03-21,4,1,22343669.0,True,False
+392,CNU,Chorus,buy,2023-03-14,2023-03-14,1,1,38520.0,True,False
+180,AZJ,Aurizon,buy,2023-03-14,2023-03-14,1,1,228100.0,True,False
+56,AKE,Allkem,buy,2023-03-15,2023-03-15,1,1,212705.0,False,False
+476,DOW,Downer Edi,buy,2023-03-15,2023-03-21,2,2,192609.0,True,False
+610,GMG,Goodman Group,buy,2023-03-15,2023-03-15,1,1,102343.0,True,False
+1419,TLX,TELIX Pharmaceuticals,buy,2023-03-16,2023-03-16,1,1,343385.0,True,False
+43,AGL,AGL Energy,buy,2023-03-17,2023-03-17,1,1,100050.0,True,False
+8,A11,Atlantic Lithium,buy,2023-03-20,2023-03-20,1,1,11401.0,False,False
+1236,SCG,Scentre Group,buy,2023-03-20,2023-03-20,1,1,70500.0,True,False
+1009,NUF,Nufarm,buy,2023-03-20,2023-03-20,1,1,80395.0,False,False
+135,APX,Appen,buy,2023-03-20,2023-03-20,1,1,123970.0,False,False
+242,BIS,Bisalloy Steel Group,buy,2023-03-20,2023-03-20,1,1,10295.0,False,False
+1281,SGR,The Star,buy,2023-03-20,2023-03-20,1,1,29000.0,False,False
+819,LIC,Lifestyle Communities,buy,2023-03-20,2023-03-20,1,1,15050.0,False,False
+256,BNL,Blue Star Helium,buy,2023-03-21,2023-03-21,1,1,13039.0,False,False
+418,CRR,Critical Resources,buy,2023-03-21,2023-03-21,1,1,21849.0,False,False
+335,CBA,Commonwealth Bank,buy,2023-03-21,2023-03-21,1,1,12597.0,True,False
+358,CE1,Calima Energy,buy,2023-03-21,2023-03-21,1,1,22068.0,False,False
+292,BTR,Brightstar Resources,buy,2023-03-21,2023-03-21,1,1,20342.0,False,False
+140,AR3,Australian Rare Earths,buy,2023-03-21,2023-03-21,2,1,97059.0,False,False
+655,GUD,G.U.D. Holdings,buy,2023-03-21,2023-03-21,2,2,30407.0,False,False
+801,KNG,Kingsland Minerals,buy,2023-03-21,2023-03-21,1,1,10120.0,False,False
+1142,QAL,Qualitas,buy,2023-03-21,2023-03-21,1,1,50400.0,False,False
+695,HVN,Harvey Norman,buy,2023-03-22,2023-03-29,6,1,7886052.0,True,False
+417,CR9,Corella Resources,buy,2023-03-22,2023-03-22,1,1,11481.0,False,False
+73,ALM,Alma Metals,buy,2023-03-22,2023-03-24,2,1,58517.0,False,False
+251,BMR,Ballymore Resources,buy,2023-03-22,2023-03-23,2,2,54614.0,False,False
+1247,SDR,Siteminder,buy,2023-03-23,2023-03-23,1,1,150000.0,False,False
+249,BM8,Battery Age Minerals,buy,2023-03-23,2023-03-23,1,1,10974.0,False,False
+733,IMI,Infinity Mining,buy,2023-03-23,2023-03-23,1,1,18700.0,False,False
+933,MTS,Metcash,buy,2023-03-24,2023-03-31,2,2,379861.0,True,False
+1433,TOR,Torque Metals,buy,2023-03-27,2023-03-27,1,1,21870.0,False,False
+319,CAE,Cannindah Resources,buy,2023-03-28,2023-03-28,2,1,107262.0,False,False
+1391,TEG,Triangle Energy,buy,2023-03-28,2023-03-28,1,1,29966.0,False,False
+1527,WIA,WIA Gold Ltd,buy,2023-03-28,2023-03-28,1,1,11045.0,False,False
+342,CBE,Cobre Ltd,buy,2023-03-28,2023-03-28,1,1,71225.0,False,False
+1304,SLB,Stelar Metals,buy,2023-03-29,2023-03-29,1,1,106001.0,False,False
+233,BHP,BHP,buy,2023-03-29,2023-03-29,1,1,58371.0,True,False
+573,FMG,Fortescue Metals,buy,2023-03-29,2023-03-29,1,1,14697.0,True,False
+1072,PGD,Peregrine Gold,buy,2023-03-29,2023-04-03,2,1,99539.0,False,False
+320,CAM,Clime Capital,buy,2023-03-30,2023-03-30,1,1,42000.0,False,False
+932,MTR,Metal Tiger,buy,2023-03-30,2023-03-30,1,1,13965.0,False,False
+60,AKM,Aspire Mining,buy,2023-03-30,2023-03-30,1,1,99933.0,False,False
+827,LLL,Leo Lithium,buy,2023-03-30,2023-04-04,2,2,149110.0,False,False
+782,JRV,Jervois Global,buy,2023-03-30,2023-03-31,3,3,651560.0,False,False
+976,NHC,New Hope Corporation,buy,2023-03-30,2023-04-06,3,3,2274499.0,True,False
+1220,RWD,Reward Minerals,buy,2023-03-31,2023-03-31,1,1,12687.0,False,False
+658,GUL,Gullewa Ltd,buy,2023-03-31,2023-04-04,2,1,38794.0,False,False
+920,MRR,Minrex Resources,buy,2023-04-03,2023-04-03,1,1,18000.0,False,False
+397,COE,Cooper Energy,buy,2023-04-03,2023-04-03,1,1,31000.0,False,False
+1047,OMX,Orange Minerals NL,buy,2023-04-03,2023-04-03,1,1,10400.0,False,False
+954,NC1,Nico Resources,buy,2023-04-03,2023-04-03,1,1,901980.0,False,False
+95,AMD,Arrow Minerals,buy,2023-04-04,2023-04-04,1,1,30886.0,False,False
+252,BMR,Ballymore Resources,buy,2023-04-04,2023-04-04,1,1,23052.0,False,False
+988,NIC,Nickel Industries,buy,2023-04-05,2023-04-05,1,1,1887839.0,True,False
+481,DRE,Dreadnought Resources,buy,2023-04-05,2023-04-05,2,1,242216.0,False,False
+379,CII,Ci Resources,buy,2023-04-05,2023-04-05,1,1,63321.0,False,False
+652,GSN,Great Southern Mining,buy,2023-04-05,2023-04-05,1,1,206909.0,False,False
+684,HRZ,Horizon Minerals,buy,2023-04-06,2023-04-11,2,2,78878.0,False,False
+1515,WES,Wesfarmers,sell,2023-04-11,2023-04-11,2,1,9037412.0,True,False
+1484,VMC,Venus Metals Corporation,buy,2023-04-12,2023-04-12,1,1,18000.0,False,False
+1014,NVA,Nova Minerals,buy,2023-04-12,2023-04-12,3,3,168986.0,False,False
+1158,QGL,Quantum Graphite,sell,2023-04-12,2023-04-12,1,1,153000.0,False,False
+1434,TOR,Torque Metals,buy,2023-04-12,2023-04-12,1,1,19298.0,False,False
+1305,SLB,Stelar Metals,buy,2023-04-13,2023-04-13,1,1,66408.0,False,False
+357,CDT,Castle Minerals,buy,2023-04-13,2023-04-13,1,1,11200.0,False,False
+1423,TMX,Terrain Minerals,buy,2023-04-13,2023-04-13,1,1,12000.0,False,False
+33,AFI,Australian Foundation Investment,buy,2023-04-14,2023-04-14,1,1,363320.0,True,False
+1165,QVE,QV Equities,buy,2023-04-17,2023-04-18,2,1,139762.0,False,False
+350,CDA,Codan,buy,2023-04-17,2023-04-17,1,1,30100.0,True,False
+222,BET,Betmakers Technology Group,sell,2023-04-18,2023-04-18,1,1,60000.0,False,False
+919,MRM,Mma Offshore,sell,2023-04-18,2023-04-18,1,1,15442155.0,False,False
+93,AMA,AMA Group,buy,2023-04-18,2023-04-18,1,1,163040.0,False,False
+607,GMD,Genesis Minerals,buy,2023-04-18,2023-04-18,1,1,43205.0,True,False
+1367,TAH,Tabcorp,buy,2023-04-20,2023-04-20,1,1,41367.0,True,False
+1054,ORA,Orora,sell,2023-04-20,2023-04-20,1,1,332500.0,True,False
+459,DDR,Dicker Data,buy,2023-04-21,2023-04-21,1,1,28017.0,True,False
+488,DTL,Data#3,buy,2023-04-26,2023-04-26,1,1,100011.0,True,False
+34,AFI,Australian Foundation Investment,buy,2023-04-26,2023-04-26,1,1,21739.0,True,False
+871,MCR,Mincor Resources,sell,2023-04-26,2023-05-03,5,4,3504262.0,False,False
+1360,SYA,Sayona Mining,sell,2023-04-26,2023-04-26,1,1,892509.0,False,False
+1561,XRF,XRF Scientific,buy,2023-04-26,2023-04-26,1,1,12500.0,False,False
+977,NHC,New Hope Corporation,buy,2023-04-27,2023-04-28,2,2,603885.0,True,False
+792,KCN,Kingsgate,buy,2023-04-28,2023-04-28,1,1,36750.0,False,False
+361,CGF,Challenger,buy,2023-05-01,2023-05-01,1,1,61689.0,True,False
+1166,QVE,QV Equities,buy,2023-05-01,2023-05-01,1,1,54321.0,False,False
+590,G1A,Galena Mining,buy,2023-05-01,2023-05-01,1,1,36000.0,False,False
+892,MIN,Mineral Resources,sell,2023-05-01,2023-05-01,1,1,381521.0,True,False
+955,NC1,Nico Resources,buy,2023-05-02,2023-05-02,2,2,236250.0,False,False
+22,ABY,Adore Beauty Group,buy,2023-05-02,2023-05-02,1,1,19155.0,False,False
+1044,OML,Ooh!Media,buy,2023-05-03,2023-05-03,1,1,19960.0,False,False
+1000,NST,Northern Star,sell,2023-05-03,2023-05-03,1,1,119113.0,True,False
+384,CLE,Cyclone Metals,buy,2023-05-03,2023-05-03,1,1,12000.0,False,False
+1332,ST1,Spirit Technology Solutions,buy,2023-05-03,2023-05-04,3,3,64750.0,False,False
+937,MXI,Maxiparts,buy,2023-05-03,2023-05-03,1,1,30030.0,False,False
+62,ALC,Alcidion Group,buy,2023-05-03,2023-05-05,2,2,79441.0,False,False
+704,ICG,Inca Minerals,buy,2023-05-03,2023-05-03,1,1,35959.0,False,False
+472,DLT,Delta Drone International,buy,2023-05-03,2023-05-03,1,1,10000.0,False,False
+139,AR1,Austral Resources Australia,buy,2023-05-04,2023-05-04,1,1,162479.0,False,False
+460,DDR,Dicker Data,buy,2023-05-04,2023-05-04,1,1,158000.0,True,False
+289,BTC,BTC Health,buy,2023-05-04,2023-05-04,1,1,78375.0,False,False
+1107,PPK,PPK Group,buy,2023-05-04,2023-05-04,1,1,128316.0,False,False
+709,IEL,Idp Education,buy,2023-05-04,2023-05-04,1,1,66154.0,False,False
+994,NOX,Noxopharm,buy,2023-05-04,2023-05-04,1,1,50000.0,False,False
+1475,VEA,Viva Energy,sell,2023-05-04,2023-05-04,1,1,1525128.0,True,True
+1442,TRM,Truscott Mining,buy,2023-05-04,2023-05-04,1,1,239318.0,False,True
+1446,TRM,Truscott Mining,sell,2023-05-04,2023-05-04,1,1,239318.0,False,True
+1189,RHC,Ramsay Health Care,buy,2023-05-05,2023-05-05,1,1,49922.0,True,False
+110,ANO,Advance Zinctek,buy,2023-05-05,2023-05-05,1,1,361925.0,False,False
+44,AGL,AGL Energy,buy,2023-05-05,2023-05-05,1,1,66375.0,True,False
+1070,PEX,Peel Mining,buy,2023-05-05,2023-05-05,1,1,550000.0,False,False
+750,IPX,Iperionx,buy,2023-05-05,2023-05-05,1,1,842269.0,False,False
+1465,VEA,Viva Energy,buy,2023-05-05,2023-05-05,1,1,60398.0,True,True
+1221,RWD,Reward Minerals,buy,2023-05-08,2023-05-08,1,1,21925.0,False,False
+208,BCK,Brockman Mining,buy,2023-05-09,2023-05-09,1,1,46072.0,False,False
+911,MQG,Macquarie Group,buy,2023-05-09,2023-05-12,2,1,127748.0,True,True
+916,MQG,Macquarie Group,sell,2023-05-09,2023-05-09,1,1,50912.0,True,True
+602,GLA,Gladiator Resources,buy,2023-05-09,2023-05-09,1,1,10513.0,False,False
+35,AFI,Australian Foundation Investment,buy,2023-05-09,2023-05-09,1,1,25060.0,True,False
+868,MAY,Melbana Energy,sell,2023-05-09,2023-05-12,2,2,1073339.0,False,False
+1502,WAR,Wam Strategic Value,buy,2023-05-10,2023-05-15,4,1,95178.0,False,False
+1100,PNT,Panther Metals,buy,2023-05-10,2023-05-10,1,1,15492.0,False,False
+297,BUX,Buxton Resources,buy,2023-05-10,2023-05-10,1,1,17000.0,False,False
+561,FEG,Far East Gold,buy,2023-05-10,2023-05-10,1,1,23925.0,False,False
+950,NAB,National Australia Bank,sell,2023-05-11,2023-05-11,1,1,32303.0,True,True
+129,APE,Eagers Automotive,sell,2023-05-11,2023-05-11,1,1,3500385.0,True,True
+414,CQE,Charter Hall Social Infrastructure REIT,buy,2023-05-11,2023-05-11,1,1,44850.0,False,False
+941,NAB,National Australia Bank,buy,2023-05-11,2023-05-11,1,1,32303.0,True,True
+365,CHC,Charter Hall,buy,2023-05-11,2023-05-11,2,2,632125.0,True,False
+415,CQR,Charter Hall Retail REIT,buy,2023-05-11,2023-05-11,1,1,38300.0,True,False
+253,BMR,Ballymore Resources,buy,2023-05-12,2023-05-16,2,2,52250.0,False,False
+1017,NWC,New World Resources,buy,2023-05-12,2023-05-16,2,2,27811.0,False,False
+814,LEG,Legend Mining,buy,2023-05-12,2023-05-12,1,1,81867.0,False,False
+482,DRE,Dreadnought Resources,buy,2023-05-12,2023-05-12,1,1,482071.0,False,False
+743,ING,Inghams Group,buy,2023-05-12,2023-05-12,2,2,35643.0,False,False
+1401,TIE,Tietto Minerals,buy,2023-05-12,2023-05-12,1,1,154724.0,False,False
+1334,STN,Saturn Metals,buy,2023-05-12,2023-05-15,2,1,97472.0,False,False
+761,IXR,Ionic Rare EARTHS,buy,2023-05-15,2023-05-16,2,1,49039.0,False,False
+923,MRZ,Mont Royal Resources,buy,2023-05-16,2023-05-16,1,1,35422.0,False,False
+1345,SUH,Southern Hemisphere Mining,buy,2023-05-16,2023-05-16,1,1,20400.0,False,False
+681,HPR,High Peak Royalties,buy,2023-05-16,2023-05-16,1,1,49155.0,False,False
+806,KZR,Kalamazoo Resources,buy,2023-05-16,2023-05-16,1,1,28625.0,False,False
+211,BDG,Black Dragon Gold Corp,buy,2023-05-16,2023-05-17,2,2,38149.0,False,False
+1362,SYR,Syrah Resources,buy,2023-05-17,2023-05-17,1,1,182000.0,False,False
+1045,OML,Ooh!Media,buy,2023-05-17,2023-05-17,1,1,35280.0,False,False
+1015,NVA,Nova Minerals,buy,2023-05-17,2023-05-17,1,1,104914.0,False,False
+523,ELD,Elders,buy,2023-05-17,2023-05-17,1,1,103350.0,False,False
+1531,WML,Woomera Mining,buy,2023-05-17,2023-05-17,2,1,105994.0,False,False
+553,EXR,Elixir Energy,buy,2023-05-17,2023-05-17,1,1,31152.0,False,False
+431,CTD,Corporate Travel Management,sell,2023-05-18,2023-05-18,1,1,1253906.0,False,False
+671,HLI,Helia Group,buy,2023-05-18,2023-05-18,1,1,37416.0,False,False
+586,FSI,Flagship Investments,buy,2023-05-18,2023-05-18,1,1,24543.0,False,False
+36,AFI,Australian Foundation Investment,buy,2023-05-18,2023-05-18,1,1,19006.0,True,False
+1217,RTR,Rumble Resources,buy,2023-05-19,2023-05-19,1,1,155490.0,False,False
+1008,NTM,NT Minerals,buy,2023-05-19,2023-05-19,2,2,68000.0,False,False
+1439,TRE,Toubani Resources,buy,2023-05-19,2023-05-19,1,1,21105.0,False,False
+1204,RML,Resolution Minerals,buy,2023-05-22,2023-05-22,1,1,25000.0,False,False
+1505,WBC,Westpac,buy,2023-05-22,2023-05-22,1,1,49442.0,True,False
+966,NES,Nelson Resources,buy,2023-05-22,2023-05-22,1,1,30000.0,False,False
+30,ADN,Andromeda Metals,buy,2023-05-24,2023-05-24,1,1,445262.0,False,False
+327,CAR,Carsales.com,sell,2023-05-24,2023-05-24,1,1,1597719.0,True,False
+1459,UNI,Universal Store,buy,2023-05-24,2023-05-24,1,1,60752.0,False,False
+1156,QGL,Quantum Graphite,buy,2023-05-24,2023-05-24,1,1,100161.0,False,False
+64,ALD,Ampol,buy,2023-05-25,2023-05-25,1,1,35036.0,True,False
+1466,VEA,Viva Energy Group,buy,2023-05-25,2023-05-25,1,1,20800.0,True,True
+614,GMG,Goodman Group,sell,2023-05-25,2023-05-25,1,1,20187110.0,True,False
+799,KLS,Kelsian Group,sell,2023-05-25,2023-05-25,1,1,5008624.0,False,False
+1071,PEX,Peel Mining,buy,2023-05-25,2023-05-25,1,1,55000.0,False,False
+1263,SFX,Sheffield Resources,buy,2023-05-25,2023-05-25,1,1,195983.0,False,False
+828,LM8,Lunnon Metals,buy,2023-05-26,2023-05-26,1,1,100000.0,False,False
+875,MEI,Meteoric Resources,sell,2023-05-26,2023-05-26,1,1,1000000.0,False,False
+122,APE,Eagers Automotive,buy,2023-05-26,2023-06-02,7,2,790709.0,True,True
+380,CII,Ci Resources,buy,2023-05-26,2023-05-26,1,1,29922.0,False,False
+258,BNL,Blue Star Helium,sell,2023-05-26,2023-05-26,1,1,41400.0,False,True
+257,BNL,Blue Star Helium,buy,2023-05-29,2023-05-29,1,1,26000.0,False,True
+293,BTR,Brightstar Resources,buy,2023-05-30,2023-05-30,1,1,27000.0,False,False
+670,HHR,Hartshead Resources,buy,2023-05-31,2023-06-06,3,1,195727.0,False,False
+169,AUC,Ausgold,buy,2023-05-31,2023-06-02,2,2,177594.0,False,False
+710,IEL,Idp Education,buy,2023-05-31,2023-05-31,1,1,26301.0,False,False
+148,ARR,American Rare Earths,buy,2023-05-31,2023-05-31,1,1,60095.0,False,False
+1042,OMA,Omega Oil & Gas,buy,2023-05-31,2023-06-07,6,2,1188658.0,False,False
+664,HAS,Hastings Technology Metals,buy,2023-06-01,2023-06-05,2,2,148171.0,False,False
+1440,TRE,Toubani Resources,buy,2023-06-01,2023-06-01,1,1,17649.0,False,False
+1152,QAN,Qantas Airways,sell,2023-06-01,2023-06-01,1,1,16869750.0,True,False
+679,HOR,Horseshoe Metals,sell,2023-06-02,2023-06-02,1,1,10200.0,False,False
+876,MEU,Marmota,buy,2023-06-02,2023-06-02,1,1,23946.0,False,False
+902,MP1,Megaport,buy,2023-06-02,2023-06-02,1,1,28442.0,True,False
+1514,WES,Wesfarmers,buy,2023-06-02,2023-06-02,1,1,18348.0,True,False
+687,HTM,High-Tech Metals,buy,2023-06-05,2023-06-05,1,1,10250.0,False,False
+1260,SFR,Sandfire Resources,buy,2023-06-05,2023-06-05,1,1,98763.0,True,False
+123,APE,Eagers Automotive,buy,2023-06-05,2023-06-08,4,1,505579.0,True,True
+39,AGC,Australian Gold and Copper,buy,2023-06-05,2023-06-05,1,1,12120.0,False,False
+1333,STG,Straker Translations,buy,2023-06-05,2023-06-05,1,1,14980.0,False,False
+924,MSB,Mesoblast,buy,2023-06-05,2023-06-05,1,1,74100.0,True,False
+809,LAM,Laramide Resources,sell,2023-06-05,2023-06-06,2,1,30875.0,False,False
+582,FRB,Firebird Metals,buy,2023-06-05,2023-06-05,1,1,12750.0,False,False
+992,NMT,Neometals,buy,2023-06-05,2023-06-06,2,2,90244.0,False,False
+1449,TVN,Tivan,buy,2023-06-05,2023-06-05,1,1,43714.0,False,False
+1493,VUL,Vulcan Energy Resources,buy,2023-06-06,2023-06-06,1,1,136000.0,False,False
+424,CSR,CSR Ltd,buy,2023-06-06,2023-06-06,1,1,49500.0,False,False
+331,CAZ,Cazaly Resources,buy,2023-06-06,2023-06-06,1,1,16826.0,False,False
+77,ALQ,Als Ltd,buy,2023-06-06,2023-06-06,2,2,603940.0,True,False
+956,NC1,Nico Resources,buy,2023-06-06,2023-06-06,1,1,51000.0,False,False
+1389,TDO,3D Oil,buy,2023-06-06,2023-06-06,1,1,10095.0,False,False
+1101,PNV,Polynovo,buy,2023-06-07,2023-06-08,2,1,59448.0,False,False
+6,5EA,5E Advanced Materials,buy,2023-06-07,2023-06-07,1,1,16383.0,False,False
+1346,SUH,Southern Hemisphere Mining,buy,2023-06-07,2023-06-14,2,2,39790.0,False,False
+351,CDA,Codan,buy,2023-06-08,2023-06-08,1,1,29000.0,True,False
+395,COB,Cobalt Blue Holdings,buy,2023-06-08,2023-06-08,1,1,10000.0,False,False
+912,MQG,Macquarie Group,buy,2023-06-08,2023-06-08,1,1,69881.0,True,True
+895,MMI,Metro Mining,buy,2023-06-09,2023-06-09,1,1,11970.0,False,False
+209,BCK,Brockman Mining,buy,2023-06-13,2023-06-13,1,1,23942.0,False,False
+901,MOM,Moab Minerals,buy,2023-06-13,2023-06-13,1,1,50000.0,False,False
+717,IFT,Infratil,buy,2023-06-13,2023-06-13,2,1,747097.0,True,False
+888,MI6,Minerals 260,buy,2023-06-13,2023-06-13,1,1,36555.0,True,False
+1560,WYX,Western Yilgarn NL,buy,2023-06-14,2023-06-14,1,1,17257.0,False,False
+1545,WTC,Wisetech Global,sell,2023-06-14,2023-06-14,1,1,786801.0,True,False
+972,NEU,Neuren Pharmaceuticals,sell,2023-06-14,2023-06-14,1,1,15275000.0,True,False
+1448,TUL,Tulla Resources,sell,2023-06-14,2023-06-14,1,1,527224.0,False,False
+936,MVL,Marvel Gold,buy,2023-06-15,2023-06-15,1,1,23571.0,False,False
+343,CBE,Cobre,buy,2023-06-15,2023-06-15,1,1,30300.0,False,False
+984,NHF,Nib Holdings,sell,2023-06-15,2023-06-16,2,1,516645.0,True,False
+149,ARR,American Rare Earths,buy,2023-06-16,2023-06-16,1,1,15150.0,False,False
+230,BGL,Bellevue Gold,buy,2023-06-16,2023-06-16,1,1,174399.0,True,False
+181,AZJ,Aurizon Holdings,buy,2023-06-19,2023-06-19,1,1,19000.0,True,False
+321,CAM,Clime Capital,buy,2023-06-29,2023-06-29,1,1,20684.0,False,False
+836,LRK,Lark Distilling Co,buy,2023-06-29,2023-06-30,2,2,143402.0,False,False
+352,CDM,Cadence Capital,buy,2023-06-29,2023-06-29,1,1,152307.0,False,False
+1223,RYD,Ryder Capital,buy,2023-06-29,2023-06-29,1,1,19242.0,False,False
+1237,SCG,Scentre Group,buy,2023-06-29,2023-06-29,1,1,266090.0,True,False
+869,MBH,Maggie Beer,buy,2023-06-29,2023-06-29,3,3,611130.0,False,False
+800,KME,Kip Mcgrath,buy,2023-06-29,2023-06-29,1,1,21500.0,False,False
+1498,WAM,WAM Capital,buy,2023-06-29,2023-06-29,1,1,40207.0,False,False
+446,CYG,Coventry Group,buy,2023-06-30,2023-06-30,1,1,18718.0,False,False
+3,3PL,3P Learning,buy,2023-06-30,2023-06-30,1,1,1220761.0,False,False
+227,BGA,Bega Cheese,buy,2023-06-30,2023-06-30,2,2,77044.0,True,False
+930,MSV,Mitchell Services,buy,2023-06-30,2023-06-30,1,1,49973.0,False,False
+1426,TNE,Technology One,buy,2023-07-05,2023-07-05,1,1,60629.0,True,False
+1143,QAL,Qualitas,buy,2023-07-06,2023-07-10,2,1,259961.0,False,False
+266,BOQ,Bank of Queensland,buy,2023-07-06,2023-07-06,1,1,55599.0,True,False
+1128,PVT,Pivotal Metals,buy,2023-07-07,2023-07-07,1,1,16100.0,False,False
+409,CPN,Caspin Resources,sell,2023-07-07,2023-07-07,1,1,51980.0,False,False
+608,GMD,Genesis Minerals,buy,2023-07-07,2023-07-11,2,2,289470.0,True,False
+1006,NTL,New Talisman Gold Mines,sell,2023-07-10,2023-07-10,1,1,13985.0,False,False
+172,AUR,Auris Minerals,buy,2023-07-10,2023-07-10,1,1,34000.0,False,False
+1378,TBN,Tamboran Resources,buy,2023-07-10,2023-07-10,1,1,85000.0,False,False
+1535,WOT,Wotso Property,buy,2023-07-10,2023-07-17,2,1,78397.0,False,False
+621,GML,Gateway Mining,buy,2023-07-10,2023-07-10,1,1,10196.0,False,False
+174,AWJ,Auric Mining,buy,2023-07-10,2023-07-10,1,1,18000.0,False,False
+1402,TIE,Tietto Minerals,sell,2023-07-11,2023-07-11,1,1,373500.0,False,False
+52,AHN,Athena Resources,buy,2023-07-11,2023-07-11,1,1,13533.0,False,False
+592,G88,Golden Mile Resources,buy,2023-07-12,2023-07-12,1,1,20390.0,False,False
+603,GLN,Galan Lithium,buy,2023-07-14,2023-07-14,2,1,104555.0,False,False
+1224,RYD,Ryder Capital,buy,2023-07-14,2023-07-21,2,1,27485.0,False,False
+865,MAU,Magnetic Resources,buy,2023-07-14,2023-07-14,1,1,23367.0,False,False
+877,MEU,Marmota,buy,2023-07-17,2023-07-24,2,1,67444.0,False,False
+810,LAM,Laramide Resources,sell,2023-07-17,2023-07-17,1,1,19110.0,False,False
+1397,TG6,TG Metals,buy,2023-07-17,2023-07-17,1,1,11247.0,False,False
+1073,PGF,PM Capital Global Opportunities,buy,2023-07-18,2023-07-18,1,1,36845.0,True,False
+1361,SYA,Sayona Mining,sell,2023-07-19,2023-07-19,1,1,1681617.0,False,False
+1503,WAR,Wam Strategic Value,buy,2023-07-19,2023-07-19,1,1,59930.0,False,False
+1104,POL,Polymetals Resources,buy,2023-07-19,2023-07-20,2,2,61072.0,False,False
+805,KYP,Kinatico,sell,2023-07-20,2023-07-20,1,1,22000.0,False,True
+1491,VSR,Voltaic Strategic Resources,buy,2023-07-20,2023-07-20,1,1,10000.0,False,False
+804,KYP,Kinatico,buy,2023-07-20,2023-07-20,1,1,29272.0,False,True
+1225,RYD,Ryder Capital,buy,2023-07-24,2023-07-24,2,2,102067.0,False,False
+1007,NTL,New Talisman Gold Mines,sell,2023-07-24,2023-07-28,2,1,21941.0,False,False
+720,ILT,Iltani Resources,buy,2023-07-24,2023-07-28,3,2,61275.0,False,False
+811,LAM,Laramide Resources,sell,2023-07-25,2023-07-25,1,1,10000.0,False,False
+243,BKI,BKI Investment,buy,2023-07-25,2023-07-27,2,1,450643.0,False,False
+224,BEZ,Besra Gold,sell,2023-07-26,2023-07-26,1,1,750022.0,False,False
+591,G1A,Galena Mining,buy,2023-07-26,2023-07-26,1,1,27148.0,False,False
+566,FHE,Frontier Energy,buy,2023-07-26,2023-07-26,1,1,98548.0,False,False
+97,AMI,Aurelia Metals,buy,2023-07-26,2023-07-26,1,1,40050.0,False,False
+353,CDM,Cadence Capital,buy,2023-07-26,2023-08-01,2,1,28338.0,False,False
+1105,POL,Polymetals Resources,buy,2023-07-27,2023-07-27,1,1,64444.0,False,False
+1222,RXL,ROX Resources,buy,2023-07-27,2023-07-27,1,1,97600.0,False,False
+1168,QXR,QX Resources Ltd,buy,2023-07-28,2023-07-28,1,1,10860.0,False,False
+1092,PNI,Pinnacle Investment Management,sell,2023-07-28,2023-07-28,1,1,155601.0,True,False
+913,MQG,Macquarie Group,buy,2023-07-28,2023-08-02,2,2,173246.0,True,False
+1495,WA8,Warriedar Resources Ltd,buy,2023-07-28,2023-07-28,1,1,20000.0,False,False
+783,JRV,Jervois Global,buy,2023-07-28,2023-07-28,1,1,49999.0,False,False
+940,MZZ,Matador Mining Ltd,buy,2023-07-31,2023-07-31,1,1,38198.0,False,False
+1379,TBN,Tamboran Resources Ltd,buy,2023-07-31,2023-07-31,1,1,72500.0,False,False
+831,LMG,Latrobe Magnesium Ltd,buy,2023-07-31,2023-07-31,1,1,29000.0,False,False
+975,NGX,NGX Ltd,buy,2023-08-01,2023-08-01,1,1,241363.0,False,False
+934,MTS,Metcash Ltd,buy,2023-08-01,2023-08-01,1,1,72570.0,True,False
+1170,RDM,Red Metal Ltd,buy,2023-08-01,2023-08-01,1,1,59500.0,False,False
+53,AHN,Athena Resources Ltd,buy,2023-08-02,2023-08-02,1,1,13038.0,False,False
+1365,T92,Terra Uranium Ltd,buy,2023-08-02,2023-08-02,1,1,10397.0,False,False
+1422,TMK,TMK Energy Ltd,buy,2023-08-02,2023-08-02,1,1,15000.0,False,False
+74,ALM,Alma Metals Ltd,buy,2023-08-03,2023-08-08,2,1,42772.0,False,False
+1196,RIO,RIO Tinto Ltd,buy,2023-08-03,2023-08-03,1,1,49930.0,True,False
+651,GRX,Greenx Metals Ltd,sell,2023-08-03,2023-08-03,1,1,242986.0,False,False
+1068,PEB,Pacific Edge Ltd,buy,2023-08-04,2023-08-04,1,1,49860.0,False,False
+1069,PEN,Peninsula Energy Ltd,sell,2023-08-04,2023-08-04,1,1,61264.0,False,False
+528,ELT,Elementos Ltd,buy,2023-08-07,2023-08-11,2,1,86880.0,False,False
+842,LSR,Lodestar Minerals Ltd,buy,2023-08-07,2023-08-07,1,1,20000.0,False,False
+832,LOM,Lucapa Diamond Company,buy,2023-08-07,2023-08-07,1,1,248650.0,False,False
+1060,PAT,Patriot Lithium Ltd,buy,2023-08-07,2023-08-08,4,4,68645.0,False,False
+1504,WAR,Wam Strategic Value,buy,2023-08-08,2023-08-08,1,1,59076.0,False,False
+1509,WCN,White Cliff Minerals,buy,2023-08-08,2023-08-08,1,1,20000.0,False,False
+260,BOE,Boss Energy,buy,2023-08-08,2023-08-08,1,1,69467.0,False,False
+175,AWJ,Auric Mining,buy,2023-08-08,2023-08-08,1,1,42983.0,False,False
+1041,OJC,The Original Juice,buy,2023-08-08,2023-08-09,2,1,50137.0,False,False
+530,EMD,Emyria,buy,2023-08-08,2023-08-09,3,3,51289.0,False,False
+158,ASP,Aspermont,buy,2023-08-08,2023-08-08,1,1,13500.0,False,False
+1380,TBN,Tamboran Resources,buy,2023-08-08,2023-08-14,2,1,108600.0,False,False
+9,A11,Atlantic Lithium,buy,2023-08-08,2023-08-10,3,3,216980.0,False,False
+1325,SSL,Sietel,buy,2023-08-09,2023-08-10,2,1,87000.0,False,False
+354,CDM,Cadence Capital,buy,2023-08-09,2023-08-10,2,1,75179.0,False,False
+294,BUR,Burley Minerals,buy,2023-08-09,2023-08-09,1,1,15257.0,False,False
+957,NC1,Nico Resources,buy,2023-08-09,2023-08-10,2,1,69350.0,False,False
+556,FAU,First Au,buy,2023-08-09,2023-08-09,1,1,75000.0,False,False
+544,EVR,EV Resources,buy,2023-08-09,2023-08-09,1,1,22500.0,False,False
+967,NES,Nelson Resources,buy,2023-08-09,2023-08-09,1,1,18098.0,False,False
+1038,ODE,Odessa Minerals,buy,2023-08-09,2023-08-09,2,2,119625.0,False,False
+396,COD,Coda Minerals,buy,2023-08-10,2023-08-10,1,1,20125.0,False,False
+791,KAU,Kaiser Reef,buy,2023-08-10,2023-08-10,1,1,15000.0,False,False
+1088,PMT,Patriot Battery Metals,buy,2023-08-11,2023-08-11,1,1,48794.0,False,False
+413,CPV,Clearvue Technologies,buy,2023-08-11,2023-08-11,1,1,79194.0,False,False
+1197,RIO,Rio Tinto,buy,2023-08-11,2023-08-11,1,1,49917.0,True,False
+661,GWA,GWA Group,buy,2023-08-14,2023-08-14,1,1,62480.0,False,False
+248,BLD,Boral,buy,2023-08-14,2023-08-14,1,1,50700.0,False,False
+1415,TLS,Telstra Group,buy,2023-08-23,2023-08-23,1,1,10024.0,True,False
+689,HUB,HUB24,sell,2023-08-24,2023-08-30,2,2,12522727.0,True,False
+502,DXS,Dexus,buy,2023-08-24,2023-08-24,1,1,20147.0,True,False
+615,GMG,Goodman Group,sell,2023-08-24,2023-08-24,2,1,12019782.0,True,True
+421,CSL,CSL,sell,2023-08-24,2023-08-25,2,2,10896201.0,True,False
+163,AUB,AUB Group,buy,2023-08-24,2023-08-24,1,1,30150.0,True,False
+1257,SEK,Seek Ltd,sell,2023-08-24,2023-08-24,1,1,1167560.0,True,False
+715,IFL,Insignia Financial,buy,2023-08-25,2023-08-25,1,1,49999.0,False,False
+736,INA,Ingenia Communities Group,buy,2023-08-25,2023-08-25,1,1,19996.0,False,False
+1218,RWC,Reliance Worldwide Corporation,buy,2023-08-25,2023-08-25,1,1,40053.0,False,False
+1368,TAH,Tabcorp Holdings,buy,2023-08-25,2023-08-28,2,2,204750.0,True,False
+436,CWY,Cleanaway Waste Management,buy,2023-08-28,2023-08-28,1,1,51011.0,True,False
+1233,S32,South32,sell,2023-08-28,2023-08-28,1,1,195763.0,True,False
+764,JBH,JB Hi-Fi,sell,2023-08-28,2023-08-29,2,2,1827428.0,True,False
+1174,REA,REA Group,sell,2023-08-31,2023-08-31,1,1,330476.0,True,False
+376,CIA,Champion Iron,sell,2023-08-31,2023-08-31,1,1,11900000.0,False,False
+284,BSL,Bluescope Steel,sell,2023-09-01,2023-09-01,1,1,3096156.0,True,True
+1077,PLS,Pilbara Minerals,sell,2023-09-01,2023-09-01,1,1,5761000.0,True,False
+422,CSL,CSL,sell,2023-09-01,2023-09-01,1,1,365563.0,True,False
+1532,WOR,Worley,buy,2023-09-05,2023-09-05,1,1,85910.0,True,False
+400,COH,Cochlear,buy,2023-09-05,2023-09-05,1,1,34806.0,True,False
+634,GOZ,Growthpoint Properties,buy,2023-09-06,2023-09-06,1,1,120050.0,True,False
+192,BAP,Bapcor,buy,2023-09-06,2023-09-11,2,2,350019.0,False,False
+1219,RWC,Reliance Worldwide,buy,2023-09-06,2023-09-12,2,2,98697.0,False,False
+477,DOW,Downer Edi,buy,2023-09-06,2023-09-06,1,1,49761.0,True,False
+45,AGL,AGL Energy,buy,2023-09-07,2023-09-07,1,1,99210.0,True,False
+1341,STO,Santos,sell,2023-09-07,2023-09-08,2,1,4677286.0,True,True
+611,GMG,Goodman Group,buy,2023-09-08,2023-09-08,1,1,134560.0,True,True
+157,ASK,Abacus Storage King,buy,2023-09-11,2023-09-11,1,1,39999.0,False,False
+281,BSL,Bluescope Steel,buy,2023-09-12,2023-09-12,1,1,99482.0,True,True
+1336,STO,Santos,buy,2023-09-12,2023-09-12,1,1,156400.0,True,True
+880,MFG,Magellan,buy,2023-09-12,2023-09-12,1,1,236750.0,False,False
+942,NAB,National Australia Bank,buy,2023-09-13,2023-09-13,1,1,99839.0,True,False
+616,GMG,Goodman Group,sell,2023-09-15,2023-09-15,2,1,19170990.0,True,True
+1243,SDF,Steadfast Group,buy,2023-09-18,2023-09-18,1,1,27000.0,True,False
+1145,QAL,Qualitas,sell,2023-09-18,2023-09-18,1,1,64800.0,False,False
+1408,TLC,The Lottery Corp,buy,2023-09-19,2023-09-19,1,1,47240.0,True,False
+1513,WEB,Webjet,buy,2023-09-19,2023-09-19,1,1,74911.0,False,False
+84,ALU,Altium,buy,2023-09-20,2023-09-20,1,1,44384.0,False,False
+1066,PDN,Paladin Energy,buy,2023-09-20,2023-09-20,1,1,97500.0,True,False
+978,NHC,New Hope Corporation,buy,2023-09-20,2023-09-22,4,4,722875.0,True,False
+298,BVS,Bravura Solutions,buy,2023-09-20,2023-09-25,4,2,5151573.0,True,False
+46,AGL,AGL Energy,buy,2023-09-20,2023-09-21,3,1,107070.0,True,False
+1383,TCL,Transurban Group,buy,2023-09-21,2023-09-21,3,3,227819.0,True,False
+1326,SSM,Service Stream,buy,2023-09-22,2023-09-22,1,1,22673.0,True,False
+1253,SDV,Scidev,buy,2023-09-22,2023-09-22,1,1,37945.0,False,False
+1039,OEC,Orbital Corporation,buy,2023-09-26,2023-09-28,2,2,53437.0,False,False
+939,MYS,Mystate,buy,2023-09-26,2023-09-26,1,1,46700.0,False,False
+1562,XRF,XRF Scientific,buy,2023-09-26,2023-09-26,2,2,42388.0,False,False
+40,AGE,Alligator Energy,buy,2023-09-26,2023-09-27,2,1,53500.0,False,False
+322,CAM,Clime Capital,buy,2023-09-26,2023-09-26,1,1,31840.0,False,False
+5,4DS,4DS Memory,sell,2023-09-27,2023-09-27,1,1,972088.0,False,False
+1192,RHT,Resonance Health,buy,2023-09-27,2023-09-27,1,1,44622.0,False,False
+98,AMI,Aurelia Metals,buy,2023-09-27,2023-09-27,1,1,25394.0,False,False
+539,EQN,Equinox Resources,buy,2023-09-28,2023-09-28,1,1,20114.0,False,False
+432,CUP,Count,buy,2023-09-28,2023-09-28,1,1,98545.0,False,False
+1282,SGR,The Star Entertainment,buy,2023-09-28,2023-09-28,1,1,20009.0,False,False
+1286,SHJ,Shine Justice,buy,2023-09-28,2023-09-28,1,1,94172.0,False,False
+86,ALX,Atlas Arteria,buy,2023-10-02,2023-10-03,2,2,138041.0,True,False
+808,L1M,Lightning Minerals,buy,2023-10-03,2023-10-05,2,2,23794.0,False,False
+451,CYM,Cyprium Metals,buy,2023-10-03,2023-10-03,1,1,757721.0,False,False
+557,FAU,First Au,buy,2023-10-04,2023-10-04,1,1,47183.0,False,False
+741,INF,Infinity Lithium,buy,2023-10-04,2023-10-04,1,1,65311.0,False,False
+762,JAT,Jatcorp,buy,2023-10-04,2023-10-04,1,1,24703.0,False,False
+375,CI1,Credit Intelligence,sell,2023-10-04,2023-10-04,1,1,13700.0,False,False
+205,BCB,Bowen Coking Coal,buy,2023-10-05,2023-10-05,1,1,99600.0,False,False
+408,COS,Cosol,sell,2023-10-05,2023-10-05,1,1,620000.0,False,False
+220,BET,Betmakers Technology,buy,2023-10-05,2023-10-09,3,1,272938.0,False,False
+961,NEC,Nine Entertainment,buy,2023-10-05,2023-10-05,1,1,19998.0,False,False
+921,MRR,Minrex Resources,buy,2023-10-05,2023-10-05,1,1,57600.0,False,False
+1486,VMS,Venture Minerals,buy,2023-10-05,2023-10-05,1,1,16676.0,False,False
+918,MQR,Marquee Resources,buy,2023-10-05,2023-10-06,2,1,30066.0,False,False
+1205,RMS,Ramelius Resources,buy,2023-10-05,2023-10-05,1,1,50004.0,True,False
+1283,SGR,The Star Entertainment,buy,2023-10-06,2023-10-06,1,1,55098.0,False,False
+996,NRX,Noronex,buy,2023-10-06,2023-10-06,1,1,10289.0,False,False
+412,CPU,Computershare,sell,2023-10-06,2023-10-06,1,1,6993505.0,True,False
+1528,WIN,Widgie Nickel,buy,2023-10-06,2023-10-06,1,1,10954.0,False,False
+584,FRI,Finbar Group,buy,2023-10-06,2023-10-06,1,1,21991.0,False,False
+938,MYR,Myer Holdings,buy,2023-10-09,2023-10-09,1,1,125000.0,False,False
+1320,SOP,Synertec Corp,sell,2023-10-10,2023-10-10,1,1,1470000.0,False,False
+274,BRG,Breville,sell,2023-10-11,2023-10-11,1,1,555609.0,True,True
+1310,SNL,Supply Network,sell,2023-10-11,2023-10-11,1,1,2384000.0,False,False
+1146,QAN,Qantas Airways,buy,2023-10-11,2023-10-11,1,1,497300.0,True,False
+1135,PXA,Pexa Group,buy,2023-10-13,2023-10-13,1,1,170250.0,False,False
+85,ALU,Altium,buy,2023-10-16,2023-10-17,2,1,40956.0,False,False
+1159,QHL,Quickstep,buy,2023-10-16,2023-10-16,1,1,234674.0,False,False
+339,CBA,Commonwealth Bank,sell,2023-10-16,2023-10-16,1,1,997254.0,True,False
+401,COH,Cochlear,buy,2023-10-18,2023-10-18,1,1,34886.0,True,False
+193,BAP,Bapcor,buy,2023-10-18,2023-10-19,7,7,422423.0,False,False
+1523,WHC,Whitehaven Coal,buy,2023-10-19,2023-10-23,4,4,206767.0,True,False
+1416,TLS,Telstra,buy,2023-10-20,2023-10-20,1,1,99999.0,True,False
+419,CSL,CSL,buy,2023-10-20,2023-10-20,1,1,49939.0,True,False
+794,KLS,Kelsian Group,buy,2023-10-23,2023-10-23,1,1,38327.0,False,False
+273,BRG,Breville,buy,2023-10-23,2023-10-23,1,1,115203.0,True,True
+437,CWY,Cleanaway,buy,2023-10-23,2023-10-23,1,1,74988.0,True,False
+1022,NWL,Netwealth Group,buy,2023-10-24,2023-10-24,1,1,39349.0,True,False
+881,MFG,Magellan,buy,2023-10-26,2023-10-26,1,1,249560.0,False,False
+1136,PXA,Pexa Group,buy,2023-10-26,2023-10-26,1,1,26285.0,False,False
+503,DXS,Dexus,buy,2023-10-26,2023-10-26,2,2,89318.0,True,False
+303,BXB,Brambles,buy,2023-10-27,2023-10-31,3,3,274837.0,True,True
+104,ANN,Ansell,buy,2023-10-27,2023-10-27,1,1,26500.0,True,False
+1384,TCL,Transurban,buy,2023-10-27,2023-10-27,1,1,561802.0,True,False
+311,BXB,Brambles,sell,2023-10-27,2023-10-30,2,1,1900486.0,True,True
+264,BOL,Boom Logistics,buy,2023-11-06,2023-11-06,1,1,23025.0,False,False
+133,APW,Aims Property,buy,2023-11-07,2023-11-08,2,1,37242.0,False,False
+914,MQG,Macquarie Group,buy,2023-11-07,2023-11-08,2,2,282908.0,True,False
+345,CCP,Credit Corp Group,buy,2023-11-07,2023-11-07,1,1,111681.0,False,False
+164,AUB,AUB Group,buy,2023-11-07,2023-11-07,1,1,34087.0,True,False
+833,LOT,Lotus Resources,buy,2023-11-07,2023-11-07,1,1,182331.0,False,False
+1033,OBL,Omni Bridgeway,buy,2023-11-07,2023-11-10,3,2,44053.0,False,False
+221,BET,Betmakers,buy,2023-11-07,2023-11-09,3,1,174340.0,False,False
+1063,PCG,Pengana Capital Group,buy,2023-11-07,2023-11-07,1,1,31541.0,False,False
+270,BPT,Beach Energy,buy,2023-11-07,2023-11-07,1,1,30200.0,True,False
+567,FHE,Frontier Energy,buy,2023-11-08,2023-11-08,1,1,21193.0,False,False
+763,JAT,Jatcorp,buy,2023-11-08,2023-11-08,1,1,196764.0,False,False
+990,NIM,Nimy Resources,buy,2023-11-08,2023-11-08,1,1,45620.0,False,False
+504,DXS,Dexus,buy,2023-11-08,2023-11-08,1,1,29533.0,True,False
+452,CZN,Corazon Mining,buy,2023-11-08,2023-11-09,2,2,28981.0,False,False
+873,MDR,Medadvisor,sell,2023-11-08,2023-11-08,1,1,1232452.0,False,False
+11,A1M,Aic Mines,buy,2023-11-09,2023-11-09,1,1,300000.0,False,False
+1061,PAT,Patriot Lithium,buy,2023-11-09,2023-11-09,1,1,78334.0,False,False
+1106,PPC,Peet,buy,2023-11-09,2023-11-09,1,1,29994.0,False,False
+1123,PVE,Po Valley Energy,buy,2023-11-09,2023-11-09,1,1,18840.0,False,False
+1460,USL,Unico Silver,buy,2023-11-09,2023-11-09,1,1,30898.0,False,False
+1510,WCN,White Cliff Minerals,buy,2023-11-09,2023-11-09,1,1,36000.0,False,False
+632,GOR,Gold Road Resources,sell,2023-11-10,2023-11-10,1,1,370003.0,False,False
+1058,ORI,Orica,buy,2023-11-10,2023-11-10,1,1,79206.0,True,False
+943,NAB,National Australia Bank,buy,2023-11-10,2023-11-10,1,1,49555.0,True,False
+751,IPX,Iperionx,buy,2023-11-13,2023-11-13,1,1,763141.0,False,False
+275,BRG,Breville,sell,2023-11-13,2023-11-13,1,1,352885.0,True,True
+1405,TKM,Trek Metals,buy,2023-11-15,2023-11-15,1,1,39379.0,False,False
+1364,SZL,Sezzle,buy,2023-11-15,2023-11-16,2,1,631192.0,False,False
+1302,SKT,Sky Network Television,buy,2023-11-15,2023-11-15,1,1,27189.0,False,False
+1539,WPR,Waypoint REIT,buy,2023-11-15,2023-11-15,1,1,46600.0,False,False
+1536,WOT,Wotso Property,buy,2023-11-15,2023-11-15,1,1,80941.0,False,False
+1167,QVE,QV Equities,buy,2023-11-15,2023-11-15,1,1,34965.0,False,False
+870,MBH,Maggie Beer,buy,2023-11-15,2023-11-16,2,2,234490.0,False,False
+132,APM,APM Human Services,buy,2023-11-15,2023-11-16,2,1,3957022.0,False,False
+858,LYC,Lynas Rare Earths,sell,2023-11-15,2023-11-15,1,1,7041685.0,True,False
+1040,OFX,OFX Group,buy,2023-11-15,2023-11-15,1,1,71957.0,False,False
+1190,RHC,Ramsay Health Care,buy,2023-11-15,2023-11-16,2,2,245481.0,True,False
+931,MSV,Mitchell Services,buy,2023-11-15,2023-11-15,1,1,35000.0,False,False
+1476,VEA,Viva Energy,sell,2023-11-16,2023-11-16,1,1,1273703.0,True,False
+57,AKE,Allkem,buy,2023-11-16,2023-11-17,2,2,245437.0,False,False
+1565,XRO,Xero,buy,2023-11-16,2023-11-16,1,1,142520.0,True,False
+362,CGF,Challenger,buy,2023-11-16,2023-11-16,1,1,102550.0,True,False
+173,AVA,AVA Risk Group,buy,2023-11-17,2023-11-17,1,1,48962.0,False,False
+852,LVH,Livehire,buy,2023-11-17,2023-11-17,1,1,674641.0,False,False
+17,AAP,Australian Agricultural Projects,buy,2023-11-17,2023-11-17,1,1,10519.0,False,False
+843,LSR,Lodestar Minerals,sell,2023-11-17,2023-11-17,1,1,43750.0,False,False
+774,JIN,Jumbo Interactive,buy,2023-11-17,2023-11-17,1,1,28040.0,False,False
+1124,PVE,Po Valley Energy,buy,2023-11-20,2023-11-20,1,1,10300.0,False,False
+721,ILT,Iltani Resources,buy,2023-11-20,2023-11-20,1,1,10862.0,False,False
+768,JBY,James Bay Minerals,buy,2023-11-21,2023-11-21,2,2,48015.0,False,False
+1284,SGR,The Star Entertainment,buy,2023-11-21,2023-11-21,1,1,19911.0,False,False
+1087,PME,Pro Medicus,sell,2023-11-21,2023-11-21,1,1,88020000.0,True,True
+1211,RMY,Rma Global,buy,2023-11-24,2023-11-24,2,2,235873.0,False,False
+1132,PWH,PWR Holdings,buy,2023-11-24,2023-11-24,2,2,429152.0,False,False
+1120,PSQ,Pacific Smiles Group,buy,2023-11-24,2023-11-27,3,3,163345.0,False,False
+678,HMY,Harmoney Corp,buy,2023-11-24,2023-11-24,1,1,16748.0,False,False
+565,FGG,Future Generation Global,buy,2023-11-27,2023-12-01,2,1,83210.0,False,False
+727,IMB,Intelligent Monitoring Group,buy,2023-11-27,2023-11-27,1,1,144321.0,False,False
+1080,PME,Pro Medicus,buy,2023-11-27,2023-11-27,1,1,22510.0,True,True
+1359,SWF,Selfwealth,buy,2023-11-27,2023-11-27,1,1,1020712.0,False,False
+554,EZL,EUROZ Hartleys Group,buy,2023-11-27,2023-11-27,1,1,67563.0,False,False
+496,DUG,DUG Technology,sell,2023-11-28,2023-11-28,1,1,4625000.0,False,True
+1431,TNE,Technology One,sell,2023-11-28,2023-11-28,1,1,3889334.0,True,False
+447,CYG,Coventry Group,buy,2023-11-28,2023-11-28,1,1,12755.0,False,False
+551,EXP,Experience Co,buy,2023-11-30,2023-11-30,1,1,508717.0,False,False
+1129,PVT,Pivotal Metals,buy,2023-11-30,2023-11-30,1,1,16204.0,False,False
+1125,PVE,Po Valley Energy,buy,2023-11-30,2023-11-30,1,1,13410.0,False,False
+425,CSR,CSR,buy,2023-11-30,2023-11-30,1,1,58500.0,False,False
+495,DUG,DUG Technology,buy,2023-11-30,2023-11-30,1,1,40797.0,False,True
+784,KAR,Karoon Energy,buy,2023-12-01,2023-12-01,1,1,102000.0,False,False
+1300,SIX,Sprintex,buy,2023-12-01,2023-12-01,1,1,19195.0,False,False
+705,IDX,Integral Diagnostics,buy,2023-12-01,2023-12-01,1,1,25575.0,False,False
+515,ECL,Excelsior Capital,buy,2023-12-01,2023-12-01,1,1,1010048.0,False,False
+153,ARV,Artemis Resources,buy,2023-12-01,2023-12-01,1,1,19200.0,False,False
+1511,WCN,White Cliff Minerals,buy,2023-12-01,2023-12-01,1,1,36000.0,False,False
+1307,SMI,Santana Minerals,buy,2023-12-01,2023-12-01,1,1,34833.0,False,False
+675,HLS,Healius,buy,2023-12-01,2023-12-04,2,2,130398.0,False,False
+388,CMM,Capricorn Metals,sell,2023-12-04,2023-12-04,1,1,9200000.0,True,False
+1,360,Life360 Inc,sell,2023-12-04,2023-12-04,1,1,5994000.0,True,False
+578,FPR,Fleetpartners Group,buy,2023-12-06,2023-12-06,1,1,29967.0,False,False
+323,CAM,Clime Capital,buy,2023-12-06,2023-12-06,1,1,23279.0,False,True
+1568,ZEO,Zeotech,buy,2023-12-06,2023-12-06,1,1,17015.0,False,False
+398,COG,COG Financial Services,buy,2023-12-06,2023-12-06,1,1,41864.0,False,False
+754,IRE,Iress,buy,2023-12-06,2023-12-06,1,1,50065.0,False,False
+325,CAM,Clime Capital,sell,2023-12-06,2023-12-06,1,1,17988.0,False,True
+728,IMB,Intelligent Monitoring Group,buy,2023-12-07,2023-12-07,1,1,28063.0,False,False
+974,NGI,Navigator Global Investments,buy,2023-12-07,2023-12-07,1,1,43400.0,False,False
+287,BSN,Basin Energy,buy,2023-12-07,2023-12-07,1,1,37275.0,False,False
+1377,TAR,Taruga Minerals,buy,2023-12-07,2023-12-07,1,1,30000.0,False,False
+1490,VSL,Vulcan Steel,buy,2023-12-07,2023-12-07,1,1,20133.0,False,False
+1375,TAL,Talius Group,buy,2023-12-08,2023-12-08,1,1,11000.0,False,False
+627,GNC,Graincorp,sell,2023-12-08,2023-12-08,1,1,1999771.0,False,False
+817,LGL,Lynch Group,buy,2023-12-08,2023-12-08,1,1,100538.0,False,False
+1412,TLM,Talisman Mining,buy,2023-12-08,2023-12-08,1,1,29400.0,False,False
+453,DBF,Duxton Farms,buy,2023-12-08,2023-12-08,2,2,645512.0,False,False
+983,NHF,Nib Holdings,buy,2023-12-08,2023-12-08,1,1,23497.0,True,False
+1456,UBI,Universal Biosensors,buy,2023-12-11,2023-12-11,1,1,14901.0,False,False
+386,CLV,Clover Corporation,buy,2023-12-11,2023-12-11,1,1,16600.0,False,False
+598,GDM,Great Divide Mining,buy,2023-12-11,2023-12-11,1,1,14499.0,False,False
+703,IBG,Ironbark Zinc,buy,2023-12-11,2023-12-11,1,1,43254.0,False,False
+989,NIC,Nickel Industries,buy,2023-12-22,2023-12-22,1,1,501820.0,True,False
+1137,PXA,Pexa Group,buy,2023-12-22,2023-12-22,1,1,53750.0,False,False
+848,LTR,Liontown Resources,sell,2023-12-22,2023-12-22,1,1,1269114.0,True,False
+461,DDR,Dicker Data,buy,2023-12-27,2023-12-27,1,1,58250.0,True,False
+433,CUP,Count Ltd,buy,2023-12-27,2023-12-28,2,1,51999.0,False,False
+455,DCG,Decmil Group Ltd,buy,2023-12-27,2024-01-03,3,1,56498.0,False,False
+1413,TLM,Talisman Mining Ltd,buy,2023-12-27,2023-12-27,1,1,15000.0,False,False
+564,FFM,Firefly Metals,sell,2023-12-27,2023-12-27,1,1,279867.0,False,False
+497,DUI,Diversified United Investment,buy,2023-12-27,2023-12-27,1,1,200000.0,False,False
+315,BYH,Bryah Resources Ltd,buy,2023-12-27,2023-12-27,1,1,13040.0,False,False
+729,IMB,Intelligent Monitoring Group,buy,2023-12-27,2023-12-29,3,1,778542.0,False,False
+925,MSB,Mesoblast,buy,2023-12-28,2023-12-28,2,2,140618.0,True,False
+50,AHC,Austco Healthcare,sell,2023-12-29,2023-12-29,1,1,151511.0,False,False
+324,CAM,Clime Capital,buy,2023-12-29,2023-12-29,1,1,81403.0,False,True
+94,AMA,AMA Group Ltd,buy,2023-12-29,2023-12-29,1,1,19999.0,False,False
+317,C79,Chrysos Corporation,sell,2023-12-29,2023-12-29,1,1,22253.0,False,False
+4,3PL,3P Learning,buy,2023-12-29,2023-12-29,1,1,19116.0,False,False
+668,HE8,Helios Energy,sell,2023-12-29,2023-12-29,1,1,36900.0,False,False
+653,GT1,Green Technology Metals,buy,2024-01-02,2024-01-02,1,1,100215.0,False,False
+10,A11,Atlantic Lithium,buy,2024-01-02,2024-01-02,1,1,40000.0,False,False
+752,IPX,Iperionx,buy,2024-01-03,2024-01-03,1,1,643455.0,False,False
+1213,RPM,RPM Automotive Group,buy,2024-01-04,2024-01-04,1,1,12519.0,False,False
+170,AUC,Ausgold,sell,2024-01-05,2024-01-05,1,1,41478.0,False,False
+316,BYH,Bryah Resources,buy,2024-01-05,2024-01-05,1,1,13110.0,False,False
+780,JLL,Jindalee Lithium,buy,2024-01-08,2024-01-08,1,1,80000.0,False,False
+1311,SNL,Supply Network,sell,2024-01-09,2024-01-09,1,1,812500.0,False,False
+1443,TRM,Truscott Mining,buy,2024-01-10,2024-01-10,1,1,11470.0,False,False
+559,FCG,Freedom Care Group,buy,2024-01-10,2024-01-10,1,1,36173.0,False,False
+1499,WAM,WAM Capital,buy,2024-01-10,2024-01-10,1,1,10051.0,False,False
+1506,WBC,Westpac,buy,2024-01-11,2024-01-11,1,1,29670.0,True,False
+1016,NVA,Nova Minerals Ltd,buy,2024-01-12,2024-01-15,2,2,49147.0,False,False
+232,BHD,Benjamin Hornigold,buy,2024-01-15,2024-01-15,1,1,25500.0,False,False
+601,GL1,Global Lithium Resources,buy,2024-01-15,2024-01-15,1,1,162500.0,False,False
+381,CKA,Cokal,buy,2024-01-17,2024-01-17,1,1,50000.0,False,False
+889,MI6,Minerals 260,buy,2024-01-17,2024-01-17,1,1,120363.0,True,False
+259,BOA,Boadicea Resources,buy,2024-01-19,2024-01-19,1,1,21320.0,False,False
+111,ANO,Advance Zinctek,buy,2024-01-19,2024-01-19,1,1,328466.0,False,False
+753,IR1,Iris Metals,buy,2024-01-19,2024-01-22,2,1,101650.0,False,False
+568,FHE,Frontier Energy,buy,2024-01-23,2024-01-25,2,1,82492.0,False,False
+1541,WR1,Winsome Resources,buy,2024-01-23,2024-01-23,1,1,19916.0,False,False
+533,EMN,Euro Manganese,buy,2024-01-23,2024-01-23,1,1,10861.0,False,False
+812,LAM,Laramide Resourcetd,sell,2024-01-24,2024-01-24,1,1,48300.0,False,False
+1241,SCL,Schrole Group,buy,2024-01-25,2024-01-25,1,1,10000.0,False,False
+1432,TOE,Toro Energy,buy,2024-01-25,2024-01-25,1,1,41089.0,False,False
+37,AFI,Australian Foundation Investment Co,buy,2024-01-29,2024-01-29,1,1,52318.0,True,False
+829,LM8,Lunnon Metals,buy,2024-01-29,2024-01-30,4,3,175295.0,False,False
+1005,NTI,Neurotech International,buy,2024-01-29,2024-01-29,1,1,30820.0,False,False
+1076,PLN,Pioneer Lithium,buy,2024-01-30,2024-01-30,1,1,12875.0,False,False
+1096,PNR,Pantoro,sell,2024-02-01,2024-02-01,1,1,349970.0,False,False
+726,IMA,Image Resources,buy,2024-02-02,2024-02-02,1,1,61000.0,False,False
+866,MAY,Melbana Energy,buy,2024-02-02,2024-02-02,1,1,25072.0,False,False
+1161,QPM,Queensland Pacific Metals,buy,2024-02-05,2024-02-05,1,1,57000.0,False,False
+31,ADV,Ardiden,buy,2024-02-05,2024-02-05,1,1,41407.0,False,False
+1494,VUL,Vulcan Energy Resources,buy,2024-02-05,2024-02-05,1,1,29039.0,False,False
+802,KPG,Kelly Partners Group,buy,2024-02-06,2024-02-06,1,1,16988.0,False,False
+569,FHE,Frontier Energy,buy,2024-02-06,2024-02-06,1,1,80811.0,False,False
+518,EE1,Earths Energy,buy,2024-02-07,2024-02-07,1,1,99540.0,False,False
+1406,TKM,Trek Metals,buy,2024-02-07,2024-02-07,1,1,60006.0,False,False
+372,CHR,Charger Metals,buy,2024-02-08,2024-02-08,1,1,13082.0,False,False
+604,GLN,Galan Lithium,buy,2024-02-08,2024-02-08,1,1,31171.0,False,False
+960,NCK,Nick Scali Ltd,sell,2024-02-12,2024-02-12,1,1,2330201.0,False,False
+1343,STX,Strike Energy Ltd,buy,2024-02-13,2024-02-13,1,1,76250.0,False,False
+860,M2M,MT Malcolm Mines,buy,2024-02-15,2024-02-15,1,1,10575.0,False,False
+1258,SEK,Seek,sell,2024-02-15,2024-02-15,1,1,744912.0,True,True
+373,CHW,Chilwa Minerals,buy,2024-02-15,2024-02-15,1,1,15405.0,False,False
+96,AMH,Amcil,buy,2024-02-15,2024-02-15,1,1,39520.0,False,False
+359,CE1,Calima Energy,buy,2024-02-16,2024-02-16,1,1,287500.0,False,False
+1081,PME,Pro Medicus,buy,2024-02-16,2024-02-21,2,1,147556.0,True,False
+154,ARX,Aroa Biosurgery,buy,2024-02-16,2024-02-16,1,1,187450.0,False,False
+1524,WHC,Whitehaven Coal,buy,2024-02-16,2024-02-20,4,4,396462.0,True,False
+1437,TPW,Temple & Webster,sell,2024-02-16,2024-02-16,2,2,6151200.0,False,False
+1450,TWE,Treasury Wine,buy,2024-02-16,2024-02-16,1,1,28628.0,True,False
+667,HCW,Healthco Healthcare and Wellness REIT,buy,2024-02-16,2024-02-16,1,1,42603677.0,False,False
+623,GNC,Graincorp,buy,2024-02-16,2024-02-20,3,3,139901.0,False,False
+1254,SEK,Seek,buy,2024-02-19,2024-02-21,2,1,54057.0,True,True
+336,CBA,Commonwealth Bank,buy,2024-02-19,2024-02-19,1,1,10774.0,True,False
+360,CF1,Complii Fintech Solutions,buy,2024-02-19,2024-02-19,1,1,20084.0,False,False
+438,CWY,Cleanaway,buy,2024-02-19,2024-02-26,2,2,156157.0,True,False
+100,AMP,AMP,buy,2024-02-19,2024-02-19,1,1,29700.0,True,False
+711,IEL,Idp Education,buy,2024-02-20,2024-02-20,1,1,25199.0,False,False
+288,BSX,Blackstone Minerals,buy,2024-02-20,2024-02-20,1,1,29497.0,False,False
+1046,OML,Ooh!Media,buy,2024-02-20,2024-02-20,1,1,39208.0,False,False
+1569,ZEO,Zeotech,buy,2024-02-20,2024-02-20,1,1,13736.0,False,False
+822,LLC,Lendlease,buy,2024-02-20,2024-02-26,3,3,338348.0,False,False
+636,GPT,GPT Group,buy,2024-02-20,2024-02-22,2,2,101200.0,True,False
+1265,SGM,Sims,buy,2024-02-21,2024-02-21,2,2,73024.0,True,False
+958,NC1,Nico Resources,buy,2024-02-21,2024-02-21,2,2,375000.0,False,False
+370,CHL,Camplify Holdings,buy,2024-02-22,2024-02-22,1,1,20229.0,False,False
+203,BBN,Baby Bunting,buy,2024-02-22,2024-02-23,3,3,110620.0,False,False
+426,CTD,Corporate Travel,buy,2024-02-22,2024-02-22,1,1,1398250.0,False,False
+659,GW1,Greenwing Resources,buy,2024-02-22,2024-02-26,2,1,27975.0,False,False
+745,IPH,IPH,buy,2024-02-23,2024-02-26,2,2,180827.0,False,True
+1369,TAH,Tabcorp,buy,2024-02-23,2024-02-27,2,2,88119.0,True,False
+47,AGL,AGL Energy,buy,2024-02-23,2024-02-23,1,1,15934.0,True,False
+907,MPL,Medibank Private,buy,2024-02-26,2024-02-26,1,1,19710.0,True,False
+225,BFL,BSP Financial Group,buy,2024-02-26,2024-02-26,1,1,10045.0,True,False
+1327,SSM,Service Stream,buy,2024-02-26,2024-02-26,1,1,10350.0,True,True
+1169,RAG,Ragnar Metals,buy,2024-02-26,2024-02-26,1,1,58055.0,False,False
+669,HGO,Hillgrove Resources,buy,2024-02-26,2024-02-26,1,1,73044.0,False,False
+1154,QBE,QBE Insurance,sell,2024-02-26,2024-02-26,1,1,1053380.0,True,False
+301,BWP,BWP Trust,buy,2024-02-27,2024-02-27,1,1,51750.0,True,False
+748,IPH,IPH,sell,2024-02-27,2024-02-27,1,1,646490.0,False,True
+536,EMS,Eastern Metals,buy,2024-02-27,2024-02-27,1,1,34880.0,False,False
+228,BGA,Bega Cheese,sell,2024-02-27,2024-02-27,1,1,209130.0,True,False
+234,BHP,BHP Group,buy,2024-02-27,2024-03-05,2,2,127668.0,True,False
+813,LBL,Laserbond,buy,2024-02-27,2024-02-27,1,1,18750.0,False,False
+1390,TDO,3D Energi,buy,2024-02-27,2024-02-27,1,1,10600.0,False,False
+897,MND,Monadelphous Group,buy,2024-02-28,2024-02-28,1,1,25626.0,True,False
+393,CNU,Chorus,buy,2024-02-28,2024-02-28,2,2,157869.0,True,False
+548,EVT,EVT,buy,2024-02-28,2024-02-28,1,1,125472.0,True,False
+574,FMG,Fortescue,buy,2024-02-28,2024-02-28,1,1,50519.0,True,False
+1438,TPW,Temple & Webster,sell,2024-02-28,2024-02-28,1,1,7768777.0,False,False
+953,NAN,Nanosonics,buy,2024-02-28,2024-03-01,2,2,167924.0,False,False
+1299,SIQ,Smartgroup,sell,2024-02-28,2024-02-28,1,1,53750.0,True,False
+855,LYC,Lynas Rare Earths,buy,2024-02-29,2024-02-29,1,1,161998.0,True,False
+1467,VEA,Viva Energy,buy,2024-02-29,2024-02-29,1,1,10918.0,True,False
+1451,TWE,Treasury Wine Estates,buy,2024-02-29,2024-02-29,1,1,501186.0,True,False
+1342,STO,Santos,sell,2024-02-29,2024-02-29,1,1,1512498.0,True,False
+1144,QAL,Qualitas,buy,2024-03-01,2024-03-01,1,1,55000.0,False,False
+795,KLS,Kelsian Group,buy,2024-03-01,2024-03-04,2,2,91539.0,False,False
+882,MFG,Magellan Financial Group,buy,2024-03-01,2024-03-01,1,1,50406.0,False,False
+1162,QUB,QUBE Holdings,buy,2024-03-04,2024-03-04,1,1,48574.0,False,False
+1266,SGM,Sims,buy,2024-03-05,2024-03-05,1,1,49999.0,True,False
+87,ALX,Atlas Arteria,buy,2024-03-05,2024-03-07,2,2,51018.0,True,False
+542,EVN,Evolution Mining,buy,2024-03-05,2024-03-11,2,2,68612.0,True,False
+1238,SCG,Scentre Group,buy,2024-03-05,2024-03-05,1,1,318950.0,True,False
+366,CHC,Charter Hall Group,buy,2024-03-06,2024-03-06,1,1,149896.0,True,False
+1198,RIO,Rio Tinto,buy,2024-03-06,2024-03-06,1,1,14879.0,True,False
+377,CIA,Champion Iron,sell,2024-03-07,2024-03-07,1,1,261731.0,False,False
+25,AD8,Audinate Group,sell,2024-03-07,2024-03-07,2,2,622747.0,False,False
+1546,WTC,Wisetech Global,sell,2024-03-08,2024-03-08,1,1,599538.0,True,False
+462,DDR,Dicker Data,buy,2024-03-11,2024-03-11,2,2,130050.0,True,False
+985,NHF,Nib Holdings,sell,2024-03-12,2024-03-12,1,1,277018.0,True,False
+439,CWY,Cleanaway,buy,2024-03-12,2024-03-12,1,1,100385.0,True,False
+156,ASH,Ashley Services,buy,2024-03-13,2024-03-13,1,1,841100.0,False,False
+1323,SPZ,Smart Parking,sell,2024-03-13,2024-03-13,1,1,15078.0,False,False
+1347,SUH,Southern Hemisphere Mining,buy,2024-03-13,2024-03-13,2,2,46185.0,False,False
+1457,UBN,Urbanise.com,buy,2024-03-13,2024-03-13,1,1,29687.0,False,False
+1395,TER,Terracom,buy,2024-03-14,2024-03-14,1,1,89511.0,False,False
+856,LYC,Lynas Rare Earths,buy,2024-03-14,2024-03-14,1,1,77929.0,True,False
+815,LFS,Latitude Group,sell,2024-03-14,2024-03-14,1,1,1670950.0,False,False
+851,LVE,Love Group Global,buy,2024-03-15,2024-03-21,2,1,50928.0,False,False
+1564,XRG,Xreality Group,buy,2024-03-15,2024-03-15,1,1,28005.0,False,False
+265,BOL,Boom Logistics,buy,2024-03-15,2024-03-15,1,1,26000.0,False,False
+1312,SNL,Supply Network,sell,2024-03-15,2024-03-18,2,1,248420.0,False,False
+722,ILT,Iltani Resources,buy,2024-03-15,2024-03-15,1,1,11200.0,False,False
+514,EBR,EBR Systems,buy,2024-03-15,2024-03-15,1,1,13059.0,False,False
+151,ARU,Arafura Rare Earths,buy,2024-03-18,2024-03-18,1,1,21000.0,False,False
+206,BCB,Bowen Coking Coal,buy,2024-03-18,2024-03-18,1,1,100000.0,False,False
+519,EE1,Earths Energy Ltd,buy,2024-03-18,2024-03-20,2,2,61000.0,False,False
+204,BBN,Baby Bunting Group,buy,2024-03-18,2024-03-18,1,1,18300.0,False,False
+1330,SSM,Service Stream,sell,2024-03-18,2024-03-18,1,1,2005798.0,True,True
+861,M4M,Macro Metals,buy,2024-03-18,2024-03-21,4,1,416787.0,False,False
+853,LVH,Livehire,buy,2024-03-18,2024-03-18,1,1,31944.0,False,False
+570,FID,Fiducian Group,buy,2024-03-18,2024-03-18,1,1,13289.0,False,False
+75,ALM,Alma Metals,buy,2024-03-19,2024-03-19,1,1,64325.0,False,False
+887,MHJ,Michael Hill International,buy,2024-03-19,2024-03-19,1,1,48597.0,False,False
+730,IMD,IMDEX,buy,2024-03-19,2024-03-19,1,1,14500.0,True,False
+427,CTD,Corporate Travel,buy,2024-03-19,2024-03-19,1,1,17000.0,False,False
+656,GUD,G.U.D,buy,2024-03-20,2024-03-20,1,1,18637.0,False,False
+1370,TAH,Tabcorp,buy,2024-03-20,2024-03-25,2,2,98677.0,True,False
+885,MGR,Mirvac Group,buy,2024-03-20,2024-03-20,1,1,39776.0,True,False
+1131,PVW,PVW Resources,buy,2024-03-20,2024-03-20,1,1,12500.0,False,False
+337,CBA,Commonwealth Bank,buy,2024-03-20,2024-03-20,1,1,116434.0,True,False
+979,NHC,New Hope,buy,2024-03-22,2024-03-26,2,2,517528.0,True,False
+1385,TCL,Transurban Group,buy,2024-03-25,2024-03-25,1,1,52676.0,True,False
+88,ALX,Atlas Arteria,buy,2024-03-26,2024-03-26,1,1,20463.0,True,False
+779,JLG,Johns Lyng Group,sell,2024-03-27,2024-03-27,1,1,618000.0,False,False
+26,AD8,Audinate Group,sell,2024-03-27,2024-03-27,1,1,689603.0,False,False
+1163,QUB,QUBE,buy,2024-03-27,2024-03-27,1,1,44998.0,False,False
+1314,SOL,Washington H Soul Pattinson,buy,2024-04-02,2024-04-09,5,2,20697176.0,True,False
+328,CAR,CAR Group,sell,2024-04-02,2024-04-02,1,1,3970923.0,True,False
+1026,NWL,Netwealth Group,sell,2024-04-04,2024-04-04,3,3,31205937.0,True,False
+657,GUD,G.U.D.,buy,2024-04-05,2024-04-05,1,1,39892.0,False,False
+245,BKW,Brickworks,buy,2024-04-05,2024-04-10,2,2,586480.0,False,True
+680,HPG,Hipages Group,buy,2024-04-08,2024-04-08,1,1,49919.0,False,False
+540,EQT,EQT Holdings,buy,2024-04-08,2024-04-08,1,1,36211.0,False,False
+1193,RHT,Resonance Health,buy,2024-04-08,2024-04-08,1,1,32500.0,False,False
+456,DDB,Dynamic Group,buy,2024-04-08,2024-04-08,1,1,14917.0,False,False
+471,DEV,Devex Resources,buy,2024-04-09,2024-04-15,2,1,914184.0,False,False
+552,EXP,Experience Co,sell,2024-04-09,2024-04-09,1,1,73623.0,False,False
+1407,TKM,Trek Metals,buy,2024-04-09,2024-04-09,1,1,37382.0,False,False
+49,AGY,Argosy Minerals,buy,2024-04-09,2024-04-09,1,1,23625.0,False,False
+28,ADH,Adairs,sell,2024-04-09,2024-04-09,1,1,633884.0,False,False
+1399,TGP,360 Capital Group,buy,2024-04-10,2024-04-10,1,1,683825.0,False,False
+1344,STX,Strike Energy,sell,2024-04-11,2024-04-11,1,1,283263.0,False,False
+385,CLE,Cyclone Metals,buy,2024-04-11,2024-04-11,1,1,30000.0,False,False
+1126,PVE,Po Valley Energy,buy,2024-04-12,2024-04-12,1,1,26295.0,False,False
+520,EE1,Earths Energy,buy,2024-04-12,2024-04-12,1,1,83004.0,False,False
+1458,UBN,Urbanise.com,buy,2024-04-12,2024-04-12,1,1,32883.0,False,False
+926,MSB,Mesoblast,buy,2024-04-12,2024-04-12,1,1,199999.0,True,False
+473,DM1,Desert Metals,buy,2024-04-12,2024-04-12,1,1,11600.0,False,False
+1482,VLS,Vita Life Sciences,sell,2024-04-12,2024-04-12,2,2,2142000.0,False,False
+1321,SPL,Starpharma,buy,2024-04-12,2024-04-15,2,2,23002.0,False,False
+134,APW,Aims Property,buy,2024-04-12,2024-04-12,1,1,74334.0,False,False
+796,KLS,Kelsian Group,buy,2024-04-15,2024-04-15,1,1,378441.0,False,False
+1035,OCC,Orthocell,buy,2024-04-15,2024-04-15,1,1,13646.0,False,False
+682,HPR,High Peak Royalties,buy,2024-04-15,2024-04-15,1,1,41989.0,False,False
+38,AFI,Australian Foundation Investment,buy,2024-04-15,2024-04-15,1,1,30027.0,True,False
+1118,PSC,Prospect Resources,buy,2024-04-15,2024-04-15,1,1,503498.0,False,False
+144,ARF,Arena REIT,buy,2024-04-15,2024-04-15,1,1,20165.0,False,False
+1155,QEM,QEM,buy,2024-04-16,2024-04-16,1,1,10549.0,False,False
+302,BWP,BWP Trust,buy,2024-04-16,2024-04-16,1,1,103682.0,True,False
+1184,REH,Reece,buy,2024-04-16,2024-04-16,1,1,29859.0,True,False
+1371,TAH,Tabcorp,buy,2024-04-16,2024-04-16,1,1,47125.0,True,False
+1376,TAL,Talius Group,buy,2024-04-16,2024-04-16,1,1,14000.0,False,False
+555,FAL,Falcon Metals,buy,2024-04-16,2024-04-16,1,1,10429.0,False,False
+1056,ORG,Origin Energy,sell,2024-04-17,2024-04-17,2,1,2025600.0,True,False
+1547,WTC,Wisetech Global,sell,2024-04-18,2024-04-24,4,2,40332318.0,True,True
+1147,QAN,Qantas,buy,2024-04-18,2024-04-18,1,1,57299.0,True,False
+1315,SOL,Washington H Soul Pattinson,buy,2024-04-18,2024-04-18,1,1,500782.0,True,False
+735,IMU,Imugene Ltd,sell,2024-04-19,2024-04-19,1,1,381113.0,False,False
+136,APZ,Aspen Group,buy,2024-04-19,2024-04-19,1,1,16862.0,False,False
+1049,ORA,Orora Ltd,buy,2024-04-19,2024-04-19,1,1,63900.0,True,False
+1400,TGP,360 Capital Group,buy,2024-04-19,2024-04-19,1,1,43583.0,False,False
+838,LSF,L1 Long Short Fund Ltd,buy,2024-04-19,2024-04-26,5,2,271683.0,True,False
+1516,WGB,Wam Global Ltd,buy,2024-04-19,2024-04-19,1,1,20072.0,False,False
+712,IEL,Idp Education Ltd,buy,2024-04-19,2024-04-24,3,2,218918.0,False,False
+1570,ZIP,ZIP Co Ltd,buy,2024-04-19,2024-04-19,1,1,30524.0,True,False
+1542,WTC,Wisetech Global Ltd,buy,2024-04-19,2024-04-19,1,1,50496.0,True,True
+63,ALC,Alcidion Group Ltd,buy,2024-04-23,2024-04-26,2,2,59741.0,False,False
+588,FSI,Flagship Investments Ltd,sell,2024-04-23,2024-04-23,1,1,54679.0,False,True
+1481,VIT,Vitura Health Ltd,sell,2024-04-23,2024-04-29,2,1,1485000.0,False,False
+355,CDO,Cadence Opportunities Fund Ltd,buy,2024-04-23,2024-04-29,2,1,120499.0,False,False
+1477,VEA,Viva Energy Group Ltd,sell,2024-04-23,2024-04-23,1,1,1789213.0,True,True
+587,FSI,Flagship Investments Ltd,buy,2024-04-23,2024-04-23,1,1,54520.0,False,True
+246,BKW,Brickworks Ltd,sell,2024-04-24,2024-04-24,1,1,2713000.0,False,True
+428,CTD,Corporate Travel Management Ltd,buy,2024-04-24,2024-04-24,1,1,22620.0,False,False
+1210,RMS,Ramelius Resources Ltd,sell,2024-04-24,2024-04-24,1,1,1459071.0,True,False
+597,GDI,GDI Property Group,buy,2024-04-24,2024-04-26,3,2,110040.0,False,False
+593,GDF,Garda Property Group,buy,2024-04-24,2024-04-24,1,1,121000.0,False,False
+834,LPE,Locality Planning Energy Holdings Ltd,buy,2024-04-24,2024-04-30,4,2,559411.0,False,False
+498,DUR,Duratec Ltd,buy,2024-04-24,2024-04-24,2,2,112258.0,False,False
+1303,SKT,Sky Network Television Ltd,buy,2024-04-26,2024-04-26,1,1,142000.0,False,False
+839,LSF,L1 Long Short Fund Ltd,buy,2024-04-29,2024-04-29,1,1,31102.0,True,False
+545,EVR,EV Resources Ltd,buy,2024-04-29,2024-04-29,1,1,40000.0,False,False
+1119,PSC,Prospect Resources Ltd,buy,2024-05-01,2024-05-01,1,1,58162.0,False,False
+1567,Z2U,ZOOM2U Technologies Ltd,buy,2024-05-01,2024-05-02,2,1,23119.0,False,False
+550,EVZ,EVZ Ltd,buy,2024-05-01,2024-05-01,1,1,71556.0,False,False
+1414,TLM,Talisman Mining Ltd,buy,2024-05-01,2024-05-01,1,1,24000.0,False,False
+1403,TIE,Tietto Minerals Ltd,sell,2024-05-01,2024-05-01,3,3,8589733.0,False,False
+816,LFS,Latitude Group Holdings Ltd,sell,2024-05-01,2024-05-01,1,1,1525036.0,False,False
+389,CMM,Capricorn Metals Ltd,sell,2024-05-02,2024-05-02,1,1,9856541.0,True,False
+893,MKG,Mako Gold Ltd,buy,2024-05-02,2024-05-02,1,1,21428.0,False,False
+150,ARR,American Rare EARTHS Ltd,sell,2024-05-02,2024-05-07,2,1,564100.0,False,False
+708,IEC,Intra Energy Corporation Ltd,buy,2024-05-02,2024-05-02,1,1,10000.0,False,False
+332,CAZ,Cazaly Resources Ltd,buy,2024-05-02,2024-05-02,2,2,32724.0,False,False
+1262,SFR,Sandfire Resources Ltd,sell,2024-05-02,2024-05-02,1,1,1595803.0,True,False
+1337,STO,Santos Ltd,buy,2024-05-02,2024-05-02,1,1,273792.0,True,False
+1064,PCG,Pengana Capital Group Ltd,buy,2024-05-02,2024-05-02,1,1,14280.0,False,False
+1548,WTC,Wisetech Global Ltd,sell,2024-05-02,2024-05-02,2,2,25451281.0,True,True
+137,APZ,Aspen Group,buy,2024-05-02,2024-05-07,2,1,104613.0,False,False
+1043,OMA,Omega Oil & Gas Ltd,buy,2024-05-02,2024-05-02,1,1,22051.0,False,False
+835,LPE,Locality Planning Energy Holdings Ltd,buy,2024-05-03,2024-05-03,1,1,16176.0,False,False
+374,CHW,Chilwa Minerals Ltd,buy,2024-05-03,2024-05-03,1,1,11500.0,False,False
+442,CXL,CALIX Ltd,buy,2024-05-03,2024-05-03,1,1,13500.0,False,False
+1308,SMI,Santana Minerals Ltd,buy,2024-05-03,2024-05-08,4,3,490559.0,False,False
+1381,TCF,360 Capital Mortgage REIT,buy,2024-05-03,2024-05-03,1,1,97072.0,False,False
+1186,RFT,Rectifier Technologies Ltd,buy,2024-05-03,2024-05-03,1,1,20219.0,False,False
+878,MFF,MFF Capital Investments Ltd,buy,2024-05-03,2024-05-03,1,1,916538.0,True,False
+59,AKG,Academies Australasia Group Ltd,buy,2024-05-06,2024-05-06,1,1,44659.0,False,False
+1127,PVE,Po Valley Energy Ltd,buy,2024-05-06,2024-05-06,1,1,47328.0,False,False
+862,MAC,Metals Acquisition Ltd,buy,2024-05-06,2024-05-06,1,1,249983.0,False,False
+1404,TIP,Teaminvest Private Group Ltd,buy,2024-05-06,2024-05-06,1,1,48800.0,False,False
+295,BUR,Burley Minerals Ltd,buy,2024-05-06,2024-05-06,1,1,37270.0,False,False
+537,EMS,Eastern Metals Ltd,buy,2024-05-06,2024-05-06,1,1,19650.0,False,False
+255,BMT,Beamtree Holdings Ltd,buy,2024-05-06,2024-05-06,1,1,127143.0,False,False
+959,NCK,Nick Scali Ltd,buy,2024-05-07,2024-05-07,1,1,367327.0,False,False
+1097,PNR,Pantoro Ltd,sell,2024-05-07,2024-05-07,1,1,86236.0,False,False
+435,CVN,Carnarvon Energy Ltd,buy,2024-05-07,2024-05-07,1,1,192500.0,False,False
+755,IRE,Iress Ltd,buy,2024-05-07,2024-05-07,1,1,50880.0,False,False
+1133,PWH,PWR Holdings Ltd,buy,2024-05-07,2024-05-07,1,1,119500.0,False,False
+734,IMR,Imricor Medical Systems Inc,buy,2024-05-07,2024-05-07,1,1,48368.0,False,False
+686,HSN,Hansen Technologies Ltd,sell,2024-05-07,2024-05-07,1,1,28500.0,False,False
+854,LVH,Livehire Ltd,buy,2024-05-07,2024-05-07,1,1,200000.0,False,False
+840,LSF,L1 Long Short Fund Ltd,buy,2024-05-07,2024-05-14,5,2,191774.0,True,False
+493,DTR,Dateline Resources Ltd,buy,2024-05-07,2024-05-07,1,1,15016.0,False,False
+521,EE1,EARTHS Energy Ltd,buy,2024-05-07,2024-05-07,1,1,25914.0,False,False
+944,NAB,National Australia Bank Ltd,buy,2024-05-07,2024-05-07,1,1,148920.0,True,False
+927,MSB,Mesoblast Ltd,buy,2024-05-08,2024-05-08,1,1,151207.0,True,False
+541,EVG,Evion Group NL,buy,2024-05-08,2024-05-08,1,1,21813.0,False,False
+740,IND,Industrial Minerals Ltd,buy,2024-05-08,2024-05-08,1,1,16700.0,False,False
+546,EVR,EV Resources Ltd,buy,2024-05-08,2024-05-08,1,1,14473.0,False,False
+199,BAS,Bass Oil Ltd,buy,2024-05-08,2024-05-08,1,1,14600.0,False,False
+226,BFL,BSP Financial Group (BFL),buy,2024-05-13,2024-05-13,1,1,73123.0,True,False
+1468,VEA,Viva Energy Group (VEA),buy,2024-05-13,2024-05-15,2,2,68650.0,True,True
+254,BMR,Ballymore Resources (BMR),buy,2024-05-13,2024-05-13,1,1,51680.0,False,False
+356,CDO,Cadence Opportunities Fund (CDO),buy,2024-05-13,2024-05-13,1,1,48910.0,False,False
+105,ANN,Ansell (ANN),buy,2024-05-13,2024-05-13,1,1,30015.0,True,False
+1309,SMI,Santana Minerals (SMI),buy,2024-05-13,2024-05-13,1,1,110000.0,False,False
+7,8CO,8COMMON (8CO),buy,2024-05-14,2024-05-14,1,1,12536.0,False,False
+894,MKT,The Market (MKT),buy,2024-05-14,2024-05-14,1,1,36011.0,False,False
+599,GDM,Great Divide Mining (GDM),buy,2024-05-14,2024-05-14,1,1,11032.0,False,False
+982,NHE,Noble Helium (NHE),buy,2024-05-14,2024-05-14,2,2,50000.0,False,False
+1216,RTH,Ras Technology Holdings (RTH),sell,2024-05-14,2024-05-14,1,1,1875000.0,False,False
+579,FPR,Fleetpartners Group (FPR),buy,2024-05-15,2024-05-15,1,1,39999.0,False,False
+1328,SSM,Service Stream (SSM),buy,2024-05-15,2024-05-15,1,1,29673.0,True,False
+1382,TCF,360 Capital Mortgage REIT (TCF),buy,2024-05-15,2024-05-16,2,1,148277.0,False,False
+1108,PPS,Praemium (PPS),buy,2024-05-15,2024-05-15,1,1,88000.0,False,False
+841,LSF,L1 Long Short Fund (LSF),buy,2024-05-15,2024-05-15,1,1,37275.0,True,False
+630,GOR,Gold Road Resources,buy,2024-05-17,2024-05-24,2,2,94473.0,False,False
+340,CBA,Commonwealth Bank,sell,2024-05-17,2024-05-17,1,1,101931.0,True,False
+1296,SIQ,Smartgroup Corp,buy,2024-05-20,2024-05-20,1,1,584000.0,True,False
+18,ABB,Aussie Broadband,sell,2024-05-20,2024-05-20,1,1,453375.0,False,False
+463,DDR,Dicker Data,buy,2024-05-20,2024-05-21,3,2,288980.0,True,False
+637,GPT,GPT Group,buy,2024-05-21,2024-05-21,1,1,219000.0,True,False
+1287,SHL,Sonic Healthcare,buy,2024-05-22,2024-05-29,4,4,112356.0,True,False
+124,APE,Eagers Automotive,buy,2024-05-22,2024-05-29,3,1,4156510.0,True,False
+945,NAB,National Australia Bank,buy,2024-05-22,2024-05-22,1,1,52125.0,True,False
+1349,SUL,Super Retail Group,buy,2024-05-23,2024-05-27,6,6,475839.0,True,False
+1549,WTC,Wisetech Global,sell,2024-05-23,2024-05-30,4,2,63422929.0,True,False
+78,ALQ,Als,buy,2024-05-23,2024-05-23,1,1,63572.0,True,False
+905,MP1,Megaport,sell,2024-05-23,2024-05-23,1,1,15972000.0,True,False
+263,BOE,Boss Energy,sell,2024-05-24,2024-05-24,1,1,21112500.0,False,True
+1297,SIQ,Smartgroup Corporation,buy,2024-05-29,2024-05-30,2,2,112460.0,True,False
+464,DDR,Dicker Data,buy,2024-05-29,2024-05-29,2,2,225750.0,True,False
+1093,PNI,Pinnacle Investment Management,sell,2024-05-29,2024-05-29,1,1,14997246.0,True,False
+823,LLC,Lendlease,buy,2024-05-30,2024-06-03,2,2,268344.0,False,False
+883,MFG,Magellan Financial,buy,2024-05-30,2024-05-30,1,1,99448.0,False,True
+261,BOE,Boss Energy,buy,2024-05-30,2024-05-30,1,1,99999.0,False,True
+125,APE,Eagers Automotive,buy,2024-05-30,2024-06-05,2,2,250995.0,True,False
+165,AUB,AUB Group,buy,2024-05-31,2024-05-31,1,1,49980.0,True,False
+1001,NST,Northern Star Resources,sell,2024-05-31,2024-05-31,1,1,501501.0,True,False
+1194,RHY,Rhythm Biosciences,buy,2024-06-03,2024-06-03,1,1,18984.0,False,False
+1454,TYP,Tryptamine Therapeutics,buy,2024-06-03,2024-06-06,3,1,82050.0,False,False
+775,JIN,Jumbo Interactive,buy,2024-06-03,2024-06-05,2,2,64220.0,False,False
+785,KAR,Karoon Energy,buy,2024-06-03,2024-06-03,1,1,120168.0,False,False
+444,CYC,Cyclopharm,buy,2024-06-03,2024-06-03,1,1,14624.0,False,False
+991,NKL,Nickelx,buy,2024-06-04,2024-06-04,2,1,30136.0,False,False
+1483,VLS,Vita Life Sciences,sell,2024-06-04,2024-06-04,1,1,654000.0,False,False
+171,AUN,Aurumin,buy,2024-06-05,2024-06-06,2,1,46440.0,False,False
+993,NMT,Neometals,buy,2024-06-05,2024-06-05,1,1,58000.0,False,False
+665,HCH,Hot Chili,buy,2024-06-06,2024-06-06,1,1,10699.0,False,False
+1550,WTC,Wisetech Global,sell,2024-06-06,2024-06-13,4,2,68311776.0,True,False
+884,MFG,Magellan Financial Group,sell,2024-06-07,2024-06-07,1,1,544517.0,False,True
+1010,NUF,Nufarm,buy,2024-06-11,2024-06-13,2,2,97700.0,False,False
+969,NEU,Neuren Pharmaceuticals,buy,2024-06-11,2024-06-11,1,1,97450.0,True,False
+824,LLC,Lendlease Group,buy,2024-06-11,2024-06-11,1,1,113500.0,False,False
+786,KAR,Karoon Energy,buy,2024-06-11,2024-06-11,1,1,20049.0,False,False
+1175,REA,REA Group,sell,2024-06-13,2024-06-13,1,1,191750.0,True,False
+212,BDX,Bcal Diagnostics,buy,2024-06-14,2024-06-14,1,1,76999.0,False,False
+1195,RHY,Rhythm Biosciences,buy,2024-06-14,2024-06-14,1,1,40408.0,False,False
+201,BB1,Blinklab,buy,2024-06-14,2024-06-17,3,3,136400.0,False,False
+1455,TYP,Tryptamine Therapeutics,buy,2024-06-14,2024-06-14,1,1,11990.0,False,False
+874,MEI,Meteoric Resources,buy,2024-06-14,2024-06-14,1,1,50730.0,False,False
+531,EME,Energy Metals,buy,2024-06-17,2024-06-17,1,1,19787.0,False,False
+152,ARU,Arafura Rare Earths,buy,2024-06-17,2024-06-17,1,1,100537.0,False,False
+532,EMH,European Metals,buy,2024-06-17,2024-06-17,1,1,41312.0,False,False
+1171,RDS,Redstone Resources,buy,2024-06-17,2024-06-17,1,1,10000.0,False,False
+54,AIM,Ai-Media Technologies,buy,2024-06-17,2024-06-17,1,1,1549338.0,False,False
+605,GLN,Galan Lithium,buy,2024-06-17,2024-06-17,1,1,18853.0,False,False
+522,EE1,Earths Energy,buy,2024-06-18,2024-06-18,1,1,13000.0,False,False
+329,CAT,Catapult Group International,sell,2024-06-18,2024-06-25,6,2,3154118.0,False,False
+1551,WTC,Wisetech Global,sell,2024-06-20,2024-06-20,2,2,37958530.0,True,False
+1512,WCN,White Cliff Minerals,buy,2024-06-20,2024-06-20,1,1,15000.0,False,False
+1322,SPR,Spartan Resources,sell,2024-06-20,2024-06-21,2,1,2373352.0,False,False
+210,BCK,Brockman Mining,buy,2024-06-21,2024-06-21,1,1,10620.0,False,False
+830,LM8,Lunnon Metals,buy,2024-06-21,2024-06-21,1,1,50749.0,False,False
+207,BCI,BCI Minerals,buy,2024-06-21,2024-06-21,1,1,52170.0,False,False
+318,C79,Chrysos Corporation,sell,2024-06-21,2024-06-21,1,1,1100000.0,False,False
+1242,SCN,Scorpion Minerals,buy,2024-06-21,2024-06-21,1,1,12750.0,False,False
+1566,XRO,Xero,buy,2024-06-21,2024-06-21,1,1,151061.0,True,False
+1176,REA,REA Group,sell,2024-06-24,2024-06-24,1,1,196980.0,True,False
+313,BYE,Byron Energy,buy,2024-06-24,2024-06-24,1,1,100000.0,False,False
+1065,PCL,Pancontinental Energy,sell,2024-06-24,2024-06-24,1,1,126000.0,False,False
+434,CUP,Count Ltd,buy,2024-06-24,2024-06-25,2,2,34341.0,False,False
+654,GTN,GTN,buy,2024-06-25,2024-06-25,1,1,1875000.0,False,False
+1424,TNC,True North Copper,buy,2024-06-26,2024-06-26,1,1,10000.0,False,False
+1444,TRM,Truscott Mining Corporation,buy,2024-06-26,2024-06-26,1,1,18056.0,False,False
+787,KAR,Karoon Energy,buy,2024-06-26,2024-06-26,1,1,270300.0,False,False
+1409,TLC,The Lottery Corp,buy,2024-06-27,2024-06-27,1,1,51455.0,True,False
+1245,SDF,Steadfast Group,sell,2024-06-27,2024-06-27,2,2,211400.0,True,False
+666,HCH,Hot Chili,buy,2024-06-28,2024-06-28,1,1,13000.0,False,False
+79,ALQ,Als,buy,2024-06-28,2024-06-28,1,1,39595.0,True,False
+1479,VEE,Veem,buy,2024-06-28,2024-06-28,1,1,43950.0,False,False
+250,BMG,BMG Resources,buy,2024-06-28,2024-06-28,1,1,18000.0,False,False
+290,BTN,Butn,buy,2024-06-28,2024-06-28,1,1,10317.0,False,False
+1552,WTC,Wisetech Global,sell,2024-06-28,2024-06-28,2,2,45540323.0,True,False
+896,MNB,Minbos Resources,sell,2024-07-02,2024-07-02,1,1,39642.0,False,False
+1485,VML,Vital Metals,buy,2024-07-02,2024-07-02,1,1,36000.0,False,False
+51,AHK,Ark Mines,buy,2024-07-03,2024-07-03,1,1,21000.0,False,False
+946,NAB,National Australia Bank,buy,2024-07-03,2024-07-03,1,1,70880.0,True,False
+581,FPR,FleetPartners Group,sell,2024-07-04,2024-07-04,1,1,741381.0,False,False
+683,HPR,High Peak Royalties,buy,2024-07-04,2024-07-04,1,1,48586.0,False,False
+1130,PVT,Pivotal Metals,buy,2024-07-05,2024-07-05,1,1,11975.0,False,False
+76,ALM,Alma Metals,buy,2024-07-05,2024-07-05,1,1,24725.0,False,False
+1348,SUH,Southern Hemisphere Mining,buy,2024-07-08,2024-07-12,2,2,40500.0,False,False
+793,KGL,KGL Resources,buy,2024-07-09,2024-07-09,1,1,35887.0,False,False
+563,FEX,Fenix Resources,sell,2024-07-10,2024-07-10,1,1,635234.0,False,True
+562,FEX,Fenix Resources,buy,2024-07-10,2024-07-10,1,1,101655.0,False,True
+314,BYE,Byron Energy,buy,2024-07-11,2024-07-11,1,1,54000.0,False,False
+701,I88,Infini Resources,buy,2024-07-11,2024-07-11,2,2,104548.0,False,False
+622,GMN,Gold Mountain,buy,2024-07-12,2024-07-12,1,1,30000.0,False,False
+867,MAY,Melbana Energy,buy,2024-07-12,2024-07-12,3,3,147611.0,False,False
+1306,SLM,Solis Minerals,buy,2024-07-12,2024-07-12,1,1,29200.0,False,False
+606,GLN,Galan Lithium,buy,2024-07-15,2024-07-15,1,1,32176.0,False,False
+650,GRV,Greenvale Energy,buy,2024-07-15,2024-07-15,1,1,113161.0,False,False
+845,LTR,Liontown Resources,buy,2024-07-16,2024-07-16,1,1,53350.0,True,False
+200,BAS,Bass Oil,buy,2024-07-17,2024-07-17,1,1,18773.0,False,False
+922,MRR,Minrex Resources,buy,2024-07-17,2024-07-17,1,1,50000.0,False,False
+346,CCP,Credit Corp Group,buy,2024-08-12,2024-08-12,1,1,48170.0,False,False
+718,IFT,Infratil,buy,2024-08-13,2024-08-13,1,1,757416.0,True,False
+1023,NWL,Netwealth Group,buy,2024-08-14,2024-08-14,1,1,41400.0,True,True
+182,AZJ,Aurizon,buy,2024-08-14,2024-08-14,1,1,99900.0,True,False
+1027,NWL,Netwealth Group,sell,2024-08-15,2024-08-15,1,1,499967.0,True,True
+411,CPU,Computershare,buy,2024-08-16,2024-08-16,1,1,150898.0,True,False
+970,NEU,Neuren Pharmaceuticals,buy,2024-08-16,2024-08-16,1,1,100766.0,True,False
+1011,NUF,Nufarm,buy,2024-08-16,2024-08-16,1,1,291750.0,False,False
+947,NAB,National Australia Bank,buy,2024-08-19,2024-08-19,1,1,73920.0,True,False
+326,CAR,Car Group,buy,2024-08-19,2024-08-19,1,1,170147.0,True,False
+271,BPT,Beach Energy,buy,2024-08-20,2024-08-20,1,1,52396.0,True,False
+117,AOV,Amotiv,sell,2024-08-20,2024-08-20,1,1,86648.0,False,False
+402,COH,Cochlear,buy,2024-08-20,2024-08-22,3,2,106264.0,True,True
+1259,SEK,Seek,sell,2024-08-21,2024-08-21,1,1,321196.0,True,False
+1267,SGM,Sims,buy,2024-08-22,2024-08-22,1,1,40520.0,True,False
+716,IFL,Insignia Financial,buy,2024-08-23,2024-08-28,3,1,113439.0,False,False
+194,BAP,Bapcor,buy,2024-08-26,2024-08-26,1,1,48700.0,False,False
+765,JBH,JB Hi-Fi,sell,2024-08-26,2024-08-26,2,2,1140953.0,True,False
+633,GOR,Gold Road Resources,sell,2024-08-28,2024-08-28,1,1,99998.0,False,False
+778,JLG,Johns Lyng Group,buy,2024-08-28,2024-08-28,1,1,99936.0,False,False
+1148,QAN,Qantas Airways,buy,2024-09-02,2024-09-02,1,1,321461.0,True,False
+576,FMG,Fortescue,sell,2024-09-03,2024-09-03,1,1,750442.0,True,False
+891,MIN,Mineral Resources,buy,2024-09-03,2024-09-03,1,1,153372.0,True,False
+1024,NWL,Netwealth Group,buy,2024-09-03,2024-09-03,1,1,49968.0,True,True
+797,KLS,Kelsian Group,buy,2024-09-03,2024-09-10,5,1,1621203.0,False,False
+423,CSL,CSL,sell,2024-09-03,2024-09-03,1,1,1149997.0,True,False
+1191,RHC,Ramsay Health Care,buy,2024-09-04,2024-09-05,3,3,231528.0,True,False
+382,CKF,Collins Foods,buy,2024-09-04,2024-09-04,2,2,107839.0,False,False
+1228,S32,South32,buy,2024-09-05,2024-09-05,1,1,75500.0,True,False
+484,DRR,Deterra Royalties,buy,2024-09-05,2024-09-05,1,1,13541.0,True,False
+1553,WTC,Wisetech Global,sell,2024-09-05,2024-09-12,4,2,100300343.0,True,False
+1372,TAH,Tabcorp,buy,2024-09-06,2024-09-09,2,2,34647.0,True,False
+1261,SFR,Sandfire Resources,buy,2024-09-06,2024-09-06,1,1,33100.0,True,False
+1354,SUL,Super Retail Group,sell,2024-09-09,2024-09-09,2,1,1825199.0,True,True
+1350,SUL,Super Retail Group,buy,2024-09-09,2024-09-10,2,2,443681.0,True,True
+1050,ORA,Orora,buy,2024-09-10,2024-09-11,2,2,126973.0,True,False
+229,BGA,Bega Cheese,sell,2024-09-10,2024-09-10,1,1,178850.0,True,False
+986,NHF,Nib Holdings,sell,2024-09-10,2024-09-12,3,1,1159075.0,True,False
+126,APE,Eagers Automotive,buy,2024-09-11,2024-09-11,1,1,496365.0,True,False
+1478,VEA,Viva Energy Group,sell,2024-09-12,2024-09-12,1,1,1389355.0,True,False
+406,COH,Cochlear,sell,2024-09-12,2024-09-13,2,1,2121460.0,True,True
+737,INA,Ingenia Communities,buy,2024-09-12,2024-09-12,1,1,51800.0,False,False
+948,NAB,National Australia Bank,buy,2024-09-12,2024-09-12,1,1,77463.0,True,False
+1244,SDF,Steadfast Group,buy,2024-09-12,2024-09-12,3,2,551177.0,True,False
+638,GPT,GPT Group,buy,2024-09-12,2024-09-12,1,1,81480.0,True,False
+1140,PXA,Pexa Group,sell,2024-09-12,2024-09-12,1,1,1759483.0,False,False
+1554,WTC,Wisetech Global,sell,2024-09-19,2024-09-19,1,1,4096513.0,True,False
+89,ALX,Atlas Arteria,buy,2024-09-19,2024-09-25,3,2,166386.0,True,False
+304,BXB,Brambles,buy,2024-09-20,2024-09-20,1,1,47965.0,True,False
+617,GMG,Goodman Group,sell,2024-09-20,2024-09-20,1,1,22840274.0,True,False
+1149,QAN,Qantas Airways,buy,2024-09-20,2024-09-24,2,2,523863.0,True,False
+276,BRG,Breville Group,sell,2024-09-20,2024-09-20,1,1,4008642.0,True,False
+106,ANN,Ansell Ltd,buy,2024-09-20,2024-09-20,1,1,19978.0,True,False
+1373,TAH,Tabcorp,buy,2024-09-23,2024-09-25,4,3,154361.0,True,False
+738,INA,Ingenia Communities,buy,2024-09-25,2024-09-25,1,1,50400.0,False,False
+1316,SOL,Washington H Soul Pattinson,buy,2024-09-27,2024-10-03,5,2,7680561.0,True,False
+558,FBU,Fletcher Building,buy,2024-09-27,2024-10-02,2,2,117625.0,True,False
+639,GPT,GPT Group,buy,2024-09-27,2024-09-30,2,1,504500.0,True,False
+1250,SDR,Siteminder,sell,2024-09-30,2024-09-30,1,1,85400000.0,False,False
+1103,PNV,Polynovo,sell,2024-09-30,2024-09-30,1,1,130915.0,False,False
+618,GMG,Goodman Group,sell,2024-10-01,2024-10-01,2,1,14478770.0,True,False
+903,MP1,Megaport,buy,2024-10-01,2024-10-01,1,1,22590.0,True,False
+1555,WTC,Wisetech Global,sell,2024-10-02,2024-10-02,2,2,33334601.0,True,False
+1150,QAN,Qantas Airways,buy,2024-10-04,2024-10-04,1,1,14820.0,True,False
+1270,SGM,Sims,sell,2024-10-08,2024-10-08,1,1,126000.0,True,False
+1556,WTC,Wisetech,sell,2024-10-10,2024-10-17,3,2,111543212.0,True,False
+1031,NXT,NextDC,sell,2024-10-10,2024-10-10,2,1,15080543.0,True,False
+1028,NWL,Netwealth Group,sell,2024-10-11,2024-10-16,6,3,75243254.0,True,False
+1199,RIO,Rio Tinto,buy,2024-10-14,2024-10-15,2,1,50719.0,True,False
+183,AZJ,Aurizon Holdings,buy,2024-10-15,2024-10-15,1,1,49999.0,True,False
+1417,TLS,Telstra Group,buy,2024-10-17,2024-10-17,1,1,93210.0,True,False
+267,BOQ,Bank of Queensland,buy,2024-10-17,2024-10-18,2,1,36390.0,True,False
+195,BAP,Bapcor,buy,2024-10-18,2024-10-18,1,1,49990.0,False,False
+65,ALD,Ampol,buy,2024-10-21,2024-10-21,1,1,85375.0,True,False
+1273,SGP,Stockland,buy,2024-10-22,2024-10-22,1,1,874128.0,True,False
+184,AZJ,Aurizon,buy,2024-10-24,2024-10-24,1,1,19883.0,True,False
+1462,VCX,Vicinity Centres,buy,2024-10-25,2024-10-25,1,1,182982.0,True,False
+312,BXB,Brambles,sell,2024-10-25,2024-10-25,1,1,3650831.0,True,True
+1469,VEA,Viva Energy Group,buy,2024-10-31,2024-10-31,1,1,13150.0,True,False
+235,BHP,BHP Group,buy,2024-11-01,2024-11-04,2,2,489729.0,True,False
+1251,SDR,Siteminder,sell,2024-11-01,2024-11-01,1,1,20000001.0,False,False
+363,CGF,Challenger,buy,2024-11-01,2024-11-01,1,1,79861.0,True,False
+505,DXS,Dexus,buy,2024-11-01,2024-11-01,1,1,14987.0,True,False
+429,CTD,Corporate Travel Management,buy,2024-11-04,2024-11-11,2,2,27287.0,False,False
+690,HUB,HUB24,sell,2024-11-04,2024-11-04,1,1,13400000.0,True,False
+915,MQG,Macquarie Group,buy,2024-11-04,2024-11-04,1,1,59880.0,True,False
+1351,SUL,Super Retail Group,buy,2024-11-04,2024-11-04,1,1,142880.0,True,False
+107,ANN,Ansell,buy,2024-11-05,2024-11-05,1,1,140895.0,True,False
+1537,WOW,Woolworths Group,buy,2024-11-05,2024-11-07,2,2,286968.0,True,False
+489,DTL,Data#3,buy,2024-11-06,2024-11-06,1,1,14720.0,True,False
+168,AUB,AUB Group,sell,2024-11-06,2024-11-06,1,1,251712.0,True,True
+119,APA,APA Group,buy,2024-11-07,2024-11-07,1,1,68600.0,True,False
+962,NEC,Nine Entertainment Co. Holdings,buy,2024-11-08,2024-11-11,2,2,94005.0,False,False
+166,AUB,AUB Group,buy,2024-11-08,2024-11-08,1,1,156926.0,True,True
+1177,REA,REA Group,sell,2024-11-11,2024-11-15,2,1,3572353.0,True,False
+766,JBH,JB Hi-Fi,sell,2024-11-11,2024-11-11,1,1,531948.0,True,False
+749,IPL,Incitec Pivot,buy,2024-11-12,2024-11-13,2,2,5017343.0,False,False
+218,BEN,Bendigo and Adelaide Bank,sell,2024-11-14,2024-11-14,1,1,314500.0,True,False
+120,APA,APA Group,buy,2024-11-18,2024-11-18,1,1,70000.0,True,False
+1274,SGP,Stockland,buy,2024-11-18,2024-11-19,2,2,311182.0,True,False
+236,BHP,BHP Group,buy,2024-11-18,2024-11-18,1,1,52276.0,True,False
+825,LLC,Lendlease Group,buy,2024-11-18,2024-11-19,2,2,1035742.0,False,False
+987,NHF,Nib Holdings,sell,2024-11-18,2024-11-18,1,1,201202.0,True,False
+1470,VEA,Viva Energy Group,buy,2024-11-18,2024-11-18,1,1,51200.0,True,False
+631,GOR,Gold Road Resources,buy,2024-11-19,2024-11-19,1,1,29834.0,False,False
+517,EDV,Endeavour Group,buy,2024-11-19,2024-11-19,1,1,204662.0,True,False
+1427,TNE,Technology One,buy,2024-11-19,2024-11-19,1,1,250121.0,True,False
+185,AZJ,Aurizon Holdings,buy,2024-11-19,2024-11-19,1,1,59999.0,True,False
+898,MND,Monadelphous Group,buy,2024-11-20,2024-11-20,1,1,20093.0,True,False
+305,BXB,Brambles,buy,2024-11-20,2024-11-20,1,1,155600.0,True,True
+80,ALQ,Als,buy,2024-11-20,2024-11-20,1,1,60049.0,True,False
+820,LIC,Lifestyle Communities,buy,2024-11-21,2024-11-21,1,1,329695.0,False,False
+1029,NWL,Netwealth Group,sell,2024-11-21,2024-11-21,1,1,32044710.0,True,False
+949,NAB,National Australia Bank,buy,2024-11-22,2024-11-22,1,1,95887.0,True,False
+1240,SCG,Scentre Group,sell,2024-12-23,2024-12-24,2,1,275000.0,True,False
+697,HVN,Harvey Norman,sell,2024-12-23,2024-12-27,3,1,3247212.0,True,False
+145,ARF,Arena REIT,buy,2024-12-24,2024-12-24,1,1,35161.0,False,False
+723,ILU,Iluka Resources,buy,2024-12-27,2024-12-27,1,1,34197.0,True,False
+1507,WBC,Westpac,buy,2024-12-31,2024-12-31,1,1,214311.0,True,False
+534,EMR,Emerald Resources,buy,2025-01-09,2025-01-14,3,2,1179663.0,True,False
+524,ELD,Elders,buy,2025-01-10,2025-01-10,1,1,52350.0,False,False
+269,BOT,Botanix Pharmaceuticals,sell,2025-01-15,2025-01-15,1,1,1672000.0,False,False
+1487,VN8,VONEX,sell,2025-01-15,2025-01-16,2,2,507123.0,False,False
+1226,S2R,S2 Resources,buy,2025-01-15,2025-01-15,1,1,33420.0,False,False
+928,MSB,Mesoblast,buy,2025-01-16,2025-01-16,1,1,506214.0,True,False
+1062,PAT,Patriot Lithium,buy,2025-01-17,2025-01-17,1,1,59311.0,False,False
+113,ANZ,ANZ,sell,2025-01-20,2025-01-20,1,1,218211.0,True,False
+448,CYL,Catalyst Metals,sell,2025-01-21,2025-01-24,4,1,1070845.0,False,False
+837,LRS,Latin Resources,sell,2025-01-21,2025-01-21,2,2,510000.0,False,False
+1396,TG1,Techgen Metals,buy,2025-01-24,2025-01-24,1,1,17370.0,False,False
+1078,PLY,Playside Studios,buy,2025-01-30,2025-02-03,2,2,53346.0,False,False
+244,BKI,BKI Investment Company,buy,2025-01-31,2025-01-31,1,1,498679.0,False,False
+995,NPM,Newpeak Metals,buy,2025-01-31,2025-01-31,1,1,23217.0,False,False
+677,HM1,Hearts and Minds Investments,buy,2025-02-03,2025-02-03,1,1,208596.0,False,False
+1157,QGL,Quantum Graphite,buy,2025-02-03,2025-02-03,4,4,527714.0,False,False
+580,FPR,Fleetpartners Group,buy,2025-02-03,2025-02-03,1,1,29999.0,False,False
+629,GNM,Great Northern Minerals,buy,2025-02-04,2025-02-04,1,1,21730.0,False,False
+1445,TRM,Truscott Mining Corporation,buy,2025-02-04,2025-02-04,1,1,11598.0,False,False
+1480,VHM,VHM,buy,2025-02-05,2025-02-05,1,1,20827.0,False,False
+1227,S2R,S2 Resources,buy,2025-02-05,2025-02-05,1,1,10850.0,False,False
+114,ANZ,ANZ Group,sell,2025-02-05,2025-02-05,1,1,377425.0,True,False
+1079,PLY,Playside Studios,buy,2025-02-07,2025-02-07,1,1,30817.0,False,False
+296,BUS,Bubalus Resources,buy,2025-02-07,2025-02-12,3,2,91506.0,False,False
+1212,RNV,Renerve,buy,2025-02-07,2025-02-07,1,1,10493.0,False,False
+443,CY5,CYGNUS Metals,buy,2025-02-10,2025-02-10,1,1,59812.0,False,False
+410,CPO,Culpeo Minerals,buy,2025-02-10,2025-02-10,1,1,10840.0,False,False
+1425,TNC,True North Copper,buy,2025-02-10,2025-02-10,1,1,319062.0,False,False
+1048,OMX,Orange Minerals NL,buy,2025-02-10,2025-02-10,1,1,31002.0,False,False
+138,AQZ,Alliance Aviation Services,buy,2025-02-13,2025-02-13,2,2,206441.0,False,False
+1229,S32,South32,buy,2025-02-14,2025-02-14,1,1,108000.0,True,False
+115,AOV,Amotiv,buy,2025-02-14,2025-02-14,1,1,49950.0,False,False
+1178,REA,REA Group,sell,2025-02-14,2025-02-14,1,1,474236.0,True,False
+525,ELD,Elders,buy,2025-02-14,2025-02-14,1,1,60480.0,False,False
+478,DOW,Downer Edi,buy,2025-02-14,2025-02-14,1,1,56542.0,True,False
+1082,PME,Pro Medicus,buy,2025-02-14,2025-02-14,1,1,34086.0,True,False
+160,ASX,ASX,buy,2025-02-14,2025-02-20,3,2,135620.0,True,False
+577,FPH,Fisher & Paykel,buy,2025-02-17,2025-02-17,1,1,32300.0,True,False
+101,AMP,AMP,buy,2025-02-17,2025-02-19,2,2,89159.0,True,False
+624,GNC,Graincorp,buy,2025-02-17,2025-02-20,3,2,101395.0,False,False
+237,BHP,BHP Group,buy,2025-02-18,2025-02-19,2,2,1114447.0,True,False
+277,BRG,Breville Group,sell,2025-02-18,2025-02-18,1,1,733750.0,True,False
+640,GPT,GPT Group,buy,2025-02-18,2025-02-19,2,1,94050.0,True,False
+642,GQG,GQG Partners Inc,buy,2025-02-18,2025-02-18,1,1,124287.0,False,False
+213,BEN,Bendigo Bank,buy,2025-02-19,2025-02-19,1,1,27975.0,True,False
+725,ILU,Iluka Resources,sell,2025-02-20,2025-02-20,1,1,5487160.0,True,False
+1338,STO,Santos,buy,2025-02-20,2025-02-20,2,2,357693.0,True,False
+1428,TNE,Technology One,buy,2025-02-21,2025-02-21,1,1,99709.0,True,False
+672,HLI,Helia Group,sell,2025-03-04,2025-03-07,4,1,1472192.0,False,False
+1110,PPT,Perpetual,buy,2025-03-05,2025-03-07,3,3,193312.0,True,False
+997,NSR,National Storage REIT,buy,2025-03-05,2025-03-11,5,5,400708.0,False,False
+90,ALX,Atlas Arteria,buy,2025-03-05,2025-03-10,2,2,90117.0,True,False
+1420,TLX,Telix,buy,2025-03-05,2025-03-05,2,2,419500.0,True,False
+1248,SDR,Siteminder,buy,2025-03-05,2025-03-05,1,1,24000.0,False,False
+1418,TLS,Telstra Group,buy,2025-03-06,2025-03-06,1,1,418750.0,True,False
+121,APA,APA Group,buy,2025-03-06,2025-03-06,1,1,108421.0,True,False
+1471,VEA,Viva Energy Group,buy,2025-03-06,2025-03-06,1,1,16842.0,True,False
+1355,SUN,Suncorp Group,buy,2025-03-06,2025-03-12,3,3,478878.0,True,False
+196,BAP,Bapcor,buy,2025-03-06,2025-03-06,1,1,50986.0,False,False
+756,IRE,Iress,buy,2025-03-07,2025-03-07,1,1,271201.0,False,False
+1018,NWH,NRW Holdings,buy,2025-03-07,2025-03-11,2,2,45644.0,True,False
+688,HUB,HUB24,buy,2025-03-07,2025-03-07,1,1,74900.0,True,False
+1275,SGP,Stockland,buy,2025-03-07,2025-03-07,1,1,204788.0,True,False
+1339,STO,Santos,buy,2025-03-10,2025-03-10,2,2,172756.0,True,False
+167,AUB,AUB Group,buy,2025-03-11,2025-03-11,1,1,29863.0,True,False
+625,GNC,Graincorp,buy,2025-03-12,2025-03-12,1,1,20385.0,False,False
+214,BEN,Bendigo and Adelaide Bank,buy,2025-03-12,2025-03-17,2,2,131008.0,True,False
+1083,PME,Pro Medicus,buy,2025-03-12,2025-03-12,1,1,10979.0,True,False
+1517,WGX,Westgold Resources,buy,2025-03-12,2025-03-12,1,1,24800.0,True,False
+142,ARB,ARB Corporation,buy,2025-03-12,2025-03-12,1,1,999893.0,True,False
+571,FLT,Flight Centre Travel Group,buy,2025-03-13,2025-03-18,2,2,5042112.0,True,False
+1111,PPT,Perpetual,buy,2025-03-13,2025-03-13,1,1,40077.0,True,False
+1012,NUF,Nufarm,buy,2025-03-13,2025-03-13,1,1,49729.0,False,False
+744,ING,Inghams Group,buy,2025-03-14,2025-03-14,1,1,11894.0,False,False
+673,HLI,Helia Group,sell,2025-03-14,2025-03-18,3,1,840221.0,False,False
+1255,SEK,Seek,buy,2025-03-14,2025-03-14,1,1,22410.0,True,False
+367,CHC,Charter Hall Group,buy,2025-03-14,2025-03-14,1,1,50035.0,True,False
+1410,TLC,The Lottery Corporation,buy,2025-03-17,2025-03-17,1,1,120310.0,True,False
+1352,SUL,Super Retail Group,buy,2025-03-17,2025-03-17,1,1,66602.0,True,False
+420,CSL,CSL,buy,2025-03-17,2025-03-17,1,1,50012.0,True,False
+1298,SIQ,Smartgroup Corporation,buy,2025-03-19,2025-03-19,1,1,173750.0,True,False
+1206,RMS,Ramelius Resources,buy,2025-03-19,2025-03-21,2,2,79949.0,True,False
+980,NHC,New Hope Corporation,buy,2025-03-20,2025-03-25,2,2,316153.0,True,False
+1317,SOL,Washington H Soul Pattinson & Company,buy,2025-03-21,2025-03-21,1,1,101580.0,True,False
+641,GPT,GPT Group,buy,2025-03-24,2025-03-27,3,1,110231.0,True,False
+1472,VEA,Viva Energy,buy,2025-03-24,2025-03-24,1,1,54600.0,True,False
+238,BHP,BHP Group,buy,2025-03-25,2025-03-25,1,1,49759.0,True,False
+1288,SHL,Sonic Healthcare,buy,2025-03-25,2025-03-25,1,1,51200.0,True,False
+643,GQG,GQG Partners,buy,2025-03-28,2025-04-03,4,1,790408.0,False,False
+1529,WJL,Webjet Group,buy,2025-03-31,2025-03-31,1,1,51525.0,False,False
+146,ARF,Arena REIT,buy,2025-04-02,2025-04-02,1,1,38447.0,False,False
+387,CLW,Charter Hall Long Wale REIT,buy,2025-04-07,2025-04-07,1,1,17555.0,True,False
+1200,RIO,Rio Tinto,buy,2025-04-07,2025-04-07,1,1,49896.0,True,False
+127,APE,Eagers Automotive,buy,2025-04-07,2025-04-07,1,1,889722.0,True,False
+239,BHP,BHP Group,buy,2025-04-07,2025-04-11,4,4,477783.0,True,False
+394,CNU,Chorus,buy,2025-04-07,2025-04-07,1,1,105000.0,True,False
+416,CQR,Charter Hall Retail REIT,buy,2025-04-07,2025-04-07,1,1,353423.0,True,False
+1289,SHL,Sonic Healthcare,buy,2025-04-08,2025-04-08,1,1,21012.0,True,False
+368,CHC,Charter Hall Group,buy,2025-04-08,2025-04-08,1,1,24900.0,True,False
+1374,TAH,Tabcorp Holdings,buy,2025-04-08,2025-04-10,2,2,66854.0,True,False
+731,IMD,IMDEX,buy,2025-04-08,2025-04-08,1,1,76500.0,True,False
+364,CGF,Challenger,buy,2025-04-09,2025-04-09,1,1,49914.0,True,False
+1051,ORA,Orora,buy,2025-04-10,2025-04-10,1,1,86100.0,True,False
+644,GQG,GQG Partners Inc,buy,2025-04-11,2025-04-17,2,1,194945.0,False,False
+1473,VEA,Viva Energy Group,buy,2025-04-15,2025-04-15,1,1,15775.0,True,False
+971,NEU,Neuren Pharmaceuticals,buy,2025-04-16,2025-04-16,1,1,153158.0,True,False
+1112,PPT,Perpetual Ltd,buy,2025-04-17,2025-04-22,2,2,95939.0,True,False
+485,DRR,Deterra Royalties,buy,2025-04-22,2025-04-22,1,1,22722.0,True,False
+1464,VCX,Vicinity Centres,sell,2025-04-23,2025-04-23,1,1,1430347.0,True,False
+1095,PNR,Pantoro Gold,buy,2025-04-28,2025-04-28,1,1,28049.0,False,False
+176,AX1,Accent Group,sell,2025-04-28,2025-04-28,1,1,738200.0,False,False
+798,KLS,Kelsian Group,buy,2025-04-28,2025-04-28,1,1,130000.0,False,False
+1185,REH,Reece,buy,2025-04-28,2025-04-28,1,1,31480.0,True,False
+306,BXB,Brambles,buy,2025-04-29,2025-04-29,1,1,196100.0,True,False
+1271,SGM,Sims,sell,2025-05-02,2025-05-02,1,1,137793.0,True,False
+102,AMP,AMP,buy,2025-05-02,2025-05-02,1,1,29705.0,True,False
+1525,WHC,Whitehaven Coal,buy,2025-05-02,2025-05-02,1,1,90540.0,True,False
+719,IGO,IGO,buy,2025-05-02,2025-05-05,4,3,275392.0,True,False
+1538,WOW,Woolworths Group,buy,2025-05-05,2025-05-05,1,1,20401.0,True,False
+859,LYC,Lynas Rare Earths,sell,2025-05-05,2025-05-07,3,1,2198674.0,True,False
+1002,NST,Northern Star Resources,sell,2025-05-06,2025-05-08,2,1,459259.0,True,False
+757,IRE,Iress,buy,2025-05-06,2025-05-06,1,1,49516.0,False,False
+724,ILU,Iluka Resources,buy,2025-05-07,2025-05-14,2,2,91863.0,True,False
+1153,QBE,QBE Insurance,buy,2025-05-12,2025-05-12,5,5,85578.0,True,False
+1313,SNL,Supply Network,sell,2025-05-12,2025-05-12,1,1,4085733.0,False,False
+475,DNL,Dyno Nobel,buy,2025-05-13,2025-05-13,1,1,100225.0,True,False
+1571,ZIP,Zip,buy,2025-05-13,2025-05-13,1,1,98700.0,True,False
+849,LTR,Liontown Resources,sell,2025-05-15,2025-05-15,1,1,1538112.0,True,False
+758,IRE,Iress,buy,2025-05-16,2025-05-16,1,1,24994.0,False,False
+1052,ORA,Orora,buy,2025-05-19,2025-05-19,1,1,47837.0,True,False
+112,ANZ,ANZ Group Holdings,buy,2025-05-19,2025-05-23,3,2,73272.0,True,False
+143,ARB,ARB Corporation,buy,2025-05-21,2025-05-28,2,2,91013.0,True,False
+338,CBA,Commonwealth Bank of Australia,buy,2025-05-21,2025-05-21,1,1,16461.0,True,False
+465,DDR,Dicker Data,buy,2025-05-22,2025-05-22,1,1,24120.0,True,False
+70,ALL,Aristocrat Leisure,buy,2025-05-22,2025-05-22,1,1,42459.0,True,False
+1230,S32,South32,buy,2025-05-22,2025-05-22,1,1,121260.0,True,False
+1003,NST,Northern Star Resources,sell,2025-05-23,2025-05-23,1,1,4054000.0,True,False
+1013,NUF,Nufarm,buy,2025-05-23,2025-05-23,1,1,128465.0,False,False
+347,CCP,Credit Corp Group,buy,2025-05-27,2025-05-27,1,1,49997.0,False,False
+1533,WOR,Worley,buy,2025-05-28,2025-05-28,1,1,26020.0,True,False
+526,ELD,Elders,buy,2025-05-29,2025-05-29,1,1,125000.0,False,False
+1295,SIG,Sigma Healthcare,sell,2025-05-29,2025-05-29,1,1,23312794.0,True,False
+510,EBO,Ebos Group,buy,2025-05-30,2025-05-30,1,1,68800.0,True,False
+628,GNC,Graincorp,sell,2025-05-30,2025-05-30,1,1,797851.0,False,False
+299,BVS,Bravura Solutions,sell,2025-06-02,2025-06-02,1,1,1249500.0,True,False
+963,NEC,Nine Entertainment,buy,2025-06-05,2025-06-05,1,1,199935.0,False,False
+527,ELD,Elders Ltd,buy,2025-06-06,2025-06-06,1,1,59497.0,False,False
+1032,NXT,NextDC Ltd,sell,2025-06-10,2025-06-10,1,1,208200.0,True,False
+1292,SHV,Select Harvests Ltd,buy,2025-06-11,2025-06-12,3,3,97552.0,False,False
+1179,REA,REA Group,sell,2025-06-12,2025-06-12,1,1,613985.0,True,False
+466,DDR,Dicker Data,buy,2025-06-16,2025-06-23,4,2,247274.0,True,False
+594,GDG,Generation Development Group,sell,2025-06-17,2025-06-17,1,1,1098777.0,False,False
+713,IEL,Idp Education,buy,2025-06-18,2025-06-18,1,1,36179.0,False,False
+1094,PNI,Pinnacle Investment Management Group,sell,2025-06-19,2025-06-19,1,1,592554.0,True,False
+863,MAD,Mader Group,buy,2025-06-20,2025-06-20,1,1,14695.0,False,False
+879,MFF,MFF Capital Investments,buy,2025-06-20,2025-06-20,1,1,1373260.0,True,False
+1386,TCL,Transurban Group,buy,2025-06-24,2025-06-24,1,1,14500.0,True,False
+1201,RIO,Rio Tinto,buy,2025-06-24,2025-06-24,1,1,39859.0,True,False
+32,AEL,Amplitude Energy,buy,2025-06-30,2025-06-30,1,1,129365.0,False,False
+1518,WGX,Westgold Resources,buy,2025-07-01,2025-07-01,1,1,99958.0,True,False
+330,CAT,Catapult Group International,sell,2025-07-10,2025-07-10,1,1,2134753.0,False,False
+72,ALL,Aristocrat Leisure,sell,2025-07-11,2025-07-15,3,1,5278952.0,True,False
+535,EMR,Emerald Resources,sell,2025-07-15,2025-07-15,1,1,2208071.0,True,False
+702,IAG,Insurance Australia Group,buy,2025-08-22,2025-08-22,1,1,87273.0,True,False
+1004,NST,Northern Star Resources,sell,2025-08-22,2025-08-22,1,1,1825000.0,True,False
+767,JBH,JB Hi-Fi,sell,2025-08-22,2025-08-22,1,1,2712906.0,True,False
+691,HUB,Hub24,sell,2025-08-22,2025-08-25,4,3,46704075.0,True,False
+1089,PNI,Pinnacle,buy,2025-08-25,2025-08-25,1,1,21500.0,True,False
+1461,VAU,Vault Minerals,buy,2025-08-25,2025-08-25,1,1,10050.0,False,False
+635,GOZ,Growthpoint Properties,buy,2025-08-25,2025-08-25,1,1,24886.0,True,False
+307,BXB,Brambles,buy,2025-08-25,2025-08-25,1,1,495298.0,True,False
+215,BEN,Bendigo and Adelaide Bank,buy,2025-08-26,2025-08-26,1,1,45091.0,True,False
+282,BSL,Bluescope Steel,buy,2025-08-26,2025-08-26,1,1,149905.0,True,True
+81,ALQ,Als,buy,2025-08-26,2025-08-26,1,1,59236.0,True,False
+1055,ORG,Origin Energy,buy,2025-08-26,2025-08-26,1,1,24727.0,True,False
+403,COH,Cochlear,buy,2025-08-27,2025-08-27,1,1,18052.0,True,True
+285,BSL,Bluescope Steel,sell,2025-08-27,2025-08-27,1,1,1658923.0,True,True
+1452,TWE,Treasury Wine Estates,buy,2025-08-27,2025-08-27,2,1,77100.0,True,False
+549,EVT,EVT,buy,2025-08-28,2025-09-02,3,3,203021.0,True,False
+1164,QUB,QUBE Holdings,buy,2025-08-29,2025-08-29,1,1,20800.0,False,False
+645,GQG,GQG Partners,buy,2025-08-29,2025-09-05,2,1,836495.0,False,False
+474,DMP,Domino's Pizza,buy,2025-08-29,2025-08-29,1,1,5061850.0,True,False
+441,CWY,Cleanaway Waste,sell,2025-08-29,2025-08-29,1,1,160745.0,True,False
+1280,SGP,Stockland,sell,2025-08-29,2025-08-29,1,1,2902170.0,True,False
+506,DXS,Dexus,buy,2025-08-29,2025-08-29,1,1,20015.0,True,False
+1182,REG,Regis Healthcare,buy,2025-08-29,2025-08-29,1,1,170588.0,True,False
+1234,S32,South32,sell,2025-09-01,2025-09-01,1,1,533566.0,True,True
+698,HVN,Harvey Norman,sell,2025-09-01,2025-09-05,2,2,3010981.0,True,False
+341,CBA,Commonwealth Bank,sell,2025-09-01,2025-09-01,1,1,1488130.0,True,False
+908,MPL,Medibank Private,buy,2025-09-01,2025-09-01,1,1,30031.0,True,False
+407,COH,Cochlear,sell,2025-09-02,2025-09-02,1,1,254708.0,True,True
+1188,RGN,Region Group,sell,2025-09-03,2025-09-05,2,1,362999.0,True,False
+1557,WTC,Wisetech Global,sell,2025-09-04,2025-09-11,2,1,120935422.0,True,False
+216,BEN,Bendigo and Adelaide Bank,buy,2025-09-05,2025-09-05,1,1,13783.0,True,False
+1115,PRU,Perseus Mining,sell,2025-09-05,2025-09-05,1,1,6165000.0,True,False
+1353,SUL,Super Retail Group,buy,2025-09-05,2025-09-05,1,1,18520.0,True,False
+1141,PXA,Pexa Group,sell,2025-09-05,2025-09-05,1,1,1120586.0,False,False
+646,GQG,GQG Partners,buy,2025-09-08,2025-09-15,3,1,1390852.0,False,False
+973,NEU,Neuren Pharmaceuticals,sell,2025-09-08,2025-09-08,1,1,7964140.0,True,False
+308,BXB,Brambles,buy,2025-09-09,2025-09-09,1,1,13065.0,True,False
+197,BAP,Bapcor,buy,2025-09-09,2025-09-09,1,1,15750.0,False,False
+572,FLT,Flight Centre,buy,2025-09-10,2025-09-10,1,1,24280.0,True,False
+1098,PNR,Pantoro,sell,2025-09-11,2025-09-11,1,1,4601455.0,False,False
+929,MSB,Mesoblast,buy,2025-09-11,2025-09-11,1,1,18848476.0,True,False
+1090,PNI,Pinnacle,buy,2025-09-12,2025-09-12,1,1,46035.0,True,False
+1231,S32,South32,buy,2025-09-12,2025-09-12,1,1,260950.0,True,True
+1202,RIO,Rio Tinto,buy,2025-09-12,2025-09-12,1,1,22986.0,True,False
+699,HVN,Harvey Norman,sell,2025-09-15,2025-09-15,1,1,3860824.0,True,False
+1246,SDF,Steadfast Group,sell,2025-09-15,2025-09-15,1,1,1855117.0,True,False
+479,DOW,Downer,buy,2025-09-15,2025-09-16,2,2,191388.0,True,False
+647,GQG,GQG Partners,buy,2025-09-16,2025-09-23,5,1,3015193.0,False,False
+1558,WTC,Wisetech Global,sell,2025-09-18,2025-09-25,2,1,118241152.0,True,False
+1180,REA,REA Group,sell,2025-09-18,2025-09-18,1,1,695203.0,True,False
+714,IEL,Idp Education,buy,2025-09-19,2025-09-19,1,1,22000.0,False,False
+71,ALL,Aristocrat Leisure,buy,2025-09-19,2025-09-26,2,2,87702.0,True,False
+788,KAR,Karoon Energy,buy,2025-09-22,2025-09-22,1,1,19999.0,False,False
+511,EBO,Ebos Group,buy,2025-09-22,2025-09-23,2,2,117103.0,True,False
+981,NHC,New Hope Corporation,buy,2025-09-23,2025-09-23,1,1,10556104.0,True,False
+108,ANN,Ansell,buy,2025-09-24,2025-09-24,1,1,29608.0,True,False
+648,GQG,GQG Partners Inc,buy,2025-09-24,2025-09-25,2,1,1047273.0,False,False
+91,ALX,Atlas Arteria,buy,2025-09-25,2025-09-25,1,1,19920.0,True,False
+700,HVN,Harvey Norman,sell,2025-09-25,2025-09-26,2,1,9527171.0,True,False
+1252,SDR,Siteminder,sell,2025-09-26,2025-09-26,1,1,24999997.0,False,False
+1340,STO,Santos,buy,2025-09-26,2025-09-26,1,1,20591.0,True,False
+13,A2M,The a2 Milk Company,buy,2025-09-26,2025-09-26,1,1,20748.0,True,False
+1290,SHL,Sonic Healthcare,buy,2025-09-26,2025-10-03,5,5,202105.0,True,False
+1116,PRU,Perseus Mining,sell,2025-09-26,2025-09-26,1,1,2408350.0,True,False
+998,NST,Northern Star Resources,buy,2025-09-26,2025-09-26,1,1,39926.0,True,False
+486,DRR,Deterra Royalties,buy,2025-09-30,2025-09-30,1,1,39800.0,True,False
+1356,SUN,Suncorp Group,buy,2025-10-01,2025-10-01,1,1,50008.0,True,False
+1053,ORA,Orora,buy,2025-10-06,2025-10-06,1,1,10300.0,True,False
+512,EBO,Ebos Group,buy,2025-10-07,2025-10-07,1,1,52000.0,True,False
+1019,NWH,NRW Holdings,sell,2025-10-08,2025-10-08,1,1,945381.0,True,False
+595,GDG,Generation Development Group,sell,2025-10-08,2025-10-15,2,2,2375984.0,False,False
+1559,WTC,Wisetech Global,sell,2025-10-09,2025-10-16,2,1,100072780.0,True,False
+1117,PRU,Perseus Mining,sell,2025-10-09,2025-10-09,2,1,1140800.0,True,False
+1276,SGP,Stockland,buy,2025-10-16,2025-10-16,1,1,937504.0,True,False
+619,GMG,Goodman Group,sell,2025-10-16,2025-10-16,1,1,8636809.0,True,False
+1291,SHL,Sonic Healthcare,buy,2025-10-16,2025-10-16,1,1,54450.0,True,False
+1453,TWE,Treasury Wine Estates,buy,2025-10-17,2025-10-22,3,2,703385.0,True,False
+1020,NWH,NRW Holdings,sell,2025-10-17,2025-10-21,3,3,21119273.0,True,False
+1488,VNT,Ventia Services Group,sell,2025-10-21,2025-10-21,1,1,8179950.0,True,False
+692,HUB,HUB24,sell,2025-10-22,2025-10-22,1,1,138000.0,True,False
+1447,TUA,Tuas,buy,2025-10-23,2025-10-23,1,1,101087.0,False,False
+128,APE,Eagers Automotive,buy,2025-10-24,2025-10-24,1,1,49908.0,True,False
+309,BXB,Brambles,buy,2025-10-24,2025-10-24,1,1,299987.0,True,False
+596,GDG,Generation Development Group,sell,2025-10-27,2025-10-27,1,1,2219835.0,False,False
+198,BAP,Bapcor,buy,2025-10-27,2025-10-29,5,5,244549.0,False,False
+1474,VEA,Viva Energy Group,buy,2025-10-31,2025-10-31,1,1,18150.0,True,False
+676,HLS,Healius,buy,2025-10-31,2025-10-31,1,1,50976.0,False,False
+776,JIN,Jumbo Interactive,buy,2025-11-03,2025-11-03,1,1,16905.0,False,False
+507,DXS,Dexus,buy,2025-11-03,2025-11-03,1,1,10017.0,True,False
+487,DRR,Deterra Royalties,buy,2025-11-03,2025-11-03,1,1,12239.0,True,False
+1160,QOR,Qoria,sell,2025-11-04,2025-11-04,3,3,4616667.0,False,False
+1293,SIG,Sigma Healthcare,buy,2025-11-10,2025-11-10,1,1,31237.0,True,False
+513,EBO,Ebos Group,buy,2025-11-10,2025-11-10,1,1,108563.0,True,False
+467,DDR,Dicker Data,buy,2025-11-10,2025-11-10,1,1,253750.0,True,False
+1099,PNR,Pantoro Gold,sell,2025-11-11,2025-11-12,2,2,6433398.0,False,False
+850,LTR,Liontown Resources,sell,2025-11-12,2025-11-12,1,1,1803925.0,True,False
+483,DRO,Droneshield,sell,2025-11-12,2025-11-12,4,3,66716104.0,False,False
+1572,ZIP,Zip Co,buy,2025-12-01,2025-12-01,1,1,185350.0,True,False
+771,JHX,James Hardie,buy,2025-12-02,2025-12-02,1,1,517590.0,True,False
+935,MTS,Metcash,buy,2025-12-02,2025-12-03,2,2,66680.0,True,False
+449,CYL,Catalyst Metals,sell,2025-12-02,2025-12-02,1,1,1668168.0,False,False
+509,DYL,Deep Yellow,buy,2025-12-03,2025-12-03,2,2,101389.0,False,False
+777,JIN,Jumbo Interactive,buy,2025-12-29,2025-12-29,1,1,61990.0,False,False
+262,BOE,Boss Energy,buy,2025-12-29,2025-12-29,2,2,92498.0,False,False
+1084,PME,Pro Medicus,buy,2025-12-29,2025-12-29,1,1,134400.0,True,False
+706,IDX,Integral Diagnostics,buy,2025-12-31,2025-12-31,1,1,15066.0,False,False
+186,AZJ,Aurizon Holdings,buy,2025-12-31,2025-12-31,1,1,29440.0,True,False
+378,CIA,Champion Iron,sell,2026-02-09,2026-02-09,2,1,1905278.0,False,False
+450,CYL,Catalyst Metals,sell,2026-02-10,2026-02-10,1,1,5830525.0,False,False
+116,AOV,Amotiv,buy,2026-02-11,2026-02-11,1,1,76400.0,False,False
+1172,REA,REA Group,buy,2026-02-11,2026-02-13,4,4,437133.0,True,False
+772,JHX,James Hardie,sell,2026-02-12,2026-02-12,1,1,10447120.0,True,False
+1085,PME,Pro Medicus,buy,2026-02-13,2026-02-13,2,2,349019.0,True,False
+187,AZJ,Aurizon,buy,2026-02-24,2026-02-24,1,1,50388.0,True,False
+155,ASB,Austal,buy,2026-02-24,2026-02-25,3,3,117456.0,True,False
+612,GMG,Goodman Group,buy,2026-02-24,2026-02-24,1,1,56739.0,True,False
+1113,PRN,Perenti,buy,2026-02-24,2026-02-24,1,1,119504.0,True,False
+1086,PME,Pro Medicus,buy,2026-02-24,2026-02-26,4,2,3448847.0,True,False
+1102,PNV,Polynovo,buy,2026-02-24,2026-02-25,2,2,119435.0,False,False
+951,NAB,National Australia Bank,sell,2026-02-24,2026-02-24,1,1,1938468.0,True,False
+1239,SCG,Scentre Group,buy,2026-02-25,2026-02-25,1,1,210000.0,True,False
+1429,TNE,Technology One,buy,2026-02-25,2026-02-25,1,1,92503.0,True,False
+626,GNC,Graincorp,buy,2026-02-25,2026-02-25,1,1,50150.0,False,False
+16,A2M,The a2 Milk,sell,2026-02-26,2026-02-26,1,1,4514049.0,True,False
+1329,SSM,Service Stream,buy,2026-02-26,2026-02-26,2,2,34950.0,True,False
+543,EVN,Evolution Mining,sell,2026-02-27,2026-02-27,1,1,166481.0,True,False
+807,L1G,L1 Group,buy,2026-02-27,2026-02-27,1,1,61500.0,True,False
+468,DDR,Dicker Data,buy,2026-02-27,2026-02-27,1,1,100630.0,True,False
+1021,NWH,NRW Holdings,sell,2026-02-27,2026-02-27,1,1,1937141.0,True,False
+1489,VNT,Ventia Services Group,sell,2026-04-01,2026-04-01,1,1,10589976.0,True,False
+2,360,Life360,sell,2026-04-01,2026-04-01,1,1,165280.0,True,False
+1543,WTC,Wisetech Global,buy,2026-04-02,2026-04-02,2,1,98224.0,True,False
+1530,WLE,Wam Leaders,sell,2026-04-02,2026-04-02,1,1,3596187.0,True,False
+1268,SGM,Sims,buy,2026-04-08,2026-04-08,1,1,87460.0,True,False
+278,BRG,Breville Group,sell,2026-08-09,2026-08-09,1,1,4365323.0,True,False
+759,IRE,Iress,buy,2026-08-20,2026-08-20,1,1,98889.0,False,False
+769,JDO,Judo Capital Holdings,buy,2026-08-20,2026-08-20,2,2,79673.0,False,False
+404,COH,Cochlear,buy,2026-08-20,2026-08-24,5,3,247599.0,True,False
+773,JHX,James Hardie Industries,sell,2026-08-21,2026-08-24,2,1,10062126.0,True,False
+14,A2M,The a2 Milk Company,buy,2026-08-21,2026-08-21,1,1,238804.0,True,False
+82,ALQ,Als,buy,2026-08-21,2026-08-21,1,1,43600.0,True,False
+1526,WHC,Whitehaven Coal,buy,2026-08-21,2026-08-21,1,1,68239.0,True,False
+1436,TPW,Temple & Webster Group,buy,2026-08-21,2026-08-21,1,1,22150.0,False,False
+575,FMG,Fortescue,buy,2026-08-21,2026-08-21,1,1,102678.0,True,False
+508,DXS,Dexus,buy,2026-08-21,2026-08-26,3,2,107002.0,True,False
+746,IPH,IPH,buy,2026-08-21,2026-08-21,1,1,49999.0,False,False
+613,GMG,Goodman Group,buy,2026-08-21,2026-08-21,2,2,553157.0,True,False
+480,DOW,Downer,buy,2026-08-21,2026-08-24,4,3,199604.0,True,False
+241,BHP,BHP Group,sell,2026-08-21,2026-08-21,1,1,927837.0,True,True
+344,CCL,Cuscal,buy,2026-08-21,2026-08-21,1,1,116990.0,False,False
+1463,VCX,Vicinity Centres,buy,2026-08-24,2026-08-24,1,1,260000.0,True,False
+909,MPL,Medibank Private,buy,2026-08-24,2026-08-24,1,1,14000.0,True,False
+1134,PWH,PWR Holdings,buy,2026-08-24,2026-08-24,1,1,28556.0,False,False
+1301,SKG,Storage King Group,buy,2026-08-24,2026-08-24,1,1,54902.0,False,False
+1387,TCL,Transurban Group,buy,2026-08-24,2026-08-27,2,2,111020.0,True,False
+66,ALD,Ampol,buy,2026-08-25,2026-08-25,1,1,42718.0,True,True
+1277,SGP,Stockland,buy,2026-08-26,2026-08-31,2,2,426568.0,True,False
+491,DTL,Data#3,sell,2026-08-26,2026-08-26,1,1,221890.0,True,True
+348,CCP,Credit Corp Group,buy,2026-08-26,2026-08-26,1,1,151783.0,False,False
+789,KAR,Karoon Energy,buy,2026-08-27,2026-08-27,1,1,24926.0,False,False
+310,BXB,Brambles,buy,2026-08-27,2026-08-27,1,1,39906.0,True,False
+899,MND,Monadelphous Group,buy,2026-08-27,2026-08-27,1,1,14453.0,True,False
+1183,REG,Regis Healthcare,buy,2026-08-31,2026-08-31,1,1,245832.0,True,False
+1109,PPS,Praemium,buy,2026-08-31,2026-08-31,1,1,129400.0,False,False
+1138,PXA,Pexa Group,buy,2026-08-31,2026-09-01,4,4,307771.0,False,False
+217,BEN,Bendigo and Adelaide Bank,buy,2026-08-31,2026-08-31,1,1,66774.0,True,False
+109,ANN,Ansell,buy,2026-08-31,2026-08-31,2,2,249915.0,True,False
+1232,S32,South32,buy,2026-08-31,2026-08-31,1,1,694347.0,True,False
+405,COH,Cochlear,buy,2026-09-01,2026-09-01,1,1,149028.0,True,False
+188,AZJ,Aurizon Holdings,buy,2026-09-01,2026-09-04,2,2,32816.0,True,False
+15,A2M,The a2 Milk Company,buy,2026-09-01,2026-09-01,1,1,72000.0,True,False
+92,ALX,Atlas Arteria,buy,2026-09-01,2026-09-04,2,2,381660.0,True,False
+747,IPH,IPH,buy,2026-09-01,2026-09-01,3,3,214228.0,False,False
+1500,WAM,WAM Capital,buy,2026-09-01,2026-09-01,1,1,10582.0,False,False
+1249,SDR,Siteminder,buy,2026-09-01,2026-09-01,1,1,73250.0,False,False
+609,GMD,Genesis Minerals,sell,2026-09-02,2026-09-02,1,1,41346174.0,True,False
+1278,SGP,Stockland,buy,2026-09-03,2026-09-08,2,2,44350.0,True,False
+369,CHC,Charter Hall Group,buy,2026-09-04,2026-09-04,1,1,20070.0,True,False
+999,NST,Northern Star Resources,buy,2026-09-04,2026-09-11,2,2,260702.0,True,False
+68,ALD,Ampol,sell,2026-09-04,2026-09-04,2,1,4524410.0,True,True
+69,ALK,Alkane Resources,sell,2026-09-04,2026-09-04,1,1,3894000.0,True,False
+490,DTL,Data#3,buy,2026-09-04,2026-09-04,1,1,169698.0,True,True
+846,LTR,Liontown,buy,2026-09-04,2026-09-04,1,1,23976.0,True,False
+286,BSL,Bluescope Steel,sell,2026-09-04,2026-09-04,2,2,1208860.0,True,False
+440,CWY,Cleanaway Waste,buy,2026-09-07,2026-09-07,1,1,109437.0,True,False
+826,LLC,Lendlease Group,buy,2026-09-07,2026-09-07,1,1,98818.0,False,False
+1139,PXA,Pexa Group,buy,2026-09-08,2026-09-09,2,2,160376.0,False,False
+430,CTD,Corporate Travel,buy,2026-09-08,2026-09-09,2,1,50333.0,False,False
+790,KAR,Karoon Energy,buy,2026-09-08,2026-09-08,1,1,20987.0,False,False
+964,NEC,Nine Entertainment,buy,2026-09-10,2026-09-15,2,2,46363.0,False,False
+1114,PRN,Perenti,buy,2026-09-11,2026-09-11,1,1,272500.0,True,False
+240,BHP,BHP Group,buy,2026-09-11,2026-09-11,2,1,161845.0,True,True
+760,IRE,Iress,buy,2026-09-14,2026-09-15,2,1,28205.0,False,False
+1215,RRL,Regis Resources,sell,2026-09-14,2026-09-14,1,1,3661160.0,True,False
+1294,SIG,Sigma Healthcare,buy,2026-09-14,2026-09-18,2,2,5145246.0,True,False
+696,HVN,Harvey Norman,buy,2026-09-15,2026-09-15,1,1,82900.0,True,False
+1496,WAF,West African Resources,sell,2026-09-16,2026-09-16,1,1,475599.0,True,False
+1203,RIO,RIO Tinto,buy,2026-09-17,2026-09-17,1,1,33176.0,True,False
+1264,SGH,SGH,buy,2026-09-18,2026-09-18,1,1,91875.0,True,False
+349,CCP,Credit Corp Group,buy,2026-09-21,2026-09-21,1,1,121085.0,False,False
+1207,RMS,Ramelius Resources,buy,2026-09-22,2026-09-22,1,1,23760.0,True,False
+1272,SGM,Sims,sell,2026-09-23,2026-09-23,1,1,969071.0,True,False
+965,NEC,Nine Entertainment,buy,2026-09-23,2026-09-23,1,1,29474.0,False,False
+1025,NWL,Netwealth Group,buy,2026-09-28,2026-09-28,1,1,129996.0,True,False
+685,HSN,Hansen Technologies,buy,2026-09-29,2026-09-29,1,1,20012.0,False,False
+1331,SSM,Service Stream,sell,2026-09-29,2026-09-29,1,1,2970228.0,True,False
+1091,PNI,Pinnacle Investment Management,buy,2026-09-29,2026-09-30,2,2,87210.0,True,False
+906,MP1,Megaport,sell,2026-09-30,2026-09-30,1,1,6917529.0,True,True
+904,MP1,Megaport,buy,2026-10-01,2026-10-01,1,1,99702.0,True,True
+1151,QAN,Qantas Airways,buy,2026-10-12,2026-10-13,2,1,401507.0,True,False
+279,BRG,Breville Group,sell,2026-10-13,2026-10-13,1,1,313602.0,True,False
+821,LIC,Lifestyle Communities,buy,2026-10-13,2026-10-13,1,1,199641.0,False,False
+1411,TLC,The Lottery Corp,buy,2026-10-15,2026-10-15,1,1,52371.0,True,False
+48,AGL,AGL Energy,buy,2026-10-16,2026-10-16,1,1,96250.0,True,False
+1534,WOR,Worley,buy,2026-10-19,2026-10-19,1,1,30025.0,True,False
+1279,SGP,Stockland,buy,2026-10-19,2026-10-19,1,1,1053001.0,True,False
+1057,ORG,Origin Energy,sell,2026-10-20,2026-10-20,1,1,1797000.0,True,False
+268,BOQ,Bank of Queensland,buy,2026-10-20,2026-10-20,1,1,34999.0,True,False
+1421,TLX,Telix Pharmaceuticals,buy,2026-10-23,2026-10-26,2,2,529503.0,True,False
+1573,ZIP,Zip,buy,2026-10-26,2026-10-28,4,4,432312.0,True,False
+1034,OBM,Ora Banda Mining,buy,2026-10-26,2026-10-26,2,2,224899.0,True,False
+1388,TCL,Transurban Group,buy,2026-10-27,2026-10-27,1,1,27880.0,True,False
+20,ABG,Abacus Group,sell,2026-11-02,2026-11-02,1,1,830000.0,False,False
+707,IDX,Integral Diagnostics,buy,2026-11-03,2026-11-03,1,1,103650.0,False,False
+1208,RMS,Ramelius Resources,buy,2026-11-04,2026-11-04,1,1,51138.0,True,False
+847,LTR,Liontown,buy,2026-11-04,2026-11-04,1,1,29355.0,True,False
+492,DTL,Data#3,sell,2026-11-05,2026-11-05,1,1,150000.0,True,False
+103,AMP,AMP,buy,2026-11-20,2026-11-20,1,1,50000.0,True,False
+732,IMD,IMDEX,buy,2026-11-20,2026-11-20,1,1,75250.0,True,False
+910,MPL,Medibank Private,sell,2026-11-20,2026-11-20,1,1,740250.0,True,False
+1209,RMS,Ramelius Resources,buy,2026-11-23,2026-11-23,1,1,51830.0,True,False
+1269,SGM,Sims,buy,2026-11-23,2026-11-23,1,1,99636.0,True,False
+1067,PDN,Paladin Energy,buy,2026-11-23,2026-11-23,2,2,74659.0,True,False
+1430,TNE,Technology One,buy,2026-11-23,2026-11-23,1,1,41647.0,True,False
+283,BSL,BlueScope Steel,buy,2026-11-24,2026-11-24,1,1,95580.0,True,False
+83,ALQ,ALS,buy,2026-11-24,2026-12-01,4,4,172557.0,True,False
+147,ARF,Arena REIT,buy,2026-11-25,2026-11-25,1,1,114400.0,False,False
+1256,SEK,Seek,buy,2026-11-30,2026-11-30,1,1,12850.0,True,False
+1540,WPR,Waypoint REIT,sell,2026-11-30,2026-11-30,1,1,92531.0,False,False
+499,DVP,Develop Global,buy,2026-12-01,2026-12-01,1,1,14190.0,False,False
+1519,WGX,Westgold Resources,sell,2026-12-07,2026-12-07,1,1,323897.0,True,False
+857,LYC,Lynas Rare Earths,buy,2026-12-07,2026-12-08,3,2,118959.0,True,False
+67,ALD,Ampol,buy,2026-12-07,2026-12-07,1,1,74678.0,True,False
+770,JDO,Judo Capital Holdings,buy,2026-12-08,2026-12-08,1,1,72841.0,False,False
+1508,WBC,Westpac Banking Corporation,buy,2026-12-11,2026-12-11,1,1,44522.0,True,False
+189,AZJ,Aurizon Holdings,buy,2026-12-11,2026-12-11,1,1,40105.0,True,False
+1544,WTC,WiseTech Global,buy,2026-12-11,2026-12-16,2,2,150534.0,True,False
+1435,TOT,360 Capital REIT,buy,2026-12-14,2026-12-14,1,1,200553.0,False,False
+300,BWF,Blackwall Ltd,sell,2026-12-14,2026-12-14,1,1,365903.0,False,False
+177,AXL,Axel Ree Ltd,buy,2026-12-15,2026-12-15,1,1,35561.0,False,False
+952,NAC,Naos Founders & Owners Company Ltd,buy,2026-12-15,2026-12-15,1,1,57872.0,False,False
+649,GRE,Greentech Metals Ltd,buy,2026-12-15,2026-12-15,1,1,10000.0,False,False
+494,DTR,Dateline Resources Ltd,buy,2026-12-15,2026-12-15,1,1,10250.0,False,False
+1501,WAM,WAM Capital Ltd,buy,2026-12-15,2026-12-17,3,1,35634.0,False,False
+24,AD1,Adneo Ltd,buy,2026-12-15,2026-12-15,1,1,113333.0,False,False
+529,ELV,Elevra Lithium Ltd,sell,2026-12-15,2026-12-15,1,1,72735.0,False,False
+538,EOL,Energy One Ltd,buy,2026-12-15,2026-12-15,1,1,154629.0,False,False
+1319,SOM,Somnomed Ltd,buy,2026-12-15,2026-12-15,1,1,22954.0,False,False
+662,GWR,GWR Group Ltd,buy,2026-12-15,2026-12-15,2,2,67100.0,False,False
+179,AYA,ARTRYA Ltd,buy,2026-12-15,2026-12-15,1,1,45000.0,False,False
+162,ATX,Amplia Therapeutics Ltd,buy,2026-12-15,2026-12-15,1,1,22152.0,False,False
+500,DXB,Dimerix Ltd,buy,2026-12-15,2026-12-15,1,1,19969.0,False,False
+383,CKF,Collins Foods Ltd,buy,2026-12-15,2026-12-15,1,1,96675.0,False,False
+130,APL,Associate Global Partners Ltd,buy,2026-12-15,2026-12-15,1,1,10618.0,False,False
+818,LGM,Legacy Minerals Holdings Ltd,buy,2026-12-15,2026-12-15,1,1,24750.0,False,False
+161,ATA,Atturra Ltd,buy,2026-12-15,2026-12-15,1,1,20000.0,False,False
+1030,NXD,Nexted Group Ltd,buy,2026-12-16,2026-12-16,1,1,180000.0,False,False
+1059,OSM,Osmond Resources Ltd,buy,2026-12-16,2026-12-16,1,1,300000.0,False,False
+1398,TGF,Tribeca Global Natural Resources Ltd,buy,2026-12-16,2026-12-16,1,1,29948.0,False,False
+1492,VSR,Voltaic Strategic Resources Ltd,buy,2026-12-16,2026-12-16,1,1,18000.0,False,False
+872,MDI,Middle Island Resources Ltd,buy,2026-12-16,2026-12-16,1,1,24000.0,False,False
+12,A1M,Aic Mines Ltd,buy,2026-12-16,2026-12-16,1,1,127207.0,False,False
+516,EDU,EDU Holdings Ltd,buy,2026-12-16,2026-12-16,1,1,46000.0,False,False
+1520,WGX,Westgold Resources Ltd,sell,2026-12-16,2026-12-16,1,1,393869.0,True,False
+781,JNS,Janus Electric Holdings Ltd,buy,2026-12-16,2026-12-16,1,1,14536.0,False,False
+739,INA,Ingenia Communities Group,buy,2026-12-17,2026-12-21,2,2,239805.0,False,False
+454,DBI,Dalrymple Bay Infrastructure Ltd,buy,2026-12-17,2026-12-17,1,1,109000.0,True,False
+742,INF,Infinity Metals Ltd,buy,2026-12-17,2026-12-17,1,1,23234.0,False,False
+1173,REA,REA Group Ltd,buy,2026-12-17,2026-12-17,1,1,69703.0,True,False
+23,ACR,ACRUX Ltd,buy,2026-12-17,2026-12-17,2,2,25618.0,False,False
+620,GMG,Goodman Group,sell,2026-12-17,2026-12-17,1,1,9444453.0,True,False
+27,ADD,Adavale Resources Ltd,buy,2026-12-18,2026-12-18,3,3,186000.0,False,False
+1036,OCC,Orthocell Ltd,buy,2026-12-18,2026-12-18,2,2,180000.0,False,False
+141,AR9,Archtis Ltd,buy,2026-12-18,2026-12-18,1,1,29991.0,False,False
+469,DDR,Dicker Data Ltd,buy,2026-12-21,2026-12-21,1,1,62265.0,True,False
+917,MQG,Macquarie Group Ltd,sell,2026-12-21,2026-12-21,1,1,150000.0,True,False
+900,MND,Monadelphous Group Ltd,buy,2026-12-21,2026-12-21,1,1,1193346.0,True,False

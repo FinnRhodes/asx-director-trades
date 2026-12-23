@@ -1,0 +1,8 @@
+step,rows_before,rows_removed,rows_after
+"Not an on-market buy or sell (issues, options, unknown)",2616,184,2432
+No ticker,2432,140,2292
+No trade date,2292,0,2292
+Traded before 2023,2292,19,2273
+Trade more than 40 days before its article (stale),2273,7,2266
+"Value under $10,000",2266,80,2186
+Same trade listed under two directors (joint holding),2186,31,2155
