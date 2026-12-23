@@ -2,3 +2,5 @@
 __pycache__/
 .ipynb_checkpoints/
 data/raw/
+data/prices_all.csv
+data/returns_all.csv

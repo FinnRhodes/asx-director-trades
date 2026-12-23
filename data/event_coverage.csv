@@ -1,0 +1,1574 @@
+event_id,ticker,day0,est_days,days_after,window_complete,usable,reason,side,in_asx200
+1074,PH2,2023-01-16,0,0,False,False,no prices,buy,False
+29,ADN,2023-01-16,221,20,True,True,,buy,False
+803,KWR,2023-01-17,0,0,False,False,no prices,buy,False
+1392,TEK,2023-01-17,221,20,True,True,,buy,False
+844,LTR,2023-01-20,221,20,True,True,,buy,True
+1122,PV1,2023-02-06,221,20,True,True,,buy,False
+560,FEG,2023-02-06,186,20,True,True,,buy,False
+1363,SYR,2023-02-06,221,20,True,True,,sell,False
+371,CHN,2023-02-07,221,20,True,True,,buy,False
+547,EVR,2023-02-07,0,0,False,False,no prices,sell,False
+61,AL3,2023-02-07,221,20,True,True,,sell,False
+589,FXG,2023-02-07,221,20,True,True,,buy,False
+1497,WAM,2023-02-08,221,20,True,True,,buy,False
+1037,ODE,2023-02-09,221,20,True,True,,buy,False
+21,ABX,2023-02-09,221,20,True,True,,buy,False
+390,CNB,2023-02-10,0,0,False,False,short price history before the event,sell,False
+41,AGL,2023-02-13,221,20,True,True,,buy,True
+247,BLD,2023-02-13,0,0,False,False,no prices,buy,False
+886,MGT,2023-02-13,221,20,True,True,,buy,False
+1075,PH2,2023-02-14,0,0,False,False,no prices,buy,False
+291,BTR,2023-02-15,221,20,True,True,,buy,False
+1187,RGN,2023-02-16,221,20,True,True,,buy,True
+1357,SVW,2023-02-16,0,0,False,False,no prices,buy,False
+1324,SRV,2023-02-17,221,20,True,True,,buy,False
+1393,TEK,2023-02-17,221,20,True,True,,buy,False
+99,AMP,2023-02-20,221,20,True,True,,buy,True
+1521,WHC,2023-02-20,221,20,True,True,,buy,True
+231,BGL,2023-02-20,221,20,True,True,,sell,True
+660,GWA,2023-02-20,221,20,True,True,,buy,False
+333,CBA,2023-02-20,221,20,True,True,,buy,True
+391,CNU,2023-02-21,221,20,True,True,,buy,True
+470,DEG,2023-02-22,0,0,False,False,no prices,sell,False
+501,DXS,2023-02-22,221,20,True,True,,buy,True
+1366,TAH,2023-02-22,221,20,True,True,,buy,True
+42,AGL,2023-02-22,221,20,True,True,,buy,True
+864,MAQ,2023-02-27,221,20,True,True,,buy,True
+280,BSL,2023-02-27,221,20,True,True,,buy,True
+118,APA,2023-02-27,221,20,True,True,,buy,True
+1121,PTM,2023-02-27,0,0,False,False,no prices,buy,False
+190,BAP,2023-02-27,221,20,True,True,,buy,False
+457,DDR,2023-02-28,221,20,True,True,,buy,True
+55,AKE,2023-02-28,0,0,False,False,no prices,buy,False
+1318,SOM,2023-02-28,221,20,True,True,,buy,False
+674,HLS,2023-02-28,221,20,True,True,,buy,False
+890,MIL,2023-02-28,0,0,False,False,no prices,buy,False
+334,CBA,2023-02-28,221,20,True,True,,buy,True
+1441,TRJ,2023-02-28,221,20,True,True,,buy,False
+583,FRI,2023-02-28,221,20,True,True,,buy,False
+585,FRM,2023-02-28,221,20,True,True,,buy,False
+1335,STO,2023-02-28,221,20,True,True,,buy,True
+1358,SWF,2023-02-28,0,0,False,False,no prices,buy,False
+968,NET,2023-03-01,0,0,False,False,no prices,buy,False
+19,ABC,2023-03-01,0,0,False,False,no prices,buy,False
+445,CYG,2023-03-01,221,20,True,True,,buy,False
+178,AYA,2023-03-01,221,20,True,True,,buy,False
+223,BEX,2023-03-01,0,0,False,False,no prices,buy,False
+219,BET,2023-03-01,221,20,True,True,,buy,False
+663,HAS,2023-03-01,221,20,True,True,,buy,False
+1285,SHJ,2023-03-02,221,20,True,True,,buy,False
+1235,SCG,2023-03-02,221,20,True,True,,buy,True
+58,AKG,2023-03-02,221,20,True,True,,buy,False
+1181,RED,2023-03-02,0,0,False,False,no prices,buy,False
+131,APM,2023-03-03,0,0,False,False,no prices,buy,False
+1394,TEK,2023-03-03,221,20,True,True,,buy,False
+1563,XRG,2023-03-03,221,20,True,True,,buy,False
+202,BBN,2023-03-03,221,20,True,True,,buy,False
+693,HVN,2023-03-06,221,20,True,True,,buy,True
+399,COH,2023-03-06,221,20,True,True,,buy,True
+159,ASX,2023-03-06,221,20,True,True,,buy,True
+1214,RRL,2023-03-06,221,20,True,True,,buy,True
+600,GEM,2023-03-06,221,20,True,True,,buy,False
+191,BAP,2023-03-07,221,20,True,True,,buy,False
+1522,WHC,2023-03-08,221,20,True,True,,buy,True
+272,BRG,2023-03-10,221,20,True,True,,buy,True
+458,DDR,2023-03-14,221,20,True,True,,buy,True
+694,HVN,2023-03-14,221,20,True,True,,buy,True
+392,CNU,2023-03-14,221,20,True,True,,buy,True
+180,AZJ,2023-03-14,221,20,True,True,,buy,True
+56,AKE,2023-03-15,0,0,False,False,no prices,buy,False
+476,DOW,2023-03-15,221,20,True,True,,buy,True
+610,GMG,2023-03-15,221,20,True,True,,buy,True
+1419,TLX,2023-03-16,221,20,True,True,,buy,True
+43,AGL,2023-03-17,221,20,True,True,,buy,True
+8,A11,2023-03-20,91,20,True,False,short price history before the event,buy,False
+1236,SCG,2023-03-20,221,20,True,True,,buy,True
+1009,NUF,2023-03-20,221,20,True,True,,buy,False
+135,APX,2023-03-20,221,20,True,True,,buy,False
+242,BIS,2023-03-20,221,20,True,True,,buy,False
+1281,SGR,2023-03-20,221,20,True,True,,buy,False
+819,LIC,2023-03-20,221,20,True,True,,buy,False
+256,BNL,2023-03-21,221,20,True,True,,buy,False
+418,CRR,2023-03-21,221,20,True,True,,buy,False
+335,CBA,2023-03-21,221,20,True,True,,buy,True
+358,CE1,2023-03-21,0,0,False,False,no prices,buy,False
+292,BTR,2023-03-21,221,20,True,True,,buy,False
+140,AR3,2023-03-21,221,20,True,True,,buy,False
+655,GUD,2023-03-21,0,0,False,False,no prices,buy,False
+801,KNG,2023-03-21,165,20,True,True,,buy,False
+1142,QAL,2023-03-21,221,20,True,True,,buy,False
+695,HVN,2023-03-22,221,20,True,True,,buy,True
+417,CR9,2023-03-22,0,0,False,False,no prices,buy,False
+73,ALM,2023-03-22,221,20,True,True,,buy,False
+251,BMR,2023-03-22,221,20,True,True,,buy,False
+1247,SDR,2023-03-23,221,20,True,True,,buy,False
+249,BM8,2023-03-23,221,20,True,True,,buy,False
+733,IMI,2023-03-23,221,20,True,True,,buy,False
+933,MTS,2023-03-24,221,20,True,True,,buy,True
+1433,TOR,2023-03-27,221,20,True,True,,buy,False
+319,CAE,2023-03-28,221,20,True,True,,buy,False
+1391,TEG,2023-03-28,0,0,False,False,no prices,buy,False
+1527,WIA,2023-03-28,221,20,True,True,,buy,False
+342,CBE,2023-03-28,221,20,True,True,,buy,False
+1304,SLB,2023-03-29,221,20,True,True,,buy,False
+233,BHP,2023-03-29,221,20,True,True,,buy,True
+573,FMG,2023-03-29,221,20,True,True,,buy,True
+1072,PGD,2023-03-29,221,20,True,True,,buy,False
+320,CAM,2023-03-30,221,20,True,True,,buy,False
+932,MTR,2023-03-30,0,0,False,False,no prices,buy,False
+60,AKM,2023-03-30,221,20,True,True,,buy,False
+827,LLL,2023-03-30,0,0,False,False,no prices,buy,False
+782,JRV,2023-03-30,0,0,False,False,no prices,buy,False
+976,NHC,2023-03-30,221,20,True,True,,buy,True
+1220,RWD,2023-03-31,221,20,True,True,,buy,False
+658,GUL,2023-03-31,221,20,True,True,,buy,False
+920,MRR,2023-04-03,0,0,False,False,no prices,buy,False
+397,COE,2023-04-03,0,0,False,False,no prices,buy,False
+1047,OMX,2023-04-03,221,20,True,True,,buy,False
+954,NC1,2023-04-03,221,20,True,True,,buy,False
+95,AMD,2023-04-04,221,20,True,True,,buy,False
+252,BMR,2023-04-04,221,20,True,True,,buy,False
+988,NIC,2023-04-05,221,20,True,True,,buy,True
+481,DRE,2023-04-05,221,20,True,True,,buy,False
+379,CII,2023-04-05,0,0,False,False,no prices,buy,False
+652,GSN,2023-04-05,221,20,True,True,,buy,False
+684,HRZ,2023-04-06,0,0,False,False,no prices,buy,False
+1515,WES,2023-04-11,221,20,True,True,,sell,True
+1484,VMC,2023-04-12,221,20,True,True,,buy,False
+1014,NVA,2023-04-12,221,20,True,True,,buy,False
+1158,QGL,2023-04-12,221,20,True,True,,sell,False
+1434,TOR,2023-04-12,221,20,True,True,,buy,False
+1305,SLB,2023-04-13,221,20,True,True,,buy,False
+357,CDT,2023-04-13,0,0,False,False,short price history before the event,buy,False
+1423,TMX,2023-04-13,221,20,True,True,,buy,False
+33,AFI,2023-04-14,221,20,True,True,,buy,True
+1165,QVE,2023-04-17,0,0,False,False,no prices,buy,False
+350,CDA,2023-04-17,221,20,True,True,,buy,True
+222,BET,2023-04-18,221,20,True,True,,sell,False
+919,MRM,2023-04-18,0,0,False,False,no prices,sell,False
+93,AMA,2023-04-18,221,20,True,True,,buy,False
+607,GMD,2023-04-18,221,20,True,True,,buy,True
+1367,TAH,2023-04-20,221,20,True,True,,buy,True
+1054,ORA,2023-04-20,221,20,True,True,,sell,True
+459,DDR,2023-04-21,221,20,True,True,,buy,True
+488,DTL,2023-04-26,221,20,True,True,,buy,True
+34,AFI,2023-04-26,221,20,True,True,,buy,True
+871,MCR,2023-04-26,0,0,False,False,no prices,sell,False
+1360,SYA,2023-04-26,0,0,False,False,no prices,sell,False
+1561,XRF,2023-04-26,221,20,True,True,,buy,False
+977,NHC,2023-04-27,221,20,True,True,,buy,True
+792,KCN,2023-04-28,221,20,True,True,,buy,False
+361,CGF,2023-05-01,221,20,True,True,,buy,True
+1166,QVE,2023-05-01,0,0,False,False,no prices,buy,False
+590,G1A,2023-05-01,0,0,False,False,no prices,buy,False
+892,MIN,2023-05-01,221,20,True,True,,sell,True
+955,NC1,2023-05-02,221,20,True,True,,buy,False
+22,ABY,2023-05-02,221,20,True,True,,buy,False
+1044,OML,2023-05-03,0,0,False,False,short price history before the event,buy,False
+1000,NST,2023-05-03,221,20,True,True,,sell,True
+384,CLE,2023-05-03,0,0,False,False,no prices,buy,False
+1332,ST1,2023-05-03,0,0,False,False,no prices,buy,False
+937,MXI,2023-05-03,221,20,True,True,,buy,False
+62,ALC,2023-05-03,221,20,True,True,,buy,False
+704,ICG,2023-05-03,0,0,False,False,no prices,buy,False
+472,DLT,2023-05-03,0,0,False,False,no prices,buy,False
+139,AR1,2023-05-04,221,20,True,True,,buy,False
+460,DDR,2023-05-04,221,20,True,True,,buy,True
+289,BTC,2023-05-04,221,20,True,True,,buy,False
+1107,PPK,2023-05-04,221,20,True,True,,buy,False
+709,IEL,2023-05-04,221,20,True,True,,buy,False
+994,NOX,2023-05-04,221,20,True,True,,buy,False
+1475,VEA,2023-05-04,221,20,True,True,,sell,True
+1442,TRM,2023-05-04,221,20,True,True,,buy,False
+1446,TRM,2023-05-04,221,20,True,True,,sell,False
+1189,RHC,2023-05-05,221,20,True,True,,buy,True
+110,ANO,2023-05-05,221,20,True,True,,buy,False
+44,AGL,2023-05-05,221,20,True,True,,buy,True
+1070,PEX,2023-05-05,0,0,False,False,no prices,buy,False
+750,IPX,2023-05-05,221,20,True,True,,buy,False
+1465,VEA,2023-05-05,221,20,True,True,,buy,True
+1221,RWD,2023-05-08,221,20,True,True,,buy,False
+208,BCK,2023-05-09,221,20,True,True,,buy,False
+911,MQG,2023-05-09,221,20,True,True,,buy,True
+916,MQG,2023-05-09,221,20,True,True,,sell,True
+602,GLA,2023-05-09,0,0,False,False,no prices,buy,False
+35,AFI,2023-05-09,221,20,True,True,,buy,True
+868,MAY,2023-05-09,221,20,True,True,,sell,False
+1502,WAR,2023-05-10,221,20,True,True,,buy,False
+1100,PNT,2023-05-10,221,20,True,True,,buy,False
+297,BUX,2023-05-10,221,20,True,True,,buy,False
+561,FEG,2023-05-10,221,20,True,True,,buy,False
+950,NAB,2023-05-11,221,20,True,True,,sell,True
+129,APE,2023-05-11,221,20,True,True,,sell,True
+414,CQE,2023-05-11,221,20,True,True,,buy,False
+941,NAB,2023-05-11,221,20,True,True,,buy,True
+365,CHC,2023-05-11,221,20,True,True,,buy,True
+415,CQR,2023-05-11,221,20,True,True,,buy,True
+253,BMR,2023-05-12,221,20,True,True,,buy,False
+1017,NWC,2023-05-12,0,0,False,False,no prices,buy,False
+814,LEG,2023-05-12,221,20,True,True,,buy,False
+482,DRE,2023-05-12,221,20,True,True,,buy,False
+743,ING,2023-05-12,221,20,True,True,,buy,False
+1401,TIE,2023-05-12,0,0,False,False,no prices,buy,False
+1334,STN,2023-05-12,221,20,True,True,,buy,False
+761,IXR,2023-05-15,221,20,True,True,,buy,False
+923,MRZ,2023-05-16,0,0,False,False,short price history before the event,buy,False
+1345,SUH,2023-05-16,221,20,True,True,,buy,False
+681,HPR,2023-05-16,221,20,True,True,,buy,False
+806,KZR,2023-05-16,221,20,True,True,,buy,False
+211,BDG,2023-05-16,0,0,False,False,no prices,buy,False
+1362,SYR,2023-05-17,221,20,True,True,,buy,False
+1045,OML,2023-05-17,0,0,False,False,short price history before the event,buy,False
+1015,NVA,2023-05-17,221,20,True,True,,buy,False
+523,ELD,2023-05-17,221,20,True,True,,buy,False
+1531,WML,2023-05-17,0,0,False,False,no prices,buy,False
+553,EXR,2023-05-17,221,20,True,True,,buy,False
+431,CTD,2023-05-18,221,20,True,True,,sell,False
+671,HLI,2023-05-18,221,20,True,True,,buy,False
+586,FSI,2023-05-18,221,20,True,True,,buy,False
+36,AFI,2023-05-18,221,20,True,True,,buy,True
+1217,RTR,2023-05-19,221,20,True,True,,buy,False
+1008,NTM,2023-05-19,221,20,True,True,,buy,False
+1439,TRE,2023-05-19,30,20,True,False,short price history before the event,buy,False
+1204,RML,2023-05-22,221,20,True,True,,buy,False
+1505,WBC,2023-05-22,221,20,True,True,,buy,True
+966,NES,2023-05-22,221,20,True,True,,buy,False
+30,ADN,2023-05-24,221,20,True,True,,buy,False
+327,CAR,2023-05-24,221,20,True,True,,sell,True
+1459,UNI,2023-05-24,221,20,True,True,,buy,False
+1156,QGL,2023-05-24,221,20,True,True,,buy,False
+64,ALD,2023-05-25,221,20,True,True,,buy,True
+1466,VEA,2023-05-25,221,20,True,True,,buy,True
+614,GMG,2023-05-25,221,20,True,True,,sell,True
+799,KLS,2023-05-25,221,20,True,True,,sell,False
+1071,PEX,2023-05-25,0,0,False,False,no prices,buy,False
+1263,SFX,2023-05-25,221,20,True,True,,buy,False
+828,LM8,2023-05-26,221,20,True,True,,buy,False
+875,MEI,2023-05-26,221,20,True,True,,sell,False
+122,APE,2023-05-26,221,20,True,True,,buy,True
+380,CII,2023-05-26,0,0,False,False,no prices,buy,False
+258,BNL,2023-05-26,221,20,True,True,,sell,False
+257,BNL,2023-05-29,221,20,True,True,,buy,False
+293,BTR,2023-05-30,221,20,True,True,,buy,False
+670,HHR,2023-05-31,0,0,False,False,no prices,buy,False
+169,AUC,2023-05-31,0,0,False,False,short price history before the event,buy,False
+710,IEL,2023-05-31,221,20,True,True,,buy,False
+148,ARR,2023-05-31,221,20,True,True,,buy,False
+1042,OMA,2023-05-31,119,20,True,False,short price history before the event,buy,False
+664,HAS,2023-06-01,221,20,True,True,,buy,False
+1440,TRE,2023-06-01,39,20,True,False,short price history before the event,buy,False
+1152,QAN,2023-06-01,221,20,True,True,,sell,True
+679,HOR,2023-06-02,221,20,True,True,,sell,False
+876,MEU,2023-06-02,221,20,True,True,,buy,False
+902,MP1,2023-06-02,221,20,True,True,,buy,True
+1514,WES,2023-06-02,221,20,True,True,,buy,True
+687,HTM,2023-06-05,0,0,False,False,short price history before the event,buy,False
+1260,SFR,2023-06-05,221,20,True,True,,buy,True
+123,APE,2023-06-05,221,20,True,True,,buy,True
+39,AGC,2023-06-05,221,20,True,True,,buy,False
+1333,STG,2023-06-05,0,0,False,False,short price history before the event,buy,False
+924,MSB,2023-06-05,221,20,True,True,,buy,True
+809,LAM,2023-06-05,221,20,True,True,,sell,False
+582,FRB,2023-06-05,221,20,True,True,,buy,False
+992,NMT,2023-06-05,221,20,True,True,,buy,False
+1449,TVN,2023-06-05,221,20,True,True,,buy,False
+1493,VUL,2023-06-06,221,20,True,True,,buy,False
+424,CSR,2023-06-06,0,0,False,False,no prices,buy,False
+331,CAZ,2023-06-06,221,20,True,True,,buy,False
+77,ALQ,2023-06-06,221,20,True,True,,buy,True
+956,NC1,2023-06-06,221,20,True,True,,buy,False
+1389,TDO,2023-06-06,221,20,True,True,,buy,False
+1101,PNV,2023-06-07,221,20,True,True,,buy,False
+6,5EA,2023-06-07,0,0,False,False,no prices,buy,False
+1346,SUH,2023-06-07,221,20,True,True,,buy,False
+351,CDA,2023-06-08,221,20,True,True,,buy,True
+395,COB,2023-06-08,221,20,True,True,,buy,False
+912,MQG,2023-06-08,221,20,True,True,,buy,True
+895,MMI,2023-06-09,221,20,True,True,,buy,False
+209,BCK,2023-06-13,221,20,True,True,,buy,False
+901,MOM,2023-06-13,221,20,True,True,,buy,False
+717,IFT,2023-06-13,221,20,True,True,,buy,True
+888,MI6,2023-06-13,221,20,True,True,,buy,True
+1560,WYX,2023-06-14,221,20,True,True,,buy,False
+1545,WTC,2023-06-14,221,20,True,True,,sell,True
+972,NEU,2023-06-14,221,20,True,True,,sell,True
+1448,TUL,2023-06-14,0,0,False,False,no prices,sell,False
+936,MVL,2023-06-15,221,20,True,True,,buy,False
+343,CBE,2023-06-15,221,20,True,True,,buy,False
+984,NHF,2023-06-15,221,20,True,True,,sell,True
+149,ARR,2023-06-16,221,20,True,True,,buy,False
+230,BGL,2023-06-16,221,20,True,True,,buy,True
+181,AZJ,2023-06-19,221,20,True,True,,buy,True
+321,CAM,2023-06-29,221,20,True,True,,buy,False
+836,LRK,2023-06-29,221,20,True,True,,buy,False
+352,CDM,2023-06-29,221,20,True,True,,buy,False
+1223,RYD,2023-06-29,221,20,True,True,,buy,False
+1237,SCG,2023-06-29,221,20,True,True,,buy,True
+869,MBH,2023-06-29,221,20,True,True,,buy,False
+800,KME,2023-06-29,0,0,False,False,short price history before the event,buy,False
+1498,WAM,2023-06-29,221,20,True,True,,buy,False
+446,CYG,2023-06-30,221,20,True,True,,buy,False
+3,3PL,2023-06-30,221,20,True,True,,buy,False
+227,BGA,2023-06-30,221,20,True,True,,buy,True
+930,MSV,2023-06-30,221,20,True,True,,buy,False
+1426,TNE,2023-07-05,221,20,True,True,,buy,True
+1143,QAL,2023-07-06,221,20,True,True,,buy,False
+266,BOQ,2023-07-06,221,20,True,True,,buy,True
+1128,PVT,2023-07-07,221,20,True,True,,buy,False
+409,CPN,2023-07-07,221,20,True,True,,sell,False
+608,GMD,2023-07-07,221,20,True,True,,buy,True
+1006,NTL,2023-07-10,0,0,False,False,no prices,sell,False
+172,AUR,2023-07-10,221,20,True,True,,buy,False
+1378,TBN,2023-07-10,221,20,True,True,,buy,False
+1535,WOT,2023-07-10,221,20,True,True,,buy,False
+621,GML,2023-07-10,221,20,True,True,,buy,False
+174,AWJ,2023-07-10,221,20,True,True,,buy,False
+1402,TIE,2023-07-11,0,0,False,False,no prices,sell,False
+52,AHN,2023-07-11,221,20,True,True,,buy,False
+592,G88,2023-07-12,221,20,True,True,,buy,False
+603,GLN,2023-07-14,221,20,True,True,,buy,False
+1224,RYD,2023-07-14,221,20,True,True,,buy,False
+865,MAU,2023-07-14,0,0,False,False,no prices,buy,False
+877,MEU,2023-07-17,221,20,True,True,,buy,False
+810,LAM,2023-07-17,221,20,True,True,,sell,False
+1397,TG6,2023-07-17,221,20,True,True,,buy,False
+1073,PGF,2023-07-18,221,20,True,True,,buy,True
+1361,SYA,2023-07-19,0,0,False,False,no prices,sell,False
+1503,WAR,2023-07-19,221,20,True,True,,buy,False
+1104,POL,2023-07-19,221,20,True,True,,buy,False
+805,KYP,2023-07-20,221,20,True,True,,sell,False
+1491,VSR,2023-07-20,221,20,True,True,,buy,False
+804,KYP,2023-07-20,221,20,True,True,,buy,False
+1225,RYD,2023-07-24,221,20,True,True,,buy,False
+1007,NTL,2023-07-24,0,0,False,False,no prices,sell,False
+720,ILT,2023-07-24,0,20,True,False,short price history before the event,buy,False
+811,LAM,2023-07-25,221,20,True,True,,sell,False
+243,BKI,2023-07-25,221,20,True,True,,buy,False
+224,BEZ,2023-07-26,221,20,True,True,,sell,False
+591,G1A,2023-07-26,0,0,False,False,no prices,buy,False
+566,FHE,2023-07-26,221,20,True,True,,buy,False
+97,AMI,2023-07-26,221,20,True,True,,buy,False
+353,CDM,2023-07-26,221,20,True,True,,buy,False
+1105,POL,2023-07-27,221,20,True,True,,buy,False
+1222,RXL,2023-07-27,221,20,True,True,,buy,False
+1168,QXR,2023-07-28,221,20,True,True,,buy,False
+1092,PNI,2023-07-28,221,20,True,True,,sell,True
+913,MQG,2023-07-28,221,20,True,True,,buy,True
+1495,WA8,2023-07-28,0,0,False,False,no prices,buy,False
+783,JRV,2023-07-28,0,0,False,False,no prices,buy,False
+940,MZZ,2023-07-31,0,0,False,False,no prices,buy,False
+1379,TBN,2023-07-31,221,20,True,True,,buy,False
+831,LMG,2023-07-31,221,20,True,True,,buy,False
+975,NGX,2023-08-01,2,20,True,False,short price history before the event,buy,False
+934,MTS,2023-08-01,221,20,True,True,,buy,True
+1170,RDM,2023-08-01,221,20,True,True,,buy,False
+53,AHN,2023-08-02,221,20,True,True,,buy,False
+1365,T92,2023-08-02,195,20,True,True,,buy,False
+1422,TMK,2023-08-02,221,20,True,True,,buy,False
+74,ALM,2023-08-03,221,20,True,True,,buy,False
+1196,RIO,2023-08-03,221,20,True,True,,buy,True
+651,GRX,2023-08-03,221,20,True,True,,sell,False
+1068,PEB,2023-08-04,221,20,True,True,,buy,False
+1069,PEN,2023-08-04,221,20,True,True,,sell,False
+528,ELT,2023-08-07,221,20,True,True,,buy,False
+842,LSR,2023-08-07,221,20,True,True,,buy,False
+832,LOM,2023-08-07,0,0,False,False,no prices,buy,False
+1060,PAT,2023-08-07,133,20,True,True,,buy,False
+1504,WAR,2023-08-08,221,20,True,True,,buy,False
+1509,WCN,2023-08-08,221,20,True,True,,buy,False
+260,BOE,2023-08-08,221,20,True,True,,buy,False
+175,AWJ,2023-08-08,221,20,True,True,,buy,False
+1041,OJC,2023-08-08,0,0,False,False,no prices,buy,False
+530,EMD,2023-08-08,221,20,True,True,,buy,False
+158,ASP,2023-08-08,221,20,True,True,,buy,False
+1380,TBN,2023-08-08,221,20,True,True,,buy,False
+9,A11,2023-08-08,188,20,True,True,,buy,False
+1325,SSL,2023-08-09,221,20,True,True,,buy,False
+354,CDM,2023-08-09,221,20,True,True,,buy,False
+294,BUR,2023-08-09,221,20,True,True,,buy,False
+957,NC1,2023-08-09,221,20,True,True,,buy,False
+556,FAU,2023-08-09,221,20,True,True,,buy,False
+544,EVR,2023-08-09,0,0,False,False,no prices,buy,False
+967,NES,2023-08-09,221,20,True,True,,buy,False
+1038,ODE,2023-08-09,221,20,True,True,,buy,False
+396,COD,2023-08-10,221,20,True,True,,buy,False
+791,KAU,2023-08-10,221,20,True,True,,buy,False
+1088,PMT,2023-08-11,139,20,True,True,,buy,False
+413,CPV,2023-08-11,221,20,True,True,,buy,False
+1197,RIO,2023-08-11,221,20,True,True,,buy,True
+661,GWA,2023-08-14,221,20,True,True,,buy,False
+248,BLD,2023-08-14,0,0,False,False,no prices,buy,False
+1415,TLS,2023-08-23,221,20,True,True,,buy,True
+689,HUB,2023-08-24,221,20,True,True,,sell,True
+502,DXS,2023-08-24,221,20,True,True,,buy,True
+615,GMG,2023-08-24,221,20,True,True,,sell,True
+421,CSL,2023-08-24,221,20,True,True,,sell,True
+163,AUB,2023-08-24,221,20,True,True,,buy,True
+1257,SEK,2023-08-24,221,20,True,True,,sell,True
+715,IFL,2023-08-25,0,0,False,False,no prices,buy,False
+736,INA,2023-08-25,221,20,True,True,,buy,False
+1218,RWC,2023-08-25,221,20,True,True,,buy,False
+1368,TAH,2023-08-25,221,20,True,True,,buy,True
+436,CWY,2023-08-28,221,20,True,True,,buy,True
+1233,S32,2023-08-28,221,20,True,True,,sell,True
+764,JBH,2023-08-28,221,20,True,True,,sell,True
+1174,REA,2023-08-31,221,20,True,True,,sell,True
+376,CIA,2023-08-31,221,20,True,True,,sell,False
+284,BSL,2023-09-01,221,20,True,True,,sell,True
+1077,PLS,2023-09-01,221,20,True,True,,sell,True
+422,CSL,2023-09-01,221,20,True,True,,sell,True
+1532,WOR,2023-09-05,221,20,True,True,,buy,True
+400,COH,2023-09-05,221,20,True,True,,buy,True
+634,GOZ,2023-09-06,221,20,True,True,,buy,True
+192,BAP,2023-09-06,221,20,True,True,,buy,False
+1219,RWC,2023-09-06,221,20,True,True,,buy,False
+477,DOW,2023-09-06,221,20,True,True,,buy,True
+45,AGL,2023-09-07,221,20,True,True,,buy,True
+1341,STO,2023-09-07,221,20,True,True,,sell,True
+611,GMG,2023-09-08,221,20,True,True,,buy,True
+157,ASK,2023-09-11,0,0,False,False,no prices,buy,False
+281,BSL,2023-09-12,221,20,True,True,,buy,True
+1336,STO,2023-09-12,221,20,True,True,,buy,True
+880,MFG,2023-09-12,0,0,False,False,short price history before the event,buy,False
+942,NAB,2023-09-13,221,20,True,True,,buy,True
+616,GMG,2023-09-15,221,20,True,True,,sell,True
+1243,SDF,2023-09-18,221,20,True,True,,buy,True
+1145,QAL,2023-09-18,221,20,True,True,,sell,False
+1408,TLC,2023-09-19,221,20,True,True,,buy,True
+1513,WEB,2023-09-19,221,20,True,True,,buy,False
+84,ALU,2023-09-20,0,0,False,False,short price history before the event,buy,False
+1066,PDN,2023-09-20,221,20,True,True,,buy,True
+978,NHC,2023-09-20,221,20,True,True,,buy,True
+298,BVS,2023-09-20,221,20,True,True,,buy,True
+46,AGL,2023-09-20,221,20,True,True,,buy,True
+1383,TCL,2023-09-21,221,20,True,True,,buy,True
+1326,SSM,2023-09-22,221,20,True,True,,buy,True
+1253,SDV,2023-09-22,221,20,True,True,,buy,False
+1039,OEC,2023-09-26,221,20,True,True,,buy,False
+939,MYS,2023-09-26,221,20,True,True,,buy,False
+1562,XRF,2023-09-26,221,20,True,True,,buy,False
+40,AGE,2023-09-26,221,20,True,True,,buy,False
+322,CAM,2023-09-26,221,20,True,True,,buy,False
+5,4DS,2023-09-27,221,20,True,True,,sell,False
+1192,RHT,2023-09-27,221,20,True,True,,buy,False
+98,AMI,2023-09-27,221,20,True,True,,buy,False
+539,EQN,2023-09-28,0,0,False,False,no prices,buy,False
+432,CUP,2023-09-28,221,20,True,True,,buy,False
+1282,SGR,2023-09-28,221,20,True,True,,buy,False
+1286,SHJ,2023-09-28,221,20,True,True,,buy,False
+86,ALX,2023-10-02,221,20,True,True,,buy,True
+808,L1M,2023-10-03,187,20,True,True,,buy,False
+451,CYM,2023-10-03,221,20,True,True,,buy,False
+557,FAU,2023-10-04,221,20,True,True,,buy,False
+741,INF,2023-10-04,221,20,True,True,,buy,False
+762,JAT,2023-10-04,221,20,True,True,,buy,False
+375,CI1,2023-10-04,0,0,False,False,no prices,sell,False
+205,BCB,2023-10-05,0,0,False,False,no prices,buy,False
+408,COS,2023-10-05,221,20,True,True,,sell,False
+220,BET,2023-10-05,221,20,True,True,,buy,False
+961,NEC,2023-10-05,221,20,True,True,,buy,False
+921,MRR,2023-10-05,0,0,False,False,no prices,buy,False
+1486,VMS,2023-10-05,221,20,True,True,,buy,False
+918,MQR,2023-10-05,221,20,True,True,,buy,False
+1205,RMS,2023-10-05,221,20,True,True,,buy,True
+1283,SGR,2023-10-06,221,20,True,True,,buy,False
+996,NRX,2023-10-06,221,20,True,True,,buy,False
+412,CPU,2023-10-06,221,20,True,True,,sell,True
+1528,WIN,2023-10-06,221,20,True,True,,buy,False
+584,FRI,2023-10-06,221,20,True,True,,buy,False
+938,MYR,2023-10-09,221,20,True,True,,buy,False
+1320,SOP,2023-10-10,221,20,True,True,,sell,False
+274,BRG,2023-10-11,221,20,True,True,,sell,True
+1310,SNL,2023-10-11,221,20,True,True,,sell,False
+1146,QAN,2023-10-11,221,20,True,True,,buy,True
+1135,PXA,2023-10-13,221,20,True,True,,buy,False
+85,ALU,2023-10-16,0,0,False,False,short price history before the event,buy,False
+1159,QHL,2023-10-16,0,0,False,False,no prices,buy,False
+339,CBA,2023-10-16,221,20,True,True,,sell,True
+401,COH,2023-10-18,221,20,True,True,,buy,True
+193,BAP,2023-10-18,221,20,True,True,,buy,False
+1523,WHC,2023-10-19,221,20,True,True,,buy,True
+1416,TLS,2023-10-20,221,20,True,True,,buy,True
+419,CSL,2023-10-20,221,20,True,True,,buy,True
+794,KLS,2023-10-23,221,20,True,True,,buy,False
+273,BRG,2023-10-23,221,20,True,True,,buy,True
+437,CWY,2023-10-23,221,20,True,True,,buy,True
+1022,NWL,2023-10-24,221,20,True,True,,buy,True
+881,MFG,2023-10-26,0,0,False,False,short price history before the event,buy,False
+1136,PXA,2023-10-26,221,20,True,True,,buy,False
+503,DXS,2023-10-26,221,20,True,True,,buy,True
+303,BXB,2023-10-27,221,20,True,True,,buy,True
+104,ANN,2023-10-27,221,20,True,True,,buy,True
+1384,TCL,2023-10-27,221,20,True,True,,buy,True
+311,BXB,2023-10-27,221,20,True,True,,sell,True
+264,BOL,2023-11-06,221,20,True,True,,buy,False
+133,APW,2023-11-07,221,20,True,True,,buy,False
+914,MQG,2023-11-07,221,20,True,True,,buy,True
+345,CCP,2023-11-07,221,20,True,True,,buy,False
+164,AUB,2023-11-07,221,20,True,True,,buy,True
+833,LOT,2023-11-07,221,20,True,True,,buy,False
+1033,OBL,2023-11-07,221,20,True,True,,buy,False
+221,BET,2023-11-07,221,20,True,True,,buy,False
+1063,PCG,2023-11-07,221,20,True,True,,buy,False
+270,BPT,2023-11-07,221,20,True,True,,buy,True
+567,FHE,2023-11-08,221,20,True,True,,buy,False
+763,JAT,2023-11-08,221,20,True,True,,buy,False
+990,NIM,2023-11-08,221,20,True,True,,buy,False
+504,DXS,2023-11-08,221,20,True,True,,buy,True
+452,CZN,2023-11-08,221,20,True,True,,buy,False
+873,MDR,2023-11-08,0,0,False,False,no prices,sell,False
+11,A1M,2023-11-09,221,20,True,True,,buy,False
+1061,PAT,2023-11-09,201,20,True,True,,buy,False
+1106,PPC,2023-11-09,221,20,True,True,,buy,False
+1123,PVE,2023-11-09,221,20,True,True,,buy,False
+1460,USL,2023-11-09,221,20,True,True,,buy,False
+1510,WCN,2023-11-09,221,20,True,True,,buy,False
+632,GOR,2023-11-10,0,0,False,False,no prices,sell,False
+1058,ORI,2023-11-10,221,20,True,True,,buy,True
+943,NAB,2023-11-10,221,20,True,True,,buy,True
+751,IPX,2023-11-13,221,20,True,True,,buy,False
+275,BRG,2023-11-13,221,20,True,True,,sell,True
+1405,TKM,2023-11-15,221,20,True,True,,buy,False
+1364,SZL,2023-11-15,0,0,False,False,no prices,buy,False
+1302,SKT,2023-11-15,221,20,True,True,,buy,False
+1539,WPR,2023-11-15,221,20,True,True,,buy,False
+1536,WOT,2023-11-15,221,20,True,True,,buy,False
+1167,QVE,2023-11-15,0,0,False,False,no prices,buy,False
+870,MBH,2023-11-15,221,20,True,True,,buy,False
+132,APM,2023-11-15,0,0,False,False,no prices,buy,False
+858,LYC,2023-11-15,221,20,True,True,,sell,True
+1040,OFX,2023-11-15,221,20,True,True,,buy,False
+1190,RHC,2023-11-15,221,20,True,True,,buy,True
+931,MSV,2023-11-15,221,20,True,True,,buy,False
+1476,VEA,2023-11-16,221,20,True,True,,sell,True
+57,AKE,2023-11-16,0,0,False,False,no prices,buy,False
+1565,XRO,2023-11-16,221,20,True,True,,buy,True
+362,CGF,2023-11-16,221,20,True,True,,buy,True
+173,AVA,2023-11-17,221,20,True,True,,buy,False
+852,LVH,2023-11-17,0,0,False,False,no prices,buy,False
+17,AAP,2023-11-17,221,20,True,True,,buy,False
+843,LSR,2023-11-17,221,20,True,True,,sell,False
+774,JIN,2023-11-17,221,20,True,True,,buy,False
+1124,PVE,2023-11-20,221,20,True,True,,buy,False
+721,ILT,2023-11-20,71,20,True,False,short price history before the event,buy,False
+768,JBY,2023-11-21,0,0,False,False,no prices,buy,False
+1284,SGR,2023-11-21,221,20,True,True,,buy,False
+1087,PME,2023-11-21,221,20,True,True,,sell,True
+1211,RMY,2023-11-24,221,20,True,True,,buy,False
+1132,PWH,2023-11-24,221,20,True,True,,buy,False
+1120,PSQ,2023-11-24,0,0,False,False,no prices,buy,False
+678,HMY,2023-11-24,221,20,True,True,,buy,False
+565,FGG,2023-11-27,221,20,True,True,,buy,False
+727,IMB,2023-11-27,221,20,True,True,,buy,False
+1080,PME,2023-11-27,221,20,True,True,,buy,True
+1359,SWF,2023-11-27,0,0,False,False,no prices,buy,False
+554,EZL,2023-11-27,221,20,True,True,,buy,False
+496,DUG,2023-11-28,221,20,True,True,,sell,False
+1431,TNE,2023-11-28,221,20,True,True,,sell,True
+447,CYG,2023-11-28,221,20,True,True,,buy,False
+551,EXP,2023-11-30,221,20,True,True,,buy,False
+1129,PVT,2023-11-30,221,20,True,True,,buy,False
+1125,PVE,2023-11-30,221,20,True,True,,buy,False
+425,CSR,2023-11-30,0,0,False,False,no prices,buy,False
+495,DUG,2023-11-30,221,20,True,True,,buy,False
+784,KAR,2023-12-01,221,20,True,True,,buy,False
+1300,SIX,2023-12-01,221,20,True,True,,buy,False
+705,IDX,2023-12-01,221,20,True,True,,buy,False
+515,ECL,2023-12-01,0,0,False,False,no prices,buy,False
+153,ARV,2023-12-01,221,20,True,True,,buy,False
+1511,WCN,2023-12-01,221,20,True,True,,buy,False
+1307,SMI,2023-12-01,221,20,True,True,,buy,False
+675,HLS,2023-12-01,221,20,True,True,,buy,False
+388,CMM,2023-12-04,221,20,True,True,,sell,True
+1,360,2023-12-04,221,20,True,True,,sell,True
+578,FPR,2023-12-06,221,20,True,True,,buy,False
+323,CAM,2023-12-06,221,20,True,True,,buy,False
+1568,ZEO,2023-12-06,221,20,True,True,,buy,False
+398,COG,2023-12-06,221,20,True,True,,buy,False
+754,IRE,2023-12-06,221,20,True,True,,buy,False
+325,CAM,2023-12-06,221,20,True,True,,sell,False
+728,IMB,2023-12-07,221,20,True,True,,buy,False
+974,NGI,2023-12-07,221,20,True,True,,buy,False
+287,BSN,2023-12-07,221,20,True,True,,buy,False
+1377,TAR,2023-12-07,221,20,True,True,,buy,False
+1490,VSL,2023-12-07,221,20,True,True,,buy,False
+1375,TAL,2023-12-08,221,20,True,True,,buy,False
+627,GNC,2023-12-08,221,20,True,True,,sell,False
+817,LGL,2023-12-08,0,0,False,False,no prices,buy,False
+1412,TLM,2023-12-08,221,20,True,True,,buy,False
+453,DBF,2023-12-08,221,20,True,True,,buy,False
+983,NHF,2023-12-08,221,20,True,True,,buy,True
+1456,UBI,2023-12-11,0,0,False,False,no prices,buy,False
+386,CLV,2023-12-11,221,20,True,True,,buy,False
+598,GDM,2023-12-11,46,20,True,False,short price history before the event,buy,False
+703,IBG,2023-12-11,0,0,False,False,no prices,buy,False
+989,NIC,2023-12-22,221,20,True,True,,buy,True
+1137,PXA,2023-12-22,221,20,True,True,,buy,False
+848,LTR,2023-12-22,221,20,True,True,,sell,True
+461,DDR,2023-12-27,221,20,True,True,,buy,True
+433,CUP,2023-12-27,221,20,True,True,,buy,False
+455,DCG,2023-12-27,0,0,False,False,no prices,buy,False
+1413,TLM,2023-12-27,221,20,True,True,,buy,False
+564,FFM,2023-12-27,221,20,True,True,,sell,False
+497,DUI,2023-12-27,0,0,False,False,no prices,buy,False
+315,BYH,2023-12-27,0,0,False,False,no prices,buy,False
+729,IMB,2023-12-27,221,20,True,True,,buy,False
+925,MSB,2023-12-28,221,20,True,True,,buy,True
+50,AHC,2023-12-29,221,20,True,True,,sell,False
+324,CAM,2023-12-29,221,20,True,True,,buy,False
+94,AMA,2023-12-29,221,20,True,True,,buy,False
+317,C79,2023-12-29,221,20,True,True,,sell,False
+4,3PL,2023-12-29,221,20,True,True,,buy,False
+668,HE8,2023-12-29,221,20,True,True,,sell,False
+653,GT1,2024-01-02,221,20,True,True,,buy,False
+10,A11,2024-01-02,221,20,True,True,,buy,False
+752,IPX,2024-01-03,221,20,True,True,,buy,False
+1213,RPM,2024-01-04,221,20,True,True,,buy,False
+170,AUC,2024-01-05,0,0,False,False,short price history before the event,sell,False
+316,BYH,2024-01-05,0,0,False,False,no prices,buy,False
+780,JLL,2024-01-08,221,20,True,True,,buy,False
+1311,SNL,2024-01-09,221,20,True,True,,sell,False
+1443,TRM,2024-01-10,221,20,True,True,,buy,False
+559,FCG,2024-01-10,0,0,False,False,no prices,buy,False
+1499,WAM,2024-01-10,221,20,True,True,,buy,False
+1506,WBC,2024-01-11,221,20,True,True,,buy,True
+1016,NVA,2024-01-12,221,20,True,True,,buy,False
+232,BHD,2024-01-15,221,20,True,True,,buy,False
+601,GL1,2024-01-15,221,20,True,True,,buy,False
+381,CKA,2024-01-17,221,20,True,True,,buy,False
+889,MI6,2024-01-17,221,20,True,True,,buy,True
+259,BOA,2024-01-19,221,20,True,True,,buy,False
+111,ANO,2024-01-19,221,20,True,True,,buy,False
+753,IR1,2024-01-19,0,0,False,False,no prices,buy,False
+568,FHE,2024-01-23,221,20,True,True,,buy,False
+1541,WR1,2024-01-23,0,0,False,False,no prices,buy,False
+533,EMN,2024-01-23,221,20,True,True,,buy,False
+812,LAM,2024-01-24,221,20,True,True,,sell,False
+1241,SCL,2024-01-25,0,0,False,False,no prices,buy,False
+1432,TOE,2024-01-25,0,0,False,False,no prices,buy,False
+37,AFI,2024-01-29,221,20,True,True,,buy,True
+829,LM8,2024-01-29,221,20,True,True,,buy,False
+1005,NTI,2024-01-29,221,20,True,True,,buy,False
+1076,PLN,2024-01-30,0,0,False,False,no prices,buy,False
+1096,PNR,2024-02-01,221,20,True,True,,sell,False
+726,IMA,2024-02-02,221,20,True,True,,buy,False
+866,MAY,2024-02-02,221,20,True,True,,buy,False
+1161,QPM,2024-02-05,0,0,False,False,no prices,buy,False
+31,ADV,2024-02-05,0,0,False,False,no prices,buy,False
+1494,VUL,2024-02-05,221,20,True,True,,buy,False
+802,KPG,2024-02-06,221,20,True,True,,buy,False
+569,FHE,2024-02-06,221,20,True,True,,buy,False
+518,EE1,2024-02-07,221,20,True,True,,buy,False
+1406,TKM,2024-02-07,221,20,True,True,,buy,False
+372,CHR,2024-02-08,221,20,True,True,,buy,False
+604,GLN,2024-02-08,221,20,True,True,,buy,False
+960,NCK,2024-02-12,221,20,True,True,,sell,False
+1343,STX,2024-02-13,221,20,True,True,,buy,False
+860,M2M,2024-02-15,221,20,True,True,,buy,False
+1258,SEK,2024-02-15,221,20,True,True,,sell,True
+373,CHW,2024-02-15,127,20,True,True,,buy,False
+96,AMH,2024-02-15,221,20,True,True,,buy,False
+359,CE1,2024-02-16,0,0,False,False,no prices,buy,False
+1081,PME,2024-02-16,221,20,True,True,,buy,True
+154,ARX,2024-02-16,221,20,True,True,,buy,False
+1524,WHC,2024-02-16,221,20,True,True,,buy,True
+1437,TPW,2024-02-16,221,20,True,True,,sell,False
+1450,TWE,2024-02-16,221,20,True,True,,buy,True
+667,HCW,2024-02-16,221,20,True,True,,buy,False
+623,GNC,2024-02-16,221,20,True,True,,buy,False
+1254,SEK,2024-02-19,221,20,True,True,,buy,True
+336,CBA,2024-02-19,221,20,True,True,,buy,True
+360,CF1,2024-02-19,221,20,True,True,,buy,False
+438,CWY,2024-02-19,221,20,True,True,,buy,True
+100,AMP,2024-02-19,221,20,True,True,,buy,True
+711,IEL,2024-02-20,221,20,True,True,,buy,False
+288,BSX,2024-02-20,221,20,True,True,,buy,False
+1046,OML,2024-02-20,0,0,False,False,short price history before the event,buy,False
+1569,ZEO,2024-02-20,221,20,True,True,,buy,False
+822,LLC,2024-02-20,221,20,True,True,,buy,False
+636,GPT,2024-02-20,221,20,True,True,,buy,True
+1265,SGM,2024-02-21,221,20,True,True,,buy,True
+958,NC1,2024-02-21,221,20,True,True,,buy,False
+370,CHL,2024-02-22,221,20,True,True,,buy,False
+203,BBN,2024-02-22,221,20,True,True,,buy,False
+426,CTD,2024-02-22,221,20,True,True,,buy,False
+659,GW1,2024-02-22,221,20,True,True,,buy,False
+745,IPH,2024-02-23,221,20,True,True,,buy,False
+1369,TAH,2024-02-23,221,20,True,True,,buy,True
+47,AGL,2024-02-23,221,20,True,True,,buy,True
+907,MPL,2024-02-26,221,20,True,True,,buy,True
+225,BFL,2024-02-26,221,20,True,True,,buy,True
+1327,SSM,2024-02-26,221,20,True,True,,buy,True
+1169,RAG,2024-02-26,221,20,True,True,,buy,False
+669,HGO,2024-02-26,0,0,False,False,short price history before the event,buy,False
+1154,QBE,2024-02-26,221,20,True,True,,sell,True
+301,BWP,2024-02-27,221,20,True,True,,buy,True
+748,IPH,2024-02-27,221,20,True,True,,sell,False
+536,EMS,2024-02-27,0,0,False,False,no prices,buy,False
+228,BGA,2024-02-27,221,20,True,True,,sell,True
+234,BHP,2024-02-27,221,20,True,True,,buy,True
+813,LBL,2024-02-27,221,20,True,True,,buy,False
+1390,TDO,2024-02-27,221,20,True,True,,buy,False
+897,MND,2024-02-28,221,20,True,True,,buy,True
+393,CNU,2024-02-28,221,20,True,True,,buy,True
+548,EVT,2024-02-28,221,20,True,True,,buy,True
+574,FMG,2024-02-28,221,20,True,True,,buy,True
+1438,TPW,2024-02-28,221,20,True,True,,sell,False
+953,NAN,2024-02-28,221,20,True,True,,buy,False
+1299,SIQ,2024-02-28,221,20,True,True,,sell,True
+855,LYC,2024-02-29,221,20,True,True,,buy,True
+1467,VEA,2024-02-29,221,20,True,True,,buy,True
+1451,TWE,2024-02-29,221,20,True,True,,buy,True
+1342,STO,2024-02-29,221,20,True,True,,sell,True
+1144,QAL,2024-03-01,221,20,True,True,,buy,False
+795,KLS,2024-03-01,221,20,True,True,,buy,False
+882,MFG,2024-03-01,0,0,False,False,short price history before the event,buy,False
+1162,QUB,2024-03-04,0,0,False,False,no prices,buy,False
+1266,SGM,2024-03-05,221,20,True,True,,buy,True
+87,ALX,2024-03-05,221,20,True,True,,buy,True
+542,EVN,2024-03-05,221,20,True,True,,buy,True
+1238,SCG,2024-03-05,221,20,True,True,,buy,True
+366,CHC,2024-03-06,221,20,True,True,,buy,True
+1198,RIO,2024-03-06,221,20,True,True,,buy,True
+377,CIA,2024-03-07,221,20,True,True,,sell,False
+25,AD8,2024-03-07,221,20,True,True,,sell,False
+1546,WTC,2024-03-08,221,20,True,True,,sell,True
+462,DDR,2024-03-11,221,20,True,True,,buy,True
+985,NHF,2024-03-12,221,20,True,True,,sell,True
+439,CWY,2024-03-12,221,20,True,True,,buy,True
+156,ASH,2024-03-13,221,20,True,True,,buy,False
+1323,SPZ,2024-03-13,221,20,True,True,,sell,False
+1347,SUH,2024-03-13,221,20,True,True,,buy,False
+1457,UBN,2024-03-13,221,20,True,True,,buy,False
+1395,TER,2024-03-14,221,20,True,True,,buy,False
+856,LYC,2024-03-14,221,20,True,True,,buy,True
+815,LFS,2024-03-14,221,20,True,True,,sell,False
+851,LVE,2024-03-15,221,20,True,True,,buy,False
+1564,XRG,2024-03-15,221,20,True,True,,buy,False
+265,BOL,2024-03-15,221,20,True,True,,buy,False
+1312,SNL,2024-03-15,221,20,True,True,,sell,False
+722,ILT,2024-03-15,151,20,True,True,,buy,False
+514,EBR,2024-03-15,221,20,True,True,,buy,False
+151,ARU,2024-03-18,221,20,True,True,,buy,False
+206,BCB,2024-03-18,0,0,False,False,no prices,buy,False
+519,EE1,2024-03-18,221,20,True,True,,buy,False
+204,BBN,2024-03-18,221,20,True,True,,buy,False
+1330,SSM,2024-03-18,221,20,True,True,,sell,True
+861,M4M,2024-03-18,221,20,True,True,,buy,False
+853,LVH,2024-03-18,0,0,False,False,no prices,buy,False
+570,FID,2024-03-18,221,20,True,True,,buy,False
+75,ALM,2024-03-19,221,20,True,True,,buy,False
+887,MHJ,2024-03-19,221,20,True,True,,buy,False
+730,IMD,2024-03-19,221,20,True,True,,buy,True
+427,CTD,2024-03-19,221,20,True,True,,buy,False
+656,GUD,2024-03-20,0,0,False,False,no prices,buy,False
+1370,TAH,2024-03-20,221,20,True,True,,buy,True
+885,MGR,2024-03-20,221,20,True,True,,buy,True
+1131,PVW,2024-03-20,0,0,False,False,no prices,buy,False
+337,CBA,2024-03-20,221,20,True,True,,buy,True
+979,NHC,2024-03-22,221,20,True,True,,buy,True
+1385,TCL,2024-03-25,221,20,True,True,,buy,True
+88,ALX,2024-03-26,221,20,True,True,,buy,True
+779,JLG,2024-03-27,0,0,False,False,no prices,sell,False
+26,AD8,2024-03-27,221,20,True,True,,sell,False
+1163,QUB,2024-03-27,0,0,False,False,no prices,buy,False
+1314,SOL,2024-04-02,221,20,True,True,,buy,True
+328,CAR,2024-04-02,221,20,True,True,,sell,True
+1026,NWL,2024-04-04,221,20,True,True,,sell,True
+657,GUD,2024-04-05,0,0,False,False,no prices,buy,False
+245,BKW,2024-04-05,0,0,False,False,no prices,buy,False
+680,HPG,2024-04-08,221,20,True,True,,buy,False
+540,EQT,2024-04-08,221,20,True,True,,buy,False
+1193,RHT,2024-04-08,221,20,True,True,,buy,False
+456,DDB,2024-04-08,0,0,False,False,no prices,buy,False
+471,DEV,2024-04-09,221,20,True,True,,buy,False
+552,EXP,2024-04-09,221,20,True,True,,sell,False
+1407,TKM,2024-04-09,221,20,True,True,,buy,False
+49,AGY,2024-04-09,221,20,True,True,,buy,False
+28,ADH,2024-04-09,221,20,True,True,,sell,False
+1399,TGP,2024-04-10,0,0,False,False,no prices,buy,False
+1344,STX,2024-04-11,221,20,True,True,,sell,False
+385,CLE,2024-04-11,0,0,False,False,no prices,buy,False
+1126,PVE,2024-04-12,221,20,True,True,,buy,False
+520,EE1,2024-04-12,221,20,True,True,,buy,False
+1458,UBN,2024-04-12,221,20,True,True,,buy,False
+926,MSB,2024-04-12,221,20,True,True,,buy,True
+473,DM1,2024-04-12,221,20,True,True,,buy,False
+1482,VLS,2024-04-12,221,20,True,True,,sell,False
+1321,SPL,2024-04-12,221,20,True,True,,buy,False
+134,APW,2024-04-12,221,20,True,True,,buy,False
+796,KLS,2024-04-15,221,20,True,True,,buy,False
+1035,OCC,2024-04-15,221,20,True,True,,buy,False
+682,HPR,2024-04-15,221,20,True,True,,buy,False
+38,AFI,2024-04-15,221,20,True,True,,buy,True
+1118,PSC,2024-04-15,221,20,True,True,,buy,False
+144,ARF,2024-04-15,221,20,True,True,,buy,False
+1155,QEM,2024-04-16,221,20,True,True,,buy,False
+302,BWP,2024-04-16,221,20,True,True,,buy,True
+1184,REH,2024-04-16,221,20,True,True,,buy,True
+1371,TAH,2024-04-16,221,20,True,True,,buy,True
+1376,TAL,2024-04-16,221,20,True,True,,buy,False
+555,FAL,2024-04-16,221,20,True,True,,buy,False
+1056,ORG,2024-04-17,221,20,True,True,,sell,True
+1547,WTC,2024-04-18,221,20,True,True,,sell,True
+1147,QAN,2024-04-18,221,20,True,True,,buy,True
+1315,SOL,2024-04-18,221,20,True,True,,buy,True
+735,IMU,2024-04-19,221,20,True,True,,sell,False
+136,APZ,2024-04-19,221,20,True,True,,buy,False
+1049,ORA,2024-04-19,221,20,True,True,,buy,True
+1400,TGP,2024-04-19,0,0,False,False,no prices,buy,False
+838,LSF,2024-04-19,221,20,True,True,,buy,True
+1516,WGB,2024-04-19,221,20,True,True,,buy,False
+712,IEL,2024-04-19,221,20,True,True,,buy,False
+1570,ZIP,2024-04-19,221,20,True,True,,buy,True
+1542,WTC,2024-04-19,221,20,True,True,,buy,True
+63,ALC,2024-04-23,221,20,True,True,,buy,False
+588,FSI,2024-04-23,221,20,True,True,,sell,False
+1481,VIT,2024-04-23,221,20,True,True,,sell,False
+355,CDO,2024-04-23,0,0,False,False,short price history before the event,buy,False
+1477,VEA,2024-04-23,221,20,True,True,,sell,True
+587,FSI,2024-04-23,221,20,True,True,,buy,False
+246,BKW,2024-04-24,0,0,False,False,no prices,sell,False
+428,CTD,2024-04-24,221,20,True,True,,buy,False
+1210,RMS,2024-04-24,221,20,True,True,,sell,True
+597,GDI,2024-04-24,221,20,True,True,,buy,False
+593,GDF,2024-04-24,221,20,True,True,,buy,False
+834,LPE,2024-04-24,221,20,True,True,,buy,False
+498,DUR,2024-04-24,221,20,True,True,,buy,False
+1303,SKT,2024-04-26,221,20,True,True,,buy,False
+839,LSF,2024-04-29,221,20,True,True,,buy,True
+545,EVR,2024-04-29,0,0,False,False,no prices,buy,False
+1119,PSC,2024-05-01,221,20,True,True,,buy,False
+1567,Z2U,2024-05-01,0,0,False,False,no prices,buy,False
+550,EVZ,2024-05-01,221,20,True,True,,buy,False
+1414,TLM,2024-05-01,221,20,True,True,,buy,False
+1403,TIE,2024-05-01,0,0,False,False,no prices,sell,False
+816,LFS,2024-05-01,221,20,True,True,,sell,False
+389,CMM,2024-05-02,221,20,True,True,,sell,True
+893,MKG,2024-05-02,0,0,False,False,no prices,buy,False
+150,ARR,2024-05-02,221,20,True,True,,sell,False
+708,IEC,2024-05-02,0,0,False,False,no prices,buy,False
+332,CAZ,2024-05-02,221,20,True,True,,buy,False
+1262,SFR,2024-05-02,221,20,True,True,,sell,True
+1337,STO,2024-05-02,221,20,True,True,,buy,True
+1064,PCG,2024-05-02,221,20,True,True,,buy,False
+1548,WTC,2024-05-02,221,20,True,True,,sell,True
+137,APZ,2024-05-02,221,20,True,True,,buy,False
+1043,OMA,2024-05-02,221,20,True,True,,buy,False
+835,LPE,2024-05-03,221,20,True,True,,buy,False
+374,CHW,2024-05-03,180,20,True,True,,buy,False
+442,CXL,2024-05-03,221,20,True,True,,buy,False
+1308,SMI,2024-05-03,221,20,True,True,,buy,False
+1381,TCF,2024-05-03,221,20,True,True,,buy,False
+1186,RFT,2024-05-03,221,20,True,True,,buy,False
+878,MFF,2024-05-03,221,20,True,True,,buy,True
+59,AKG,2024-05-06,221,20,True,True,,buy,False
+1127,PVE,2024-05-06,221,20,True,True,,buy,False
+862,MAC,2024-05-06,0,0,False,False,no prices,buy,False
+1404,TIP,2024-05-06,221,20,True,True,,buy,False
+295,BUR,2024-05-06,221,20,True,True,,buy,False
+537,EMS,2024-05-06,0,0,False,False,no prices,buy,False
+255,BMT,2024-05-06,221,20,True,True,,buy,False
+959,NCK,2024-05-07,221,20,True,True,,buy,False
+1097,PNR,2024-05-07,221,20,True,True,,sell,False
+435,CVN,2024-05-07,221,20,True,True,,buy,False
+755,IRE,2024-05-07,221,20,True,True,,buy,False
+1133,PWH,2024-05-07,221,20,True,True,,buy,False
+734,IMR,2024-05-07,221,20,True,True,,buy,False
+686,HSN,2024-05-07,221,20,True,True,,sell,False
+854,LVH,2024-05-07,0,0,False,False,no prices,buy,False
+840,LSF,2024-05-07,221,20,True,True,,buy,True
+493,DTR,2024-05-07,221,20,True,True,,buy,False
+521,EE1,2024-05-07,221,20,True,True,,buy,False
+944,NAB,2024-05-07,221,20,True,True,,buy,True
+927,MSB,2024-05-08,221,20,True,True,,buy,True
+541,EVG,2024-05-08,221,20,True,True,,buy,False
+740,IND,2024-05-08,221,20,True,True,,buy,False
+546,EVR,2024-05-08,0,0,False,False,no prices,buy,False
+199,BAS,2024-05-08,221,20,True,True,,buy,False
+226,BFL,2024-05-13,221,20,True,True,,buy,True
+1468,VEA,2024-05-13,221,20,True,True,,buy,True
+254,BMR,2024-05-13,221,20,True,True,,buy,False
+356,CDO,2024-05-13,0,0,False,False,short price history before the event,buy,False
+105,ANN,2024-05-13,221,20,True,True,,buy,True
+1309,SMI,2024-05-13,221,20,True,True,,buy,False
+7,8CO,2024-05-14,221,20,True,True,,buy,False
+894,MKT,2024-05-14,0,0,False,False,no prices,buy,False
+599,GDM,2024-05-14,150,20,True,True,,buy,False
+982,NHE,2024-05-14,221,20,True,True,,buy,False
+1216,RTH,2024-05-14,221,20,True,True,,sell,False
+579,FPR,2024-05-15,221,20,True,True,,buy,False
+1328,SSM,2024-05-15,221,20,True,True,,buy,True
+1382,TCF,2024-05-15,221,20,True,True,,buy,False
+1108,PPS,2024-05-15,221,20,True,True,,buy,False
+841,LSF,2024-05-15,221,20,True,True,,buy,True
+630,GOR,2024-05-17,0,0,False,False,no prices,buy,False
+340,CBA,2024-05-17,221,20,True,True,,sell,True
+1296,SIQ,2024-05-20,221,20,True,True,,buy,True
+18,ABB,2024-05-20,221,20,True,True,,sell,False
+463,DDR,2024-05-20,221,20,True,True,,buy,True
+637,GPT,2024-05-21,221,20,True,True,,buy,True
+1287,SHL,2024-05-22,221,20,True,True,,buy,True
+124,APE,2024-05-22,221,20,True,True,,buy,True
+945,NAB,2024-05-22,221,20,True,True,,buy,True
+1349,SUL,2024-05-23,221,20,True,True,,buy,True
+1549,WTC,2024-05-23,221,20,True,True,,sell,True
+78,ALQ,2024-05-23,221,20,True,True,,buy,True
+905,MP1,2024-05-23,221,20,True,True,,sell,True
+263,BOE,2024-05-24,221,20,True,True,,sell,False
+1297,SIQ,2024-05-29,221,20,True,True,,buy,True
+464,DDR,2024-05-29,221,20,True,True,,buy,True
+1093,PNI,2024-05-29,221,20,True,True,,sell,True
+823,LLC,2024-05-30,221,20,True,True,,buy,False
+883,MFG,2024-05-30,0,0,False,False,short price history before the event,buy,False
+261,BOE,2024-05-30,221,20,True,True,,buy,False
+125,APE,2024-05-30,221,20,True,True,,buy,True
+165,AUB,2024-05-31,221,20,True,True,,buy,True
+1001,NST,2024-05-31,221,20,True,True,,sell,True
+1194,RHY,2024-06-03,221,20,True,True,,buy,False
+1454,TYP,2024-06-03,0,0,False,False,no prices,buy,False
+775,JIN,2024-06-03,221,20,True,True,,buy,False
+785,KAR,2024-06-03,221,20,True,True,,buy,False
+444,CYC,2024-06-03,221,20,True,True,,buy,False
+991,NKL,2024-06-04,0,0,False,False,no prices,buy,False
+1483,VLS,2024-06-04,221,20,True,True,,sell,False
+171,AUN,2024-06-05,0,0,False,False,no prices,buy,False
+993,NMT,2024-06-05,221,20,True,True,,buy,False
+665,HCH,2024-06-06,221,20,True,True,,buy,False
+1550,WTC,2024-06-06,221,20,True,True,,sell,True
+884,MFG,2024-06-07,0,0,False,False,short price history before the event,sell,False
+1010,NUF,2024-06-11,221,20,True,True,,buy,False
+969,NEU,2024-06-11,221,20,True,True,,buy,True
+824,LLC,2024-06-11,221,20,True,True,,buy,False
+786,KAR,2024-06-11,221,20,True,True,,buy,False
+1175,REA,2024-06-13,221,20,True,True,,sell,True
+212,BDX,2024-06-14,221,20,True,True,,buy,False
+1195,RHY,2024-06-14,221,20,True,True,,buy,False
+201,BB1,2024-06-14,19,20,True,False,short price history before the event,buy,False
+1455,TYP,2024-06-14,0,0,False,False,no prices,buy,False
+874,MEI,2024-06-14,221,20,True,True,,buy,False
+531,EME,2024-06-17,221,20,True,True,,buy,False
+152,ARU,2024-06-17,221,20,True,True,,buy,False
+532,EMH,2024-06-17,0,20,True,False,short price history before the event,buy,False
+1171,RDS,2024-06-17,221,20,True,True,,buy,False
+54,AIM,2024-06-17,221,20,True,True,,buy,False
+605,GLN,2024-06-17,221,20,True,True,,buy,False
+522,EE1,2024-06-18,221,20,True,True,,buy,False
+329,CAT,2024-06-18,221,20,True,True,,sell,False
+1551,WTC,2024-06-20,221,20,True,True,,sell,True
+1512,WCN,2024-06-20,221,20,True,True,,buy,False
+1322,SPR,2024-06-20,0,0,False,False,no prices,sell,False
+210,BCK,2024-06-21,221,20,True,True,,buy,False
+830,LM8,2024-06-21,221,20,True,True,,buy,False
+207,BCI,2024-06-21,221,20,True,True,,buy,False
+318,C79,2024-06-21,221,20,True,True,,sell,False
+1242,SCN,2024-06-21,221,20,True,True,,buy,False
+1566,XRO,2024-06-21,221,20,True,True,,buy,True
+1176,REA,2024-06-24,221,20,True,True,,sell,True
+313,BYE,2024-06-24,0,0,False,False,no prices,buy,False
+1065,PCL,2024-06-24,221,20,True,True,,sell,False
+434,CUP,2024-06-24,221,20,True,True,,buy,False
+654,GTN,2024-06-25,221,20,True,True,,buy,False
+1424,TNC,2024-06-26,221,20,True,True,,buy,False
+1444,TRM,2024-06-26,221,20,True,True,,buy,False
+787,KAR,2024-06-26,221,20,True,True,,buy,False
+1409,TLC,2024-06-27,221,20,True,True,,buy,True
+1245,SDF,2024-06-27,221,20,True,True,,sell,True
+666,HCH,2024-06-28,221,20,True,True,,buy,False
+79,ALQ,2024-06-28,221,20,True,True,,buy,True
+1479,VEE,2024-06-28,221,20,True,True,,buy,False
+250,BMG,2024-06-28,0,0,False,False,no prices,buy,False
+290,BTN,2024-06-28,221,20,True,True,,buy,False
+1552,WTC,2024-06-28,221,20,True,True,,sell,True
+896,MNB,2024-07-02,221,20,True,True,,sell,False
+1485,VML,2024-07-02,221,20,True,True,,buy,False
+51,AHK,2024-07-03,221,20,True,True,,buy,False
+946,NAB,2024-07-03,221,20,True,True,,buy,True
+581,FPR,2024-07-04,221,20,True,True,,sell,False
+683,HPR,2024-07-04,221,20,True,True,,buy,False
+1130,PVT,2024-07-05,221,20,True,True,,buy,False
+76,ALM,2024-07-05,221,20,True,True,,buy,False
+1348,SUH,2024-07-08,221,20,True,True,,buy,False
+793,KGL,2024-07-09,221,20,True,True,,buy,False
+563,FEX,2024-07-10,221,20,True,True,,sell,False
+562,FEX,2024-07-10,221,20,True,True,,buy,False
+314,BYE,2024-07-11,0,0,False,False,no prices,buy,False
+701,I88,2024-07-11,92,20,True,False,short price history before the event,buy,False
+622,GMN,2024-07-12,221,20,True,True,,buy,False
+867,MAY,2024-07-12,221,20,True,True,,buy,False
+1306,SLM,2024-07-12,0,0,False,False,short price history before the event,buy,False
+606,GLN,2024-07-15,221,20,True,True,,buy,False
+650,GRV,2024-07-15,221,20,True,True,,buy,False
+845,LTR,2024-07-16,221,20,True,True,,buy,True
+200,BAS,2024-07-17,221,20,True,True,,buy,False
+922,MRR,2024-07-17,0,0,False,False,no prices,buy,False
+346,CCP,2024-08-12,221,20,True,True,,buy,False
+718,IFT,2024-08-13,221,20,True,True,,buy,True
+1023,NWL,2024-08-14,221,20,True,True,,buy,True
+182,AZJ,2024-08-14,221,20,True,True,,buy,True
+1027,NWL,2024-08-15,221,20,True,True,,sell,True
+411,CPU,2024-08-16,221,20,True,True,,buy,True
+970,NEU,2024-08-16,221,20,True,True,,buy,True
+1011,NUF,2024-08-16,221,20,True,True,,buy,False
+947,NAB,2024-08-19,221,20,True,True,,buy,True
+326,CAR,2024-08-19,221,20,True,True,,buy,True
+271,BPT,2024-08-20,221,20,True,True,,buy,True
+117,AOV,2024-08-20,221,20,True,True,,sell,False
+402,COH,2024-08-20,221,20,True,True,,buy,True
+1259,SEK,2024-08-21,221,20,True,True,,sell,True
+1267,SGM,2024-08-22,221,20,True,True,,buy,True
+716,IFL,2024-08-23,0,0,False,False,no prices,buy,False
+194,BAP,2024-08-26,221,20,True,True,,buy,False
+765,JBH,2024-08-26,221,20,True,True,,sell,True
+633,GOR,2024-08-28,0,0,False,False,no prices,sell,False
+778,JLG,2024-08-28,0,0,False,False,no prices,buy,False
+1148,QAN,2024-09-02,221,20,True,True,,buy,True
+576,FMG,2024-09-03,221,20,True,True,,sell,True
+891,MIN,2024-09-03,221,20,True,True,,buy,True
+1024,NWL,2024-09-03,221,20,True,True,,buy,True
+797,KLS,2024-09-03,221,20,True,True,,buy,False
+423,CSL,2024-09-03,221,20,True,True,,sell,True
+1191,RHC,2024-09-04,221,20,True,True,,buy,True
+382,CKF,2024-09-04,221,20,True,True,,buy,False
+1228,S32,2024-09-05,221,20,True,True,,buy,True
+484,DRR,2024-09-05,221,20,True,True,,buy,True
+1553,WTC,2024-09-05,221,20,True,True,,sell,True
+1372,TAH,2024-09-06,221,20,True,True,,buy,True
+1261,SFR,2024-09-06,221,20,True,True,,buy,True
+1354,SUL,2024-09-09,221,20,True,True,,sell,True
+1350,SUL,2024-09-09,221,20,True,True,,buy,True
+1050,ORA,2024-09-10,221,20,True,True,,buy,True
+229,BGA,2024-09-10,221,20,True,True,,sell,True
+986,NHF,2024-09-10,221,20,True,True,,sell,True
+126,APE,2024-09-11,221,20,True,True,,buy,True
+1478,VEA,2024-09-12,221,20,True,True,,sell,True
+406,COH,2024-09-12,221,20,True,True,,sell,True
+737,INA,2024-09-12,221,20,True,True,,buy,False
+948,NAB,2024-09-12,221,20,True,True,,buy,True
+1244,SDF,2024-09-12,221,20,True,True,,buy,True
+638,GPT,2024-09-12,221,20,True,True,,buy,True
+1140,PXA,2024-09-12,221,20,True,True,,sell,False
+1554,WTC,2024-09-19,221,20,True,True,,sell,True
+89,ALX,2024-09-19,221,20,True,True,,buy,True
+304,BXB,2024-09-20,221,20,True,True,,buy,True
+617,GMG,2024-09-20,221,20,True,True,,sell,True
+1149,QAN,2024-09-20,221,20,True,True,,buy,True
+276,BRG,2024-09-20,221,20,True,True,,sell,True
+106,ANN,2024-09-20,221,20,True,True,,buy,True
+1373,TAH,2024-09-23,221,20,True,True,,buy,True
+738,INA,2024-09-25,221,20,True,True,,buy,False
+1316,SOL,2024-09-27,221,20,True,True,,buy,True
+558,FBU,2024-09-27,221,20,True,True,,buy,True
+639,GPT,2024-09-27,221,20,True,True,,buy,True
+1250,SDR,2024-09-30,221,20,True,True,,sell,False
+1103,PNV,2024-09-30,221,20,True,True,,sell,False
+618,GMG,2024-10-01,221,20,True,True,,sell,True
+903,MP1,2024-10-01,221,20,True,True,,buy,True
+1555,WTC,2024-10-02,221,20,True,True,,sell,True
+1150,QAN,2024-10-04,221,20,True,True,,buy,True
+1270,SGM,2024-10-08,221,20,True,True,,sell,True
+1556,WTC,2024-10-10,221,20,True,True,,sell,True
+1031,NXT,2024-10-10,221,20,True,True,,sell,True
+1028,NWL,2024-10-11,221,20,True,True,,sell,True
+1199,RIO,2024-10-14,221,20,True,True,,buy,True
+183,AZJ,2024-10-15,221,20,True,True,,buy,True
+1417,TLS,2024-10-17,221,20,True,True,,buy,True
+267,BOQ,2024-10-17,221,20,True,True,,buy,True
+195,BAP,2024-10-18,221,20,True,True,,buy,False
+65,ALD,2024-10-21,221,20,True,True,,buy,True
+1273,SGP,2024-10-22,221,20,True,True,,buy,True
+184,AZJ,2024-10-24,221,20,True,True,,buy,True
+1462,VCX,2024-10-25,221,20,True,True,,buy,True
+312,BXB,2024-10-25,221,20,True,True,,sell,True
+1469,VEA,2024-10-31,221,20,True,True,,buy,True
+235,BHP,2024-11-01,221,20,True,True,,buy,True
+1251,SDR,2024-11-01,221,20,True,True,,sell,False
+363,CGF,2024-11-01,221,20,True,True,,buy,True
+505,DXS,2024-11-01,221,20,True,True,,buy,True
+429,CTD,2024-11-04,221,20,True,True,,buy,False
+690,HUB,2024-11-04,221,20,True,True,,sell,True
+915,MQG,2024-11-04,221,20,True,True,,buy,True
+1351,SUL,2024-11-04,221,20,True,True,,buy,True
+107,ANN,2024-11-05,221,20,True,True,,buy,True
+1537,WOW,2024-11-05,221,20,True,True,,buy,True
+489,DTL,2024-11-06,221,20,True,True,,buy,True
+168,AUB,2024-11-06,221,20,True,True,,sell,True
+119,APA,2024-11-07,221,20,True,True,,buy,True
+962,NEC,2024-11-08,221,20,True,True,,buy,False
+166,AUB,2024-11-08,221,20,True,True,,buy,True
+1177,REA,2024-11-11,221,20,True,True,,sell,True
+766,JBH,2024-11-11,221,20,True,True,,sell,True
+749,IPL,2024-11-12,0,0,False,False,no prices,buy,False
+218,BEN,2024-11-14,221,20,True,True,,sell,True
+120,APA,2024-11-18,221,20,True,True,,buy,True
+1274,SGP,2024-11-18,221,20,True,True,,buy,True
+236,BHP,2024-11-18,221,20,True,True,,buy,True
+825,LLC,2024-11-18,221,20,True,True,,buy,False
+987,NHF,2024-11-18,221,20,True,True,,sell,True
+1470,VEA,2024-11-18,221,20,True,True,,buy,True
+631,GOR,2024-11-19,0,0,False,False,no prices,buy,False
+517,EDV,2024-11-19,221,20,True,True,,buy,True
+1427,TNE,2024-11-19,221,20,True,True,,buy,True
+185,AZJ,2024-11-19,221,20,True,True,,buy,True
+898,MND,2024-11-20,221,20,True,True,,buy,True
+305,BXB,2024-11-20,221,20,True,True,,buy,True
+80,ALQ,2024-11-20,221,20,True,True,,buy,True
+820,LIC,2024-11-21,221,20,True,True,,buy,False
+1029,NWL,2024-11-21,221,20,True,True,,sell,True
+949,NAB,2024-11-22,221,20,True,True,,buy,True
+1240,SCG,2024-12-23,221,20,True,True,,sell,True
+697,HVN,2024-12-23,221,20,True,True,,sell,True
+145,ARF,2024-12-24,221,20,True,True,,buy,False
+723,ILU,2024-12-27,221,20,True,True,,buy,True
+1507,WBC,2024-12-31,221,20,True,True,,buy,True
+534,EMR,2025-01-09,221,20,True,True,,buy,True
+524,ELD,2025-01-10,221,20,True,True,,buy,False
+269,BOT,2025-01-15,221,20,True,True,,sell,False
+1487,VN8,2025-01-15,0,0,False,False,no prices,sell,False
+1226,S2R,2025-01-15,221,20,True,True,,buy,False
+928,MSB,2025-01-16,221,20,True,True,,buy,True
+1062,PAT,2025-01-17,221,20,True,True,,buy,False
+113,ANZ,2025-01-20,221,20,True,True,,sell,True
+448,CYL,2025-01-21,221,20,True,True,,sell,False
+837,LRS,2025-01-21,0,0,False,False,no prices,sell,False
+1396,TG1,2025-01-24,221,20,True,True,,buy,False
+1078,PLY,2025-01-30,221,20,True,True,,buy,False
+244,BKI,2025-01-31,221,20,True,True,,buy,False
+995,NPM,2025-01-31,221,20,True,True,,buy,False
+677,HM1,2025-02-03,221,20,True,True,,buy,False
+1157,QGL,2025-02-03,221,20,True,True,,buy,False
+580,FPR,2025-02-03,221,20,True,True,,buy,False
+629,GNM,2025-02-04,221,20,True,True,,buy,False
+1445,TRM,2025-02-04,221,20,True,True,,buy,False
+1480,VHM,2025-02-05,221,20,True,True,,buy,False
+1227,S2R,2025-02-05,221,20,True,True,,buy,False
+114,ANZ,2025-02-05,221,20,True,True,,sell,True
+1079,PLY,2025-02-07,221,20,True,True,,buy,False
+296,BUS,2025-02-07,221,20,True,True,,buy,False
+1212,RNV,2025-02-07,19,20,True,False,short price history before the event,buy,False
+443,CY5,2025-02-10,0,0,False,False,short price history before the event,buy,False
+410,CPO,2025-02-10,221,20,True,True,,buy,False
+1425,TNC,2025-02-10,221,20,True,True,,buy,False
+1048,OMX,2025-02-10,221,20,True,True,,buy,False
+138,AQZ,2025-02-13,221,20,True,True,,buy,False
+1229,S32,2025-02-14,221,20,True,True,,buy,True
+115,AOV,2025-02-14,221,20,True,True,,buy,False
+1178,REA,2025-02-14,221,20,True,True,,sell,True
+525,ELD,2025-02-14,221,20,True,True,,buy,False
+478,DOW,2025-02-14,221,20,True,True,,buy,True
+1082,PME,2025-02-14,221,20,True,True,,buy,True
+160,ASX,2025-02-14,221,20,True,True,,buy,True
+577,FPH,2025-02-17,221,20,True,True,,buy,True
+101,AMP,2025-02-17,221,20,True,True,,buy,True
+624,GNC,2025-02-17,221,20,True,True,,buy,False
+237,BHP,2025-02-18,221,20,True,True,,buy,True
+277,BRG,2025-02-18,221,20,True,True,,sell,True
+640,GPT,2025-02-18,221,20,True,True,,buy,True
+642,GQG,2025-02-18,221,20,True,True,,buy,False
+213,BEN,2025-02-19,221,20,True,True,,buy,True
+725,ILU,2025-02-20,221,20,True,True,,sell,True
+1338,STO,2025-02-20,221,20,True,True,,buy,True
+1428,TNE,2025-02-21,221,20,True,True,,buy,True
+672,HLI,2025-03-04,221,20,True,True,,sell,False
+1110,PPT,2025-03-05,221,20,True,True,,buy,True
+997,NSR,2025-03-05,0,0,False,False,no prices,buy,False
+90,ALX,2025-03-05,221,20,True,True,,buy,True
+1420,TLX,2025-03-05,221,20,True,True,,buy,True
+1248,SDR,2025-03-05,221,20,True,True,,buy,False
+1418,TLS,2025-03-06,221,20,True,True,,buy,True
+121,APA,2025-03-06,221,20,True,True,,buy,True
+1471,VEA,2025-03-06,221,20,True,True,,buy,True
+1355,SUN,2025-03-06,221,20,True,True,,buy,True
+196,BAP,2025-03-06,221,20,True,True,,buy,False
+756,IRE,2025-03-07,221,20,True,True,,buy,False
+1018,NWH,2025-03-07,221,20,True,True,,buy,True
+688,HUB,2025-03-07,221,20,True,True,,buy,True
+1275,SGP,2025-03-07,221,20,True,True,,buy,True
+1339,STO,2025-03-10,221,20,True,True,,buy,True
+167,AUB,2025-03-11,221,20,True,True,,buy,True
+625,GNC,2025-03-12,221,20,True,True,,buy,False
+214,BEN,2025-03-12,221,20,True,True,,buy,True
+1083,PME,2025-03-12,221,20,True,True,,buy,True
+1517,WGX,2025-03-12,221,20,True,True,,buy,True
+142,ARB,2025-03-12,221,20,True,True,,buy,True
+571,FLT,2025-03-13,221,20,True,True,,buy,True
+1111,PPT,2025-03-13,221,20,True,True,,buy,True
+1012,NUF,2025-03-13,221,20,True,True,,buy,False
+744,ING,2025-03-14,221,20,True,True,,buy,False
+673,HLI,2025-03-14,221,20,True,True,,sell,False
+1255,SEK,2025-03-14,221,20,True,True,,buy,True
+367,CHC,2025-03-14,221,20,True,True,,buy,True
+1410,TLC,2025-03-17,221,20,True,True,,buy,True
+1352,SUL,2025-03-17,221,20,True,True,,buy,True
+420,CSL,2025-03-17,221,20,True,True,,buy,True
+1298,SIQ,2025-03-19,221,20,True,True,,buy,True
+1206,RMS,2025-03-19,221,20,True,True,,buy,True
+980,NHC,2025-03-20,221,20,True,True,,buy,True
+1317,SOL,2025-03-21,221,20,True,True,,buy,True
+641,GPT,2025-03-24,221,20,True,True,,buy,True
+1472,VEA,2025-03-24,221,20,True,True,,buy,True
+238,BHP,2025-03-25,221,20,True,True,,buy,True
+1288,SHL,2025-03-25,221,20,True,True,,buy,True
+643,GQG,2025-03-28,221,20,True,True,,buy,False
+1529,WJL,2025-03-31,101,20,True,False,short price history before the event,buy,False
+146,ARF,2025-04-02,221,20,True,True,,buy,False
+387,CLW,2025-04-07,221,20,True,True,,buy,True
+1200,RIO,2025-04-07,221,20,True,True,,buy,True
+127,APE,2025-04-07,221,20,True,True,,buy,True
+239,BHP,2025-04-07,221,20,True,True,,buy,True
+394,CNU,2025-04-07,221,20,True,True,,buy,True
+416,CQR,2025-04-07,221,20,True,True,,buy,True
+1289,SHL,2025-04-08,221,20,True,True,,buy,True
+368,CHC,2025-04-08,221,20,True,True,,buy,True
+1374,TAH,2025-04-08,221,20,True,True,,buy,True
+731,IMD,2025-04-08,221,20,True,True,,buy,True
+364,CGF,2025-04-09,221,20,True,True,,buy,True
+1051,ORA,2025-04-10,221,20,True,True,,buy,True
+644,GQG,2025-04-11,221,20,True,True,,buy,False
+1473,VEA,2025-04-15,221,20,True,True,,buy,True
+971,NEU,2025-04-16,221,20,True,True,,buy,True
+1112,PPT,2025-04-17,221,20,True,True,,buy,True
+485,DRR,2025-04-22,221,20,True,True,,buy,True
+1464,VCX,2025-04-23,221,20,True,True,,sell,True
+798,KLS,2025-04-28,221,20,True,True,,buy,False
+1185,REH,2025-04-28,221,20,True,True,,buy,True
+176,AX1,2025-04-28,221,20,True,True,,sell,False
+1095,PNR,2025-04-28,221,20,True,True,,buy,False
+306,BXB,2025-04-29,221,20,True,True,,buy,True
+719,IGO,2025-05-02,221,20,True,True,,buy,True
+1525,WHC,2025-05-02,221,20,True,True,,buy,True
+1271,SGM,2025-05-02,221,20,True,True,,sell,True
+102,AMP,2025-05-02,221,20,True,True,,buy,True
+859,LYC,2025-05-05,221,20,True,True,,sell,True
+1538,WOW,2025-05-05,221,20,True,True,,buy,True
+757,IRE,2025-05-06,221,20,True,True,,buy,False
+1002,NST,2025-05-06,221,20,True,True,,sell,True
+724,ILU,2025-05-07,221,20,True,True,,buy,True
+1313,SNL,2025-05-12,221,20,True,True,,sell,False
+1153,QBE,2025-05-12,221,20,True,True,,buy,True
+475,DNL,2025-05-13,221,20,True,True,,buy,True
+1571,ZIP,2025-05-13,221,20,True,True,,buy,True
+849,LTR,2025-05-15,221,20,True,True,,sell,True
+758,IRE,2025-05-16,221,20,True,True,,buy,False
+1052,ORA,2025-05-19,221,20,True,True,,buy,True
+112,ANZ,2025-05-19,221,20,True,True,,buy,True
+143,ARB,2025-05-21,221,20,True,True,,buy,True
+338,CBA,2025-05-21,221,20,True,True,,buy,True
+70,ALL,2025-05-22,221,20,True,True,,buy,True
+1230,S32,2025-05-22,221,20,True,True,,buy,True
+465,DDR,2025-05-22,221,20,True,True,,buy,True
+1013,NUF,2025-05-23,221,20,True,True,,buy,False
+1003,NST,2025-05-23,221,20,True,True,,sell,True
+347,CCP,2025-05-27,221,20,True,True,,buy,False
+1533,WOR,2025-05-28,221,20,True,True,,buy,True
+526,ELD,2025-05-29,221,20,True,True,,buy,False
+1295,SIG,2025-05-29,221,20,True,True,,sell,True
+628,GNC,2025-05-30,221,20,True,True,,sell,False
+510,EBO,2025-05-30,221,20,True,True,,buy,True
+299,BVS,2025-06-02,221,20,True,True,,sell,True
+963,NEC,2025-06-05,221,20,True,True,,buy,False
+527,ELD,2025-06-06,221,20,True,True,,buy,False
+1032,NXT,2025-06-10,221,20,True,True,,sell,True
+1292,SHV,2025-06-11,221,20,True,True,,buy,False
+1179,REA,2025-06-12,221,20,True,True,,sell,True
+466,DDR,2025-06-16,221,20,True,True,,buy,True
+594,GDG,2025-06-17,221,20,True,True,,sell,False
+713,IEL,2025-06-18,221,20,True,True,,buy,False
+1094,PNI,2025-06-19,221,20,True,True,,sell,True
+879,MFF,2025-06-20,221,20,True,True,,buy,True
+863,MAD,2025-06-20,221,20,True,True,,buy,False
+1386,TCL,2025-06-24,221,20,True,True,,buy,True
+1201,RIO,2025-06-24,221,20,True,True,,buy,True
+32,AEL,2025-06-30,221,20,True,True,,buy,False
+1518,WGX,2025-07-01,221,20,True,True,,buy,True
+330,CAT,2025-07-10,221,20,True,True,,sell,False
+72,ALL,2025-07-11,221,20,True,True,,sell,True
+535,EMR,2025-07-15,221,20,True,True,,sell,True
+691,HUB,2025-08-22,221,20,True,True,,sell,True
+702,IAG,2025-08-22,221,20,True,True,,buy,True
+767,JBH,2025-08-22,221,20,True,True,,sell,True
+1004,NST,2025-08-22,221,20,True,True,,sell,True
+1461,VAU,2025-08-25,0,0,False,False,short price history before the event,buy,False
+1089,PNI,2025-08-25,221,20,True,True,,buy,True
+307,BXB,2025-08-25,221,20,True,True,,buy,True
+635,GOZ,2025-08-25,221,20,True,True,,buy,True
+215,BEN,2025-08-26,221,20,True,True,,buy,True
+1055,ORG,2025-08-26,221,20,True,True,,buy,True
+81,ALQ,2025-08-26,221,20,True,True,,buy,True
+282,BSL,2025-08-26,221,20,True,True,,buy,True
+285,BSL,2025-08-27,221,20,True,True,,sell,True
+403,COH,2025-08-27,221,20,True,True,,buy,True
+1452,TWE,2025-08-27,221,20,True,True,,buy,True
+549,EVT,2025-08-28,221,20,True,True,,buy,True
+645,GQG,2025-08-29,221,20,True,True,,buy,False
+1164,QUB,2025-08-29,0,0,False,False,no prices,buy,False
+441,CWY,2025-08-29,221,20,True,True,,sell,True
+474,DMP,2025-08-29,221,20,True,True,,buy,True
+1182,REG,2025-08-29,221,20,True,True,,buy,True
+1280,SGP,2025-08-29,221,20,True,True,,sell,True
+506,DXS,2025-08-29,221,20,True,True,,buy,True
+908,MPL,2025-09-01,221,20,True,True,,buy,True
+1234,S32,2025-09-01,221,20,True,True,,sell,True
+698,HVN,2025-09-01,221,20,True,True,,sell,True
+341,CBA,2025-09-01,221,20,True,True,,sell,True
+407,COH,2025-09-02,221,20,True,True,,sell,True
+1188,RGN,2025-09-03,221,20,True,True,,sell,True
+1557,WTC,2025-09-04,221,20,True,True,,sell,True
+1115,PRU,2025-09-05,221,20,True,True,,sell,True
+216,BEN,2025-09-05,221,20,True,True,,buy,True
+1353,SUL,2025-09-05,221,20,True,True,,buy,True
+1141,PXA,2025-09-05,221,20,True,True,,sell,False
+646,GQG,2025-09-08,221,20,True,True,,buy,False
+973,NEU,2025-09-08,221,20,True,True,,sell,True
+308,BXB,2025-09-09,221,20,True,True,,buy,True
+197,BAP,2025-09-09,221,20,True,True,,buy,False
+572,FLT,2025-09-10,221,20,True,True,,buy,True
+929,MSB,2025-09-11,221,20,True,True,,buy,True
+1098,PNR,2025-09-11,221,20,True,True,,sell,False
+1231,S32,2025-09-12,221,20,True,True,,buy,True
+1202,RIO,2025-09-12,221,20,True,True,,buy,True
+1090,PNI,2025-09-12,221,20,True,True,,buy,True
+699,HVN,2025-09-15,221,20,True,True,,sell,True
+1246,SDF,2025-09-15,221,20,True,True,,sell,True
+479,DOW,2025-09-15,221,20,True,True,,buy,True
+647,GQG,2025-09-16,221,20,True,True,,buy,False
+1180,REA,2025-09-18,221,20,True,True,,sell,True
+1558,WTC,2025-09-18,221,20,True,True,,sell,True
+71,ALL,2025-09-19,221,20,True,True,,buy,True
+714,IEL,2025-09-19,221,20,True,True,,buy,False
+511,EBO,2025-09-22,221,20,True,True,,buy,True
+788,KAR,2025-09-22,221,20,True,True,,buy,False
+981,NHC,2025-09-23,221,20,True,True,,buy,True
+648,GQG,2025-09-24,221,20,True,True,,buy,False
+108,ANN,2025-09-24,221,20,True,True,,buy,True
+700,HVN,2025-09-25,221,20,True,True,,sell,True
+91,ALX,2025-09-25,221,20,True,True,,buy,True
+13,A2M,2025-09-26,221,20,True,True,,buy,True
+1252,SDR,2025-09-26,221,20,True,True,,sell,False
+998,NST,2025-09-26,221,20,True,True,,buy,True
+1290,SHL,2025-09-26,221,20,True,True,,buy,True
+1340,STO,2025-09-26,221,20,True,True,,buy,True
+1116,PRU,2025-09-26,221,20,True,True,,sell,True
+486,DRR,2025-09-30,221,20,True,True,,buy,True
+1356,SUN,2025-10-01,221,20,True,True,,buy,True
+1053,ORA,2025-10-06,221,20,True,True,,buy,True
+512,EBO,2025-10-07,221,20,True,True,,buy,True
+1019,NWH,2025-10-08,221,20,True,True,,sell,True
+595,GDG,2025-10-08,221,20,True,True,,sell,False
+1117,PRU,2025-10-09,221,20,True,True,,sell,True
+1559,WTC,2025-10-09,221,20,True,True,,sell,True
+1291,SHL,2025-10-16,221,20,True,True,,buy,True
+1276,SGP,2025-10-16,221,20,True,True,,buy,True
+619,GMG,2025-10-16,221,20,True,True,,sell,True
+1020,NWH,2025-10-17,221,20,True,True,,sell,True
+1453,TWE,2025-10-17,221,20,True,True,,buy,True
+1488,VNT,2025-10-21,221,20,True,True,,sell,True
+692,HUB,2025-10-22,221,20,True,True,,sell,True
+1447,TUA,2025-10-23,221,20,True,True,,buy,False
+128,APE,2025-10-24,221,20,True,True,,buy,True
+309,BXB,2025-10-24,221,20,True,True,,buy,True
+198,BAP,2025-10-27,221,20,True,True,,buy,False
+596,GDG,2025-10-27,221,20,True,True,,sell,False
+1474,VEA,2025-10-31,221,20,True,True,,buy,True
+676,HLS,2025-10-31,221,20,True,True,,buy,False
+776,JIN,2025-11-03,221,20,True,True,,buy,False
+507,DXS,2025-11-03,221,20,True,True,,buy,True
+487,DRR,2025-11-03,221,20,True,True,,buy,True
+1160,QOR,2025-11-04,0,0,False,False,no prices,sell,False
+513,EBO,2025-11-10,221,20,True,True,,buy,True
+467,DDR,2025-11-10,221,20,True,True,,buy,True
+1293,SIG,2025-11-10,221,20,True,True,,buy,True
+1099,PNR,2025-11-11,221,20,True,True,,sell,False
+850,LTR,2025-11-12,221,20,True,True,,sell,True
+483,DRO,2025-11-12,221,20,True,True,,sell,False
+1572,ZIP,2025-12-01,221,20,True,True,,buy,True
+935,MTS,2025-12-02,221,20,True,True,,buy,True
+449,CYL,2025-12-02,221,20,True,True,,sell,False
+771,JHX,2025-12-02,221,20,True,True,,buy,True
+509,DYL,2025-12-03,221,20,True,True,,buy,False
+1084,PME,2025-12-29,221,20,True,True,,buy,True
+262,BOE,2025-12-29,221,20,True,True,,buy,False
+777,JIN,2025-12-29,221,20,True,True,,buy,False
+706,IDX,2025-12-31,221,20,True,True,,buy,False
+186,AZJ,2025-12-31,221,20,True,True,,buy,True
+378,CIA,2026-02-09,221,20,True,True,,sell,False
+450,CYL,2026-02-10,221,20,True,True,,sell,False
+116,AOV,2026-02-11,221,20,True,True,,buy,False
+1172,REA,2026-02-11,221,20,True,True,,buy,True
+772,JHX,2026-02-12,221,20,True,True,,sell,True
+1085,PME,2026-02-13,221,20,True,True,,buy,True
+612,GMG,2026-02-24,221,20,True,True,,buy,True
+155,ASB,2026-02-24,221,20,True,True,,buy,True
+1102,PNV,2026-02-24,221,20,True,True,,buy,False
+187,AZJ,2026-02-24,221,20,True,True,,buy,True
+1113,PRN,2026-02-24,221,20,True,True,,buy,True
+1086,PME,2026-02-24,221,20,True,True,,buy,True
+951,NAB,2026-02-24,221,20,True,True,,sell,True
+626,GNC,2026-02-25,221,20,True,True,,buy,False
+1429,TNE,2026-02-25,221,20,True,True,,buy,True
+1239,SCG,2026-02-25,221,20,True,True,,buy,True
+1329,SSM,2026-02-26,221,20,True,True,,buy,True
+16,A2M,2026-02-26,221,20,True,True,,sell,True
+543,EVN,2026-02-27,221,20,True,True,,sell,True
+1021,NWH,2026-02-27,221,20,True,True,,sell,True
+468,DDR,2026-02-27,221,20,True,True,,buy,True
+807,L1G,2026-02-27,71,20,True,False,short price history before the event,buy,True
+2,360,2026-04-01,221,20,True,True,,sell,True
+1489,VNT,2026-04-01,221,20,True,True,,sell,True
+1543,WTC,2026-04-02,221,20,True,True,,buy,True
+1530,WLE,2026-04-02,221,20,True,True,,sell,True
+1268,SGM,2026-04-08,221,20,True,True,,buy,True
+759,IRE,2026-08-20,221,20,True,True,,buy,False
+769,JDO,2026-08-20,221,20,True,True,,buy,False
+404,COH,2026-08-20,221,20,True,True,,buy,True
+1436,TPW,2026-08-21,221,20,True,True,,buy,False
+773,JHX,2026-08-21,221,20,True,True,,sell,True
+575,FMG,2026-08-21,221,20,True,True,,buy,True
+480,DOW,2026-08-21,221,20,True,True,,buy,True
+241,BHP,2026-08-21,221,20,True,True,,sell,True
+1526,WHC,2026-08-21,221,20,True,True,,buy,True
+14,A2M,2026-08-21,221,20,True,True,,buy,True
+746,IPH,2026-08-21,221,20,True,True,,buy,False
+344,CCL,2026-08-21,221,20,True,True,,buy,False
+613,GMG,2026-08-21,221,20,True,True,,buy,True
+82,ALQ,2026-08-21,221,20,True,True,,buy,True
+508,DXS,2026-08-21,221,20,True,True,,buy,True
+1387,TCL,2026-08-24,221,20,True,True,,buy,True
+909,MPL,2026-08-24,221,20,True,True,,buy,True
+1463,VCX,2026-08-24,221,20,True,True,,buy,True
+1301,SKG,2026-08-24,221,20,True,True,,buy,False
+1134,PWH,2026-08-24,221,20,True,True,,buy,False
+66,ALD,2026-08-25,221,20,True,True,,buy,True
+1277,SGP,2026-08-26,221,20,True,True,,buy,True
+348,CCP,2026-08-26,221,20,True,True,,buy,False
+491,DTL,2026-08-26,221,20,True,True,,sell,True
+310,BXB,2026-08-27,221,20,True,True,,buy,True
+789,KAR,2026-08-27,221,20,True,True,,buy,False
+899,MND,2026-08-27,221,20,True,True,,buy,True
+1183,REG,2026-08-31,221,20,True,True,,buy,True
+217,BEN,2026-08-31,221,20,True,True,,buy,True
+1232,S32,2026-08-31,221,20,True,True,,buy,True
+1138,PXA,2026-08-31,221,20,True,True,,buy,False
+109,ANN,2026-08-31,221,20,True,True,,buy,True
+1109,PPS,2026-08-31,221,20,True,True,,buy,False
+188,AZJ,2026-09-01,221,20,True,True,,buy,True
+405,COH,2026-09-01,221,20,True,True,,buy,True
+747,IPH,2026-09-01,221,20,True,True,,buy,False
+15,A2M,2026-09-01,221,20,True,True,,buy,True
+1249,SDR,2026-09-01,221,20,True,True,,buy,False
+92,ALX,2026-09-01,221,20,True,True,,buy,True
+1500,WAM,2026-09-01,221,20,True,True,,buy,False
+609,GMD,2026-09-02,221,20,True,True,,sell,True
+1278,SGP,2026-09-03,221,20,True,True,,buy,True
+999,NST,2026-09-04,221,20,True,True,,buy,True
+286,BSL,2026-09-04,221,20,True,True,,sell,True
+369,CHC,2026-09-04,221,20,True,True,,buy,True
+68,ALD,2026-09-04,221,20,True,True,,sell,True
+69,ALK,2026-09-04,221,20,True,True,,sell,True
+490,DTL,2026-09-04,221,20,True,True,,buy,True
+846,LTR,2026-09-04,221,20,True,True,,buy,True
+440,CWY,2026-09-07,221,20,True,True,,buy,True
+826,LLC,2026-09-07,221,20,True,True,,buy,False
+278,BRG,2026-09-08,221,20,True,True,,sell,True
+1139,PXA,2026-09-08,221,20,True,True,,buy,False
+430,CTD,2026-09-08,221,20,True,True,,buy,False
+790,KAR,2026-09-08,221,20,True,True,,buy,False
+964,NEC,2026-09-10,221,20,True,True,,buy,False
+240,BHP,2026-09-11,221,20,True,True,,buy,True
+1114,PRN,2026-09-11,221,20,True,True,,buy,True
+1294,SIG,2026-09-14,221,20,True,True,,buy,True
+760,IRE,2026-09-14,221,20,True,True,,buy,False
+1215,RRL,2026-09-14,221,20,True,True,,sell,True
+696,HVN,2026-09-15,221,20,True,True,,buy,True
+1496,WAF,2026-09-16,221,20,True,True,,sell,True
+1203,RIO,2026-09-17,221,20,True,True,,buy,True
+1264,SGH,2026-09-18,221,20,True,True,,buy,True
+349,CCP,2026-09-21,221,20,True,True,,buy,False
+1207,RMS,2026-09-22,221,20,True,True,,buy,True
+1272,SGM,2026-09-23,221,20,True,True,,sell,True
+965,NEC,2026-09-23,221,20,True,True,,buy,False
+1025,NWL,2026-09-28,221,20,True,True,,buy,True
+1331,SSM,2026-09-29,221,20,True,True,,sell,True
+1091,PNI,2026-09-29,221,20,True,True,,buy,True
+685,HSN,2026-09-29,221,20,True,True,,buy,False
+906,MP1,2026-09-30,221,20,True,True,,sell,True
+904,MP1,2026-10-01,221,20,True,True,,buy,True
+1151,QAN,2026-10-12,221,20,True,True,,buy,True
+279,BRG,2026-10-13,221,20,True,True,,sell,True
+821,LIC,2026-10-13,221,20,True,True,,buy,False
+1411,TLC,2026-10-15,221,20,True,True,,buy,True
+48,AGL,2026-10-16,221,20,True,True,,buy,True
+1279,SGP,2026-10-19,221,20,True,True,,buy,True
+1534,WOR,2026-10-19,221,20,True,True,,buy,True
+1057,ORG,2026-10-20,221,20,True,True,,sell,True
+268,BOQ,2026-10-20,221,20,True,True,,buy,True
+1421,TLX,2026-10-23,221,20,True,True,,buy,True
+1573,ZIP,2026-10-26,221,20,True,True,,buy,True
+1034,OBM,2026-10-26,221,20,True,True,,buy,True
+1388,TCL,2026-10-27,221,20,True,True,,buy,True
+20,ABG,2026-11-02,221,20,True,True,,sell,False
+707,IDX,2026-11-03,221,20,True,True,,buy,False
+1208,RMS,2026-11-04,221,20,True,True,,buy,True
+847,LTR,2026-11-04,221,20,True,True,,buy,True
+492,DTL,2026-11-05,221,20,True,True,,sell,True
+910,MPL,2026-11-20,221,20,True,True,,sell,True
+732,IMD,2026-11-20,221,20,True,True,,buy,True
+103,AMP,2026-11-20,221,20,True,True,,buy,True
+1209,RMS,2026-11-23,221,20,True,True,,buy,True
+1430,TNE,2026-11-23,221,20,True,True,,buy,True
+1067,PDN,2026-11-23,221,20,True,True,,buy,True
+1269,SGM,2026-11-23,221,20,True,True,,buy,True
+83,ALQ,2026-11-24,221,20,True,True,,buy,True
+283,BSL,2026-11-24,221,20,True,True,,buy,True
+147,ARF,2026-11-25,221,19,False,True,,buy,False
+1256,SEK,2026-11-30,221,16,False,True,,buy,True
+1540,WPR,2026-11-30,221,16,False,True,,sell,False
+499,DVP,2026-12-01,221,15,False,True,,buy,False
+857,LYC,2026-12-07,221,11,False,True,,buy,True
+1519,WGX,2026-12-07,221,11,False,True,,sell,True
+67,ALD,2026-12-07,221,11,False,True,,buy,True
+770,JDO,2026-12-08,221,10,False,True,,buy,False
+189,AZJ,2026-12-11,221,7,False,True,,buy,True
+1508,WBC,2026-12-11,221,7,False,True,,buy,True
+1544,WTC,2026-12-11,221,7,False,True,,buy,True
+1435,TOT,2026-12-14,221,5,False,True,,buy,False
+300,BWF,2026-12-14,221,6,False,True,,sell,False
+649,GRE,2026-12-15,221,4,False,True,,buy,False
+161,ATA,2026-12-15,221,4,False,True,,buy,False
+24,AD1,2026-12-15,221,4,False,True,,buy,False
+529,ELV,2026-12-15,221,5,False,True,,sell,False
+162,ATX,2026-12-15,221,5,False,True,,buy,False
+177,AXL,2026-12-15,221,4,False,True,,buy,False
+179,AYA,2026-12-15,221,5,False,True,,buy,False
+383,CKF,2026-12-15,221,5,False,True,,buy,False
+952,NAC,2026-12-15,221,5,False,True,,buy,False
+662,GWR,2026-12-15,221,5,False,True,,buy,False
+500,DXB,2026-12-15,221,5,False,True,,buy,False
+130,APL,2026-12-15,221,4,False,True,,buy,False
+818,LGM,2026-12-15,221,5,False,True,,buy,False
+538,EOL,2026-12-15,221,5,False,True,,buy,False
+1319,SOM,2026-12-15,221,4,False,True,,buy,False
+494,DTR,2026-12-15,221,5,False,True,,buy,False
+1501,WAM,2026-12-15,221,5,False,True,,buy,False
+1059,OSM,2026-12-16,221,3,False,True,,buy,False
+12,A1M,2026-12-16,221,4,False,True,,buy,False
+1398,TGF,2026-12-16,221,4,False,True,,buy,False
+516,EDU,2026-12-16,221,4,False,True,,buy,False
+1520,WGX,2026-12-16,221,4,False,True,,sell,True
+872,MDI,2026-12-16,221,4,False,True,,buy,False
+781,JNS,2026-12-16,221,4,False,True,,buy,False
+1030,NXD,2026-12-16,221,3,False,True,,buy,False
+1492,VSR,2026-12-16,221,3,False,True,,buy,False
+1173,REA,2026-12-17,221,3,False,True,,buy,True
+739,INA,2026-12-17,221,3,False,True,,buy,False
+454,DBI,2026-12-17,221,3,False,True,,buy,True
+23,ACR,2026-12-17,221,3,False,True,,buy,False
+742,INF,2026-12-17,221,2,False,True,,buy,False
+620,GMG,2026-12-17,221,3,False,True,,sell,True
+1036,OCC,2026-12-18,221,2,False,True,,buy,False
+141,AR9,2026-12-18,221,2,False,True,,buy,False
+27,ADD,2026-12-18,221,2,False,True,,buy,False
+469,DDR,2026-12-21,221,1,False,True,,buy,True
+917,MQG,2026-12-21,221,1,False,True,,sell,True
+900,MND,2026-12-21,221,1,False,True,,buy,True
