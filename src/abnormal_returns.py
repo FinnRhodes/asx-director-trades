@@ -67,12 +67,15 @@ for _, e in usable.iterrows():
         "est_days": len(est),
         "zero_return_share": float((est.r == 0).mean()),        # high = thinly traded
         "max_abs_ret_window": float(win.ret.abs().max()),       # >0.5 usually means a data error
+        "max_abs_ret_est": float(est.r.abs().max()),            # same check for the estimation window
     })
 
 params = pd.DataFrame(params)
 ar = pd.concat(ar_rows, ignore_index=True)[["event_id", "rel_day", "date", "ret", "mkt", "ar_mm", "ar_ma"]]
 params["thin_trading"] = params.zero_return_share > 0.2
 params["extreme_move"] = params.max_abs_ret_window > 0.5
+params["extreme_move_est"] = params.max_abs_ret_est > 0.5        # a bad price here distorts alpha and beta
+params["clean"] = ~(params.thin_trading | params.extreme_move | params.extreme_move_est)
 params.to_csv(DATA / "event_params.csv", index=False)
 ar.to_csv(DATA / "abnormal_returns.csv", index=False)
 
@@ -81,8 +84,9 @@ a = params[params.in_asx200 == True]
 print(f"Events modelled: {len(params)}  (ASX 200: {len(a)})")
 print(f"ASX 200 betas: median {a.beta.median():.2f}, middle half {a.beta.quantile(.25):.2f} to {a.beta.quantile(.75):.2f}; "
       f"median R-squared {a.r2.median():.2f}")
-print(f"Flags (ASX 200): thin trading {a.thin_trading.sum()}, moves over 50% in the window {a.extreme_move.sum()}")
-print(f"Flags (all): thin trading {params.thin_trading.sum()}, moves over 50% in the window {params.extreme_move.sum()}")
+for name, g in [("ASX 200", a), ("All", params)]:
+    print(f"Flags ({name}): thin trading {g.thin_trading.sum()}, moves over 50% in the event window {g.extreme_move.sum()}, "
+          f"in the estimation window {g.extreme_move_est.sum()}  ->  clean events {g.clean.sum()} of {len(g)}")
 
 m = ar.merge(params[["event_id", "side", "in_asx200"]], on="event_id")
 m = m[m.in_asx200 == True]
