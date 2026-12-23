@@ -1,51 +1,51 @@
 event_id,ticker,company,side,event_date,total_value,announcement_date,trade_matches_notice,notes
-231,BGL,Bellevue Gold Ltd,sell,2023-02-20,17850000.0,,,
-693,HVN,Harvey Norman,buy,2023-03-06,12681637.0,,,
-1522,WHC,Whitehaven Coal,buy,2023-03-08,85600.0,,,
-610,GMG,Goodman Group,buy,2023-03-15,102343.0,,,
-988,NIC,Nickel Industries,buy,2023-04-05,1887839.0,,,
-607,GMD,Genesis Minerals,buy,2023-04-18,43205.0,,,
-365,CHC,Charter Hall,buy,2023-05-11,632125.0,,,
-1505,WBC,Westpac,buy,2023-05-22,49442.0,,,
-924,MSB,Mesoblast,buy,2023-06-05,74100.0,,,
-123,APE,Eagers Automotive,buy,2023-06-05,505579.0,,,
-181,AZJ,Aurizon Holdings,buy,2023-06-19,19000.0,,,
-1197,RIO,Rio Tinto,buy,2023-08-11,49917.0,,,
-1233,S32,South32,sell,2023-08-28,195763.0,,,
-764,JBH,JB Hi-Fi,sell,2023-08-28,1827428.0,,,
-1341,STO,Santos,sell,2023-09-07,4677286.0,,,
-1408,TLC,The Lottery Corp,buy,2023-09-19,47240.0,,,
-274,BRG,Breville,sell,2023-10-11,555609.0,,,
-1384,TCL,Transurban,buy,2023-10-27,561802.0,,,
-889,MI6,Minerals 260,buy,2024-01-17,120363.0,,,
-37,AFI,Australian Foundation Investment Co,buy,2024-01-29,52318.0,,,
-1154,QBE,QBE Insurance,sell,2024-02-26,1053380.0,,,
-1198,RIO,Rio Tinto,buy,2024-03-06,14879.0,,,
-1371,TAH,Tabcorp,buy,2024-04-16,47125.0,,,
-1570,ZIP,ZIP Co Ltd,buy,2024-04-19,30524.0,,,
-637,GPT,GPT Group,buy,2024-05-21,219000.0,,,
-165,AUB,AUB Group,buy,2024-05-31,49980.0,,,
-1566,XRO,Xero,buy,2024-06-21,151061.0,,,
-1245,SDF,Steadfast Group,sell,2024-06-27,211400.0,,,
-79,ALQ,Als,buy,2024-06-28,39595.0,,,
-946,NAB,National Australia Bank,buy,2024-07-03,70880.0,,,
-423,CSL,CSL,sell,2024-09-03,1149997.0,,,
-1555,WTC,Wisetech Global,sell,2024-10-02,33334601.0,,,
-168,AUB,AUB Group,sell,2024-11-06,251712.0,,,
-766,JBH,JB Hi-Fi,sell,2024-11-11,531948.0,,,
-218,BEN,Bendigo and Adelaide Bank,sell,2024-11-14,314500.0,,,
-113,ANZ,ANZ,sell,2025-01-20,218211.0,,,
-114,ANZ,ANZ Group,sell,2025-02-05,377425.0,,,
-640,GPT,GPT Group,buy,2025-02-18,94050.0,,,
-239,BHP,BHP Group,buy,2025-04-07,477783.0,,,
-1200,RIO,Rio Tinto,buy,2025-04-07,49896.0,,,
-506,DXS,Dexus,buy,2025-08-29,20015.0,,,
-908,MPL,Medibank Private,buy,2025-09-01,30031.0,,,
-1489,VNT,Ventia Services Group,sell,2026-04-01,10589976.0,,,
-480,DOW,Downer,buy,2026-08-21,199604.0,,,
-1526,WHC,Whitehaven Coal,buy,2026-08-21,68239.0,,,
-310,BXB,Brambles,buy,2026-08-27,39906.0,,,
-609,GMD,Genesis Minerals,sell,2026-09-02,41346174.0,,,
-1264,SGH,SGH,buy,2026-09-18,91875.0,,,
-1209,RMS,Ramelius Resources,buy,2026-11-23,51830.0,,,
-1520,WGX,Westgold Resources Ltd,sell,2026-12-16,393869.0,,,
+231,BGL,Bellevue Gold Ltd,sell,2023-02-20,17850000.0,,Not found,No Change of Director's Interest Notice in the 14 days after the trade; check the trade date against the article and ASX by hand
+693,HVN,Harvey Norman,buy,2023-03-06,12681637.0,2023-03-07,Likely,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1522,WHC,Whitehaven Coal,buy,2023-03-08,85600.0,2023-03-10,Yes,"Lodged 2 day(s) after the trade: ""Appendix 3Y - Wallis Graham""; director named in headline. Shares and price not checked against the PDF"
+610,GMG,Goodman Group,buy,2023-03-15,102343.0,2023-03-16,Likely,"Lodged 1 day(s) after the trade: ""Appendix 3Y""; headline doesn't name the director. Shares and price not checked against the PDF"
+988,NIC,Nickel Industries,buy,2023-04-05,1887839.0,2023-04-06,Likely,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+607,GMD,Genesis Minerals,buy,2023-04-18,43205.0,2023-04-19,Yes,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice - Kiernan""; director named in headline. Shares and price not checked against the PDF"
+365,CHC,Charter Hall,buy,2023-05-11,632125.0,2023-05-12,Likely,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1505,WBC,Westpac,buy,2023-05-22,49442.0,2023-05-22,Yes,"Lodged 0 day(s) after the trade: ""Appendix 3Y - Nora Scheinkestel""; director named in headline. Shares and price not checked against the PDF"
+924,MSB,Mesoblast,buy,2023-06-05,74100.0,2023-06-13,Likely,"Lodged 8 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+123,APE,Eagers Automotive,buy,2023-06-05,505579.0,2023-06-05,Yes,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice - POLITIS""; director named in headline. Shares and price not checked against the PDF"
+181,AZJ,Aurizon Holdings,buy,2023-06-19,19000.0,2023-06-20,Likely,"Lodged 1 day(s) after the trade: ""Appendix 3Y change of Directors interest notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1197,RIO,Rio Tinto,buy,2023-08-11,49917.0,2023-08-11,Yes,"Lodged 0 day(s) after the trade: ""Appendix 3Y - Susan Lloyd-Hurwitz""; director named in headline. Shares and price not checked against the PDF"
+1233,S32,South32,sell,2023-08-28,195763.0,2023-08-29,Yes,"Lodged 1 day(s) after the trade: ""Appendix 3Y Change of Director's Interest Notice - G Kerr""; director named in headline. Shares and price not checked against the PDF"
+764,JBH,JB Hi-Fi,sell,2023-08-28,1827428.0,2023-08-29,Yes,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice - N Wells""; director named in headline. Shares and price not checked against the PDF"
+1341,STO,Santos,sell,2023-09-07,4677286.0,2023-09-08,Likely,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1408,TLC,The Lottery Corp,buy,2023-09-19,47240.0,2023-09-21,Likely,"Lodged 2 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+274,BRG,Breville,sell,2023-10-11,555609.0,2023-10-12,Likely,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1384,TCL,Transurban,buy,2023-10-27,561802.0,2023-10-31,Likely,"Lodged 4 day(s) after the trade: ""Appendix 3Y - Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+889,MI6,Minerals 260,buy,2024-01-17,120363.0,2024-01-18,Yes,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice - E. Scotney""; director named in headline. Shares and price not checked against the PDF"
+37,AFI,Australian Foundation Investment Co,buy,2024-01-29,52318.0,2024-01-30,Likely,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1154,QBE,QBE Insurance,sell,2024-02-26,1053380.0,2024-02-26,Likely,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1198,RIO,Rio Tinto,buy,2024-03-06,14879.0,2024-03-08,Yes,"Lodged 2 day(s) after the trade: ""Appendix 3Y - Dean Dalla Valle""; director named in headline. Shares and price not checked against the PDF"
+1371,TAH,Tabcorp,buy,2024-04-16,47125.0,2024-04-19,Yes,"Lodged 3 day(s) after the trade: ""Appendix 3Y - Change of interest - Raelene Murphy""; director named in headline. Shares and price not checked against the PDF"
+1570,ZIP,ZIP Co Ltd,buy,2024-04-19,30524.0,2024-04-24,Yes,"Lodged 5 day(s) after the trade: ""Change of Director's Interest Notice - DSG""; director named in headline (DSG = Diane Smith-Gander). Shares and price not checked against the PDF"
+637,GPT,GPT Group,buy,2024-05-21,219000.0,2024-05-24,Yes,"Lodged 3 day(s) after the trade: ""Change of Director's Interest Notice - Russell Proutt""; director named in headline. Shares and price not checked against the PDF"
+165,AUB,AUB Group,buy,2024-05-31,49980.0,2024-06-03,Yes,"Lodged 3 day(s) after the trade: ""Change of Director's Interest Notice - Melanie Laing""; director named in headline. Shares and price not checked against the PDF"
+1566,XRO,Xero,buy,2024-06-21,151061.0,2024-06-27,Yes,"Lodged 6 day(s) after the trade: ""Change of Director's Interest Notice - Anjali Joshi""; director named in headline. Shares and price not checked against the PDF"
+1245,SDF,Steadfast Group,sell,2024-06-27,211400.0,,Not found,No Change of Director's Interest Notice in the 14 days after the trade; check the trade date against the article and ASX by hand
+79,ALQ,Als,buy,2024-06-28,39595.0,2024-07-01,Likely,"Lodged 3 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+946,NAB,National Australia Bank,buy,2024-07-03,70880.0,2024-07-03,Likely,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+423,CSL,CSL,sell,2024-09-03,1149997.0,2024-09-05,Likely,"Lodged 2 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1555,WTC,Wisetech Global,sell,2024-10-02,33334601.0,2024-10-04,Likely,"Lodged 2 day(s) after the trade: ""Change of Director's Interest Notice (x2)""; headline doesn't name the director. Shares and price not checked against the PDF"
+168,AUB,AUB Group,sell,2024-11-06,251712.0,2024-11-06,Yes,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice - Mike Emmett""; director named in headline. Shares and price not checked against the PDF"
+766,JBH,JB Hi-Fi,sell,2024-11-11,531948.0,2024-11-11,Yes,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice - T Smart""; director named in headline. Shares and price not checked against the PDF"
+218,BEN,Bendigo and Adelaide Bank,sell,2024-11-14,314500.0,2024-11-14,Yes,"Lodged 0 day(s) after the trade: ""Appendix 3Y - RF""; director named in headline (RF = Rob Fennell). Shares and price not checked against the PDF"
+113,ANZ,ANZ,sell,2025-01-20,218211.0,2025-01-22,Likely,"Lodged 2 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+114,ANZ,ANZ Group,sell,2025-02-05,377425.0,2025-02-07,Likely,"Lodged 2 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+640,GPT,GPT Group,buy,2025-02-18,94050.0,2025-02-21,Yes,"Lodged 3 day(s) after the trade: ""Change of Director's Interest Notice - Anne Brennan""; director named in headline. Shares and price not checked against the PDF"
+239,BHP,BHP Group,buy,2025-04-07,477783.0,2025-04-10,Likely,"Lodged 3 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1200,RIO,Rio Tinto,buy,2025-04-07,49896.0,2025-04-08,Yes,"Lodged 1 day(s) after the trade: ""Appendix 3Y - Dean Dalla Valle""; director named in headline. Shares and price not checked against the PDF"
+506,DXS,Dexus,buy,2025-08-29,20015.0,2025-09-03,Likely,"Lodged 5 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+908,MPL,Medibank Private,buy,2025-09-01,30031.0,2025-09-03,Yes,"Lodged 2 day(s) after the trade: ""Change of Director's Interest - Jay Weatherill""; director named in headline. Shares and price not checked against the PDF"
+1489,VNT,Ventia Services Group,sell,2026-04-01,10589976.0,2026-04-01,Yes,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice - Dean Banks""; director named in headline. Shares and price not checked against the PDF"
+480,DOW,Downer,buy,2026-08-21,199604.0,2026-08-26,Likely,"Lodged 5 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1526,WHC,Whitehaven Coal,buy,2026-08-21,68239.0,2026-08-26,Yes,"Lodged 5 day(s) after the trade: ""Appendix 3Y - Brendan Pearson""; director named in headline. Shares and price not checked against the PDF"
+310,BXB,Brambles,buy,2026-08-27,39906.0,2026-08-28,Likely,"Lodged 1 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+609,GMD,Genesis Minerals,sell,2026-09-02,41346174.0,2026-09-03,Likely,"Lodged 1 day(s) after the trade: ""Change of Directors Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1264,SGH,SGH,buy,2026-09-18,91875.0,2026-09-18,Likely,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice""; headline doesn't name the director. Shares and price not checked against the PDF"
+1209,RMS,Ramelius Resources,buy,2026-11-23,51830.0,2026-11-24,Yes,"Lodged 1 day(s) after the trade: ""Appendix 3Y FJ Murdoch""; director named in headline. Shares and price not checked against the PDF"
+1520,WGX,Westgold Resources Ltd,sell,2026-12-16,393869.0,2026-12-16,Yes,"Lodged 0 day(s) after the trade: ""Change of Director's Interest Notice - W. Bramwell""; director named in headline. Shares and price not checked against the PDF"
