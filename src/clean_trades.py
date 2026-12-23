@@ -67,13 +67,20 @@ if corr_path.exists():
 # 2. Dates that landed in the Type column (shuffled columns in a few older tables)
 moved = t.trade_date.isna() & t.type_raw.astype(str).str.match(r"^\s*\d{1,2}/\d{1,2}/\d{2,4}\s*$")
 t.loc[moved, "trade_date"] = pd.to_datetime(t.loc[moved, "type_raw"].str.strip(), dayfirst=True, format="mixed", errors="coerce")
+t["trade_date"] = pd.to_datetime(t["trade_date"], errors="coerce")
+t.loc[t.trade_date.dt.year < 2000, "trade_date"] = pd.NaT             # typos like '13/6/023' (year 23) become blank
 print(f"Moved {moved.sum()} dates out of the Type column (their buy/sell side is unknown)")
 
 # 3. Month-first dates: if swapping day and month puts the trade just before its article, swap
 lag = (t.article_date - t.trade_date).dt.days
-cand = t.article_date.notna() & t.trade_date.notna() & ((lag > MAX_LAG) | (lag < 0)) & (t.trade_date.dt.day <= 12)
+# (weekly articles cover the previous week or two, so a swapped date 0-14 days before the
+#  article beats an original date more than 14 days before it, or on a weekend)
+cand = t.article_date.notna() & t.trade_date.notna() & (t.trade_date.dt.day <= 12) & (t.trade_date.dt.day != t.trade_date.dt.month)
 swapped = pd.to_datetime(dict(year=t.trade_date.dt.year, month=t.trade_date.dt.day, day=t.trade_date.dt.month), errors="coerce")
-fix = cand & ((t.article_date - swapped).dt.days.between(0, MAX_LAG))
+new_lag = (t.article_date - swapped).dt.days
+bad_now = (lag > 14) | (lag < 0) | (t.trade_date.dt.dayofweek >= 5)
+fix = cand & (swapped.dt.dayofweek < 5) & (
+    (bad_now & new_lag.between(0, 14)) | (((lag > MAX_LAG) | (lag < 0)) & new_lag.between(0, MAX_LAG)))
 t.loc[fix, "trade_date"] = swapped[fix]
 print(f"Fixed {fix.sum()} month-first dates")
 

@@ -340,7 +340,7 @@ JDO,Judo Capital Holdings,Jennifer Douglas,buy,Buy,2026-08-20,,0.99,29673.0,True
 JDO,Judo Capital Holdings,David Hornery,buy,Buy,2026-08-20,,1.0,50000.0,True,,insider-trades-32-asx-200-directors-bought-and-sold-these-stocks-last-week.html,2026-09-01,,False,769.0
 COH,Cochlear,Caroline Clarke,buy,Buy,2026-08-20,,138.78,59814.0,True,,insider-trades-32-asx-200-directors-bought-and-sold-these-stocks-last-week.html,2026-09-01,,True,404.0
 IRE,Iress,Roger Sharp,buy,Buy,2026-08-20,,6.08,98889.0,True,,insider-trades-32-asx-200-directors-bought-and-sold-these-stocks-last-week.html,2026-09-01,,False,759.0
-BRG,Breville Group,James Clayton,sell,Sell,2026-08-09,,31.68,4365323.0,True,,insider-trades-19-asx-200-directors-bought-and-sold-these-stocks-last-week.html,2026-09-14,,True,278.0
+BRG,Breville Group,James Clayton,sell,Sell,2026-09-08,,31.68,4365323.0,True,,insider-trades-19-asx-200-directors-bought-and-sold-these-stocks-last-week.html,2026-09-14,,True,278.0
 DTL,Data#3,Bradley Colledge,sell,Sell,2026-11-05,,15.0,150000.0,True,,insider-trades-5-asx-200-directors-bought-and-sold-these-stocks-last-week-2026-.html,2026-11-10,,True,492.0
 ALK,Alkane Resources,Nicholas Earner,sell,Sell,2026-09-04,,1.95,3894000.0,True,,insider-trades-19-asx-200-directors-bought-and-sold-these-stocks-last-week.html,2026-09-14,,True,69.0
 BSL,Bluescope Steel,John Nowlan,sell,Sell,2026-09-04,,32.05,398798.0,True,,insider-trades-19-asx-200-directors-bought-and-sold-these-stocks-last-week.html,2026-09-14,,True,286.0
@@ -1731,7 +1731,7 @@ QHL,Quickstep,Patrick Largier,buy,Buy,2023-10-16,,23.47,234674.0,True,,insider-t
 CBA,Commonwealth Bank,Matthew Comyn,sell,Sell,2023-10-16,,100.55,997254.0,True,,insider-trades-directors-double-down-on-this-asx-200-company-after-a-20.html,2023-10-26,,True,339.0
 ALU,Altium,Lauren Williams,buy,Buy,2023-10-16,,42.36,21180.0,True,,insider-trades-directors-double-down-on-this-asx-200-company-after-a-20.html,2023-10-26,,False,85.0
 PXA,Pexa Group,Mark Joiner,buy,Buy,2023-10-13,,11.35,170250.0,True,,insider-trades-4-notable-asx-200-director-buys-and-sells-this-week.html,2023-10-20,,False,1135.0
-,,Dean Howell,sell,Sell,2023-10-11,,22.22,555609.0,True,,insider-trades-directors-bought-and-sold-these-7-asx-200-stocks-last-week.html,2023-11-16,No ticker,False,
+,,Dean Howell,sell,Sell,2023-11-10,,22.22,555609.0,True,,insider-trades-directors-bought-and-sold-these-7-asx-200-stocks-last-week.html,2023-11-16,No ticker,False,
 SNL,Supply Network,Peter McKenzie,sell,Sell,2023-10-11,,14.9,2384000.0,True,,insider-trades-4-notable-asx-200-director-buys-and-sells-this-week.html,2023-10-20,,False,1310.0
 BRG,Breville,Dean Howell,sell,Sell,2023-10-11,,22.22,555609.0,True,,insider-trades-4-notable-asx-200-director-buys-and-sells-this-week.html,2023-10-20,,True,274.0
 QAN,Qantas Airways,William Parker,buy,Buy,2023-10-11,,4.97,497300.0,True,,insider-trades-4-notable-asx-200-director-buys-and-sells-this-week.html,2023-10-20,,True,1146.0
@@ -2259,9 +2259,9 @@ WES,Wesfarmers,Rob Scott,sell,Sell,2023-04-11,,51.81,3948906.0,True,On-market tr
 WES,Wesfarmers,Rob Scott,sell,Sell,2023-04-11,,51.84,5088506.0,True,On-market trade,insider-trades-this-asx-200-director-sold-usd9-million-worth-of-shares-last.html,2023-04-19,,True,1515.0
 ,,Rob Scott,sell,Sell,2023-04-11,,51.81,3948906.0,True,On-market trade,insider-trades-this-asx-200-director-sold-usd9-million-worth-of-shares-last.html,2023-04-19,No ticker,False,
 HRZ,Horizon Minerals,Ashok Parekh,buy,Buy,2023-04-06,,0.05,51665.0,True,On-market trade,insider-trades-directors-are-buying-shares-in-these-13-small-cap-asx.html,2023-04-13,,False,684.0
-,,Denis Rakich,buy,Buy,2023-06-04,,0.05,12500.0,True,As advised by the company,insider-trades-directors-are-buying-shares-in-these-9-asx-small-caps.html,2023-06-07,No ticker,False,
+,,Denis Rakich,buy,Buy,2023-04-06,,0.05,12500.0,True,As advised by the company,insider-trades-directors-are-buying-shares-in-these-9-asx-small-caps.html,2023-06-07,No ticker,False,
 ,,Thomas Millner,buy,Buy,2023-04-06,100000.0,5.65,565290.0,True,,insider-trades-directors-are-buying-shares-in-these-6-asx-200-companies.html,2023-09-28,No ticker,False,
-,,Denis Rakich,buy,Buy,2023-06-04,,0.05,150000.0,True,As advised by the company,insider-trades-directors-are-buying-shares-in-these-9-asx-small-caps.html,2023-06-07,No ticker,False,
+,,Denis Rakich,buy,Buy,2023-04-06,,0.05,150000.0,True,As advised by the company,insider-trades-directors-are-buying-shares-in-these-9-asx-small-caps.html,2023-06-07,No ticker,False,
 NHC,New Hope,Thomas Millner,buy,Buy,2023-04-06,,5.65,565290.0,True,On-market trade,insider-trades-directors-are-buying-shares-in-these-two-asx-200-companies.html,2023-04-12,,True,976.0
 NHC,New Hope,Robert Millner,buy,Buy,2023-04-06,,5.65,565290.0,True,On-market trade,insider-trades-directors-are-buying-shares-in-these-two-asx-200-companies.html,2023-04-12,Same trade listed under two directors (joint holding),True,
 ,,Robert Millner,buy,Buy,2023-04-06,100000.0,5.65,565290.0,True,,insider-trades-directors-are-buying-shares-in-these-6-asx-200-companies.html,2023-09-28,No ticker,False,
@@ -2586,7 +2586,7 @@ DTC,Damstra,Johannes Risseeuw,other,5/5/23,2023-05-05,,0.08,2017.0,True,,insider
 DTC,Damstra,Johannes Risseeuw,other,3/5/23,2023-05-03,,0.07,1999.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
 DTC,Damstra,Johannes Risseeuw,other,2/5/23,2023-05-02,,0.07,1693.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
 DTC,Damstra,Morgan Hurwitz,other,19/5/23,2023-05-19,,0.07,1538.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
-IFT,Infratil,Andrew Clark,other,13/6/023,0023-06-13,,9.84,497672.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",True,
+IFT,Infratil,Andrew Clark,other,13/6/023,,,9.84,497672.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",True,
 IFT,Infratil td,Andrew Clark,other,9/6/23,2023-06-09,,9.89,250193.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",True,
 IFT,Infratil,Andrew Clark,other,9/6/23,2023-06-09,,9.88,250007.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",True,
 IFT,Infratil,Andrew Clark,other,13/6/23,2023-06-13,,9.86,249425.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",True,
@@ -2609,7 +2609,7 @@ UNI,Universal Store,David MacLean,other,25/5/23,2023-05-25,,3.12,31249.0,True,,i
 VUL,Vulcan Energy Resources Ltd,Gavin Rezos,other,6/6/23,2023-06-06,,3.7,136000.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
 VUL,Vulcan Energy Resources Ltd,Josephine Bush,other,1/6/23,2023-06-01,,3.65,29820.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
 VUL,Vulcan Energy Resources Ltd,Mark Skelton,other,2/6/23,2023-06-02,,3.7,4070.0,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
-ENR,Encounter Resources,Philip Crutchfield,other,6/4/23,2023-06-04,,0.13,,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
+ENR,Encounter Resources,Philip Crutchfield,other,6/4/23,2023-04-06,,0.13,,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
 WC8,Wildcat Resources,Samuel Ekins,other,19/5/23,2023-05-19,,0.06,,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
 KNG,Kingsland Minerals,Malcolm Randall,other,17/4/23,2023-04-17,,0.14,,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
 KNG,Kingsland Minerals,Nicholas Revell,other,13/4/23,2023-04-13,,0.14,,True,,insider-trades-the-most-important-asx-insider-buys-and-sells-for-the-june.html,2023-07-12,"Not an on-market buy or sell (issues, options, unknown)",False,
