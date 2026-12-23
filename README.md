@@ -17,7 +17,7 @@ Do ASX 200 share prices move after directors buy or sell their own company's sha
 - [x] Session 2: collect trades
 - [x] Session 3: clean and classify trades
 - [x] Session 4: prices for every event
-- [ ] Session 5: market model and abnormal returns
+- [x] Session 5: market model and abnormal returns
 - [ ] Session 6: CARs and t-tests
 - [ ] Session 7: splits and robustness
 - [ ] Session 8: charts and write-up
