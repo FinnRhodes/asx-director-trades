@@ -4,3 +4,5 @@ statsmodels
 matplotlib
 openpyxl
 jupyter
+lxml
+requests
